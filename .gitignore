@@ -1,0 +1,137 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+# .env.production không chứa bí mật — chỉ tắt cờ đăng nhập trình diễn cho bản phát hành
+!.env.production
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node.js / frontend
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+coverage/
+.next/
+.nuxt/
+.vite/
+out/
+
+# PHP / Laravel
+vendor/
+storage/*.key
+bootstrap/cache/*.php
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local uploads, generated files, and temporary data
+tmp/
+temp/
+uploads/
+storage/app/public/
+*.tmp
+*.bak
+
+# Lich su cuc bo cua VSCode Local History
+.history/
+
+# Bi mat trien khai production — khong bao gio commit
+deploy/.env.prod
+
+# Script thao tac VPS chua thong tin dang nhap may chu — TUYET DOI khong commit
+vps-tunnel.sh
+vps-compare.sh
+vps-download.sh
+vps-*.sh
+
+# Ket qua sinh ra khi chay kiem thu — khong commit
+tests/.build/
+tests/e2e/*.png
+tests/e2e/*.pdf
+
+# Danh sach tai khoan/mat khau — TUYET DOI khong commit
+# user.txt đã được thay bằng TAI-KHOAN-VA-TRUY-CAP.md (chặn ở cuối tệp này).
+# Giữ dòng chặn cũ phòng khi ai đó dựng lại tệp theo thói quen.
+user.txt
+users.txt
+accounts.txt
+
+# Bộ công văn mẫu dùng để thử OCR bằng tay (ảnh gốc, không cần vào lịch sử git).
+# Toạ độ khung chữ trích ra từ chúng thì CÓ commit, ở services/ocr-service/tests/fixtures.
+/congvan/
+
+# Dữ liệu và trọng số của đường huấn luyện: hàng chục nghìn ảnh và tệp .pth ~150MB,
+# tái tạo được bằng training/sinh_du_lieu.py nên không đưa vào lịch sử git.
+/training/du_lieu/
+/training/ket_qua/
+
+# Bộ dữ liệu thử OCR: ảnh công văn scan và văn bản pháp quy phân theo mức nhiễu.
+# Hơn 1GB nên không đưa vào git — nhưng ĐỪNG XOÁ, đây là dữ liệu kiểm thử thật.
+# Toạ độ khung chữ trích ra từ chúng thì CÓ commit, ở
+# services/ocr-service/tests/fixtures.
+/data/
+# Tập kiểm tra độc lập chứa ảnh và nhãn gốc; luôn ở ngoài git.
+/data/test_doc_lap/
+
+# Kho lmdb vietocr dựng ở thư mục đang đứng khi huấn luyện, dựng lại được nên
+# không đưa vào git.
+/train_*/
+/valid_*/
+
+# Trọng số đã tinh chỉnh: 151MB, dựng lại được bằng training/tinh_chinh.py nên
+# không đưa vào git. Đẩy lên máy chủ bằng scripts/deploy-vps.sh ocr.
+/services/ocr-service/trong_so/
+
+# Tesseract.js tải mô hình tiếng Việt khi tạo OCR nháp ứng viên quét.
+/vie.traineddata
+
+# Tài khoản và đường vào máy chủ của bản đang chạy thật. TUYỆT ĐỐI KHÔNG commit:
+# kho này công khai trên GitHub, một lần `git add -A` là mật khẩu production nằm
+# vĩnh viễn trong lịch sử git, xoá commit sau đó cũng không gỡ được.
+TAI-KHOAN-VA-TRUY-CAP.md
+
+# Tệp khoá tạm Word mở ra khi đang soạn thảo
+~$*
+
+# Tài liệu rà soát/đặc tả soạn bằng Word, để ngoài kho theo yêu cầu. Bỏ dòng này
+# nếu muốn theo dõi phiên bản chúng cùng mã nguồn.
+*.docx
+
+# Thư mục sao lưu sinh ra khi chạy scripts/sao-luu.sh — dữ liệu thật, không đưa lên git
+sao-luu/

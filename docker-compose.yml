@@ -1,0 +1,132 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: qlcv_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-qlcv_ocr_cks}
+      POSTGRES_USER: ${POSTGRES_USER:-qlcv_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-qlcv_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-qlcv_user} -d ${POSTGRES_DB:-qlcv_ocr_cks}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: ./services/api
+    container_name: qlcv_api
+    restart: unless-stopped
+    ports:
+      - "${API_PORT:-4000}:4000"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-qlcv_user}:${POSTGRES_PASSWORD:-qlcv_password}@postgres:5432/${POSTGRES_DB:-qlcv_ocr_cks}
+      JWT_SECRET: ${JWT_SECRET:-doi-chuoi-nay-bang-gia-tri-ngau-nhien-toi-thieu-32-ky-tu}
+      TOKEN_TTL: ${TOKEN_TTL:-8h}
+      # 5174 la cong cua che do OCR demo (run.bat/run.sh tach cong de chay song
+      # song voi ban OCR that o 5173). Thieu no thi moi loi goi API tu ban demo bi
+      # CORS chan, ma trieu chung nhin ra chang lien quan gi toi CORS: o chon nguoi
+      # nhan va phong ban TRONG TRON, khong loi nao hien len.
+      # 127.0.0.1 khai rieng vi trinh duyet coi no la nguon KHAC voi localhost.
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://localhost:5174,http://localhost:4173,http://127.0.0.1:5173,http://127.0.0.1:5174,http://127.0.0.1:4173}
+      OTP_DELIVERY: ${OTP_DELIVERY:-console}
+      NODE_ENV: ${NODE_ENV:-development}
+      FILE_STORAGE_DIR: /app/data/files
+      # 0 = TAT tran dang nhap theo IP. Day la ban chay tren may phat trien:
+      # tu thu di thu lai vai chuc lan la chuyen thuong, bi khoa 15 phut giua luc
+      # dang sua thi mat ca mach viec. Khoa tai khoan van con, nen van khong ho han.
+      # Ban chay that ghim gia tri duong o deploy/docker-compose.prod.yml.
+      LOGIN_RATE_LIMIT: ${LOGIN_RATE_LIMIT:-0}
+      # Mã xác nhận đăng nhập. Máy chủ phát ảnh SVG và giữ đáp án, nên kịch bản
+      # kiểm thử tự động không giải được — bộ e2e chạy với giá trị 0. Bản phát
+      # hành thật KHÔNG đặt biến này, và mặc định trong mã là BẬT.
+      # Bộ quét mã độc. Để TRỐNG là chưa quét, và hệ thống nói thẳng điều đó chứ
+      # không âm thầm coi tệp là sạch. Bật bằng: docker compose --profile quet up -d
+      CLAMAV_HOST: ${CLAMAV_HOST:-}
+    volumes:
+      - api_files:/app/data/files
+      # API tự chạy 02_nang_cap.sql lúc khởi động để database đã có dữ liệu bắt kịp
+      # mã nguồn — Postgres chỉ chạy thư mục init khi thư mục dữ liệu còn rỗng.
+      # Cùng một tệp với postgres bên trên, cố ý: chép sang chỗ khác là bắt đầu lệch.
+      - ./database/init:/app/database/init:ro
+      # Sổ migration có phiên bản và đường lùi — xem soMigration.js
+      - ./database/migrations:/app/database/migrations:ro
+      # Kết quả đo độ chính xác OCR trên bộ chuẩn, để màn báo cáo đọc
+      - ./database/moc-do:/app/database/moc-do:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:4000/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  ocr-service:
+    build: ./services/ocr-service
+    container_name: qlcv_ocr_service
+    restart: unless-stopped
+    ports:
+      - "${OCR_SERVICE_PORT:-8000}:8000"
+    environment:
+      # Bao nhieu tep duoc XEP HANG cho toi luot. Vuot tran thi tra 503 ngay, thay
+      # vi nhan roi de day — hang doi dai vo han la khoi dau cua vong xoay bam-lai.
+      OCR_TRAN_HANG_DOI: ${OCR_TRAN_HANG_DOI:-3}
+      VIETOCR_MODEL: ${VIETOCR_MODEL:-vgg_transformer}
+    volumes:
+      # Trọng số đã tinh chỉnh trên văn bản hành chính. Nằm ngoài git vì nặng, nên
+      # thư mục có thể rỗng trên máy mới — main.py tự nhận khi có tệp và nói rõ khi
+      # không. Thiếu dòng gắn này thì dịch vụ chạy MÔ HÌNH NỀN, mọi thứ trông vẫn
+      # bình thường nhưng CER cao hơn hẳn số công bố trong README.
+      - ./services/ocr-service/trong_so:/trong_so:ro
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  pgadmin:
+    image: dpage/pgadmin4:8
+    container_name: qlcv_pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:-admin@example.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:-admin123}
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # Bộ quét mã độc — KHÔNG chạy mặc định.
+  #
+  # Ảnh nặng ~1 GB và giữ toàn bộ cơ sở dữ liệu mẫu trong RAM (~1,5 GB). Máy chủ
+  # thật còn chạy bốn trang khác nên đây phải là quyết định vận hành có ý thức, bật
+  # bằng: docker compose --profile quet up -d
+  clamav:
+    profiles: ["quet"]
+    image: clamav/clamav:1.4
+    container_name: qlcv_clamav
+    restart: unless-stopped
+    ports:
+      - "3310:3310"
+    volumes:
+      - clamav_db:/var/lib/clamav
+    deploy:
+      resources:
+        limits:
+          memory: 2g
+          cpus: "1.0"
+
+volumes:
+  postgres_data:
+  pgadmin_data:
+  api_files:
+  clamav_db:

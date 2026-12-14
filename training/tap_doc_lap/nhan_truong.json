@@ -1,0 +1,1002 @@
+{
+  "moTa": "Nhãn trường metadata của tập kiểm tra độc lập — giá trị IN TRÊN văn bản, không phải giá trị hệ thống đọc ra",
+  "quyTrinh": "Giá trị khởi đầu lấy từ metadata do cơ quan ban hành công bố trên vanban.chinhphu.vn; người soát đối chiếu từng trường với ảnh phần đầu trang 1 (110 dpi) và ghi lại đúng như bản in khi khác. Soát KHÔNG nhìn kết quả OCR.",
+  "nguoiSoat": [
+    {
+      "ai": "Claude (Anthropic), soát bằng mắt trên ảnh",
+      "ngay": "2026-09-27"
+    },
+    {
+      "ai": "Meii",
+      "id": [],
+      "ngay": "2026-09-28",
+      "vaiTro": "soát độc lập lượt 2",
+      "tiLeDongThuan": 1.0,
+      "suaThat": 0
+    }
+  ],
+  "canLam": null,
+  "quyUoc": {
+    "soKyHieu": "chuỗi in sau 'Số:', bỏ khoảng trắng",
+    "ngayBanHanh": "dd/mm/yyyy theo dòng địa danh, ngày tháng; null nếu bản in để trống",
+    "coQuanBanHanh": "tên cơ quan ban hành in ở góc trái (dòng dưới cùng nếu có cơ quan chủ quản), như bản in",
+    "trichYeu": "trích yếu in dưới số ký hiệu (công văn, dạng 'V/v ...') hoặc ngay dưới tên loại văn bản",
+    "dieuKien": "đánh dấu của người soát: số/ngày viết tay, dấu ĐẾN đè chữ, dấu HỎA TỐC, tem ký số màu đè quốc hiệu"
+  },
+  "dongBangLuc": "2026-09-27T16:26:48+00:00",
+  "vanBan": [
+    {
+      "ma": "A01",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "36/2026/TT-BCT",
+      "ngayBanHanh": "30/06/2026",
+      "coQuanBanHanh": "BỘ CÔNG THƯƠNG",
+      "trichYeu": "Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp”",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "temKySoMau"
+      ]
+    },
+    {
+      "ma": "A02",
+      "nhom": "A",
+      "loaiVanBan": "Nghị định",
+      "soKyHieu": "272/2026/NĐ-CP",
+      "ngayBanHanh": "04/07/2026",
+      "coQuanBanHanh": "CHÍNH PHỦ",
+      "trichYeu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Nghị quyết số 253/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội về các cơ chế, chính sách phát triển năng lượng quốc gia giai đoạn 2026 - 2030",
+      "dieuKien": []
+    },
+    {
+      "ma": "A03",
+      "nhom": "A",
+      "loaiVanBan": "Nghị định",
+      "soKyHieu": "315/2026/NĐ-CP",
+      "ngayBanHanh": "10/08/2026",
+      "coQuanBanHanh": "CHÍNH PHỦ",
+      "trichYeu": "Quy định về kiểm định và kiểm tra an ninh thiết bị kỹ thuật bảo vệ bí mật nhà nước",
+      "dieuKien": []
+    },
+    {
+      "ma": "A04",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "64/2026/TT-BGDĐT",
+      "ngayBanHanh": "10/08/2026",
+      "coQuanBanHanh": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "trichYeu": "Quy định mã số, chuẩn nghề nghiệp, bổ nhiệm, xếp lương và chế độ làm việc đối với giáo viên trung học nghề",
+      "dieuKien": [],
+      "ghiChu": "bản in 'Số: 64 /2026/TT-BGDĐT', ngày in '10 tháng 08'"
+    },
+    {
+      "ma": "A05",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "103/2026/TT-BTC",
+      "ngayBanHanh": "17/07/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "Hướng dẫn về cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ",
+      "dieuKien": []
+    },
+    {
+      "ma": "A06",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "98/2026/TT-BTC",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "Ban hành Quy chế mẫu về kiểm toán nội bộ áp dụng cho cơ quan nhà nước, đơn vị sự nghiệp công lập",
+      "dieuKien": []
+    },
+    {
+      "ma": "A07",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "48/2026/TT-BKHCN",
+      "ngayBanHanh": "01/08/2026",
+      "coQuanBanHanh": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+      "trichYeu": "Quy định trình tự, thủ tục xét tài trợ, đặt hàng và ký hợp đồng thực hiện nhiệm vụ nghiên cứu và phát triển công nghệ chiến lược thuộc Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt về công nghệ chiến lược",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "A08",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "65/2026/TT-BGDĐT",
+      "ngayBanHanh": "11/08/2026",
+      "coQuanBanHanh": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "trichYeu": "Quy định về điều kiện, trình tự, thủ tục, thẩm quyền công nhận văn bằng do cơ sở giáo dục nước ngoài cấp để sử dụng tại Việt Nam",
+      "dieuKien": [],
+      "ghiChu": "bản in 'Số: 65 /2026/TT-BGDĐT', ngày in '11 tháng 08'"
+    },
+    {
+      "ma": "A09",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "38/2026/TT-BKHCN",
+      "ngayBanHanh": "01/07/2026",
+      "coQuanBanHanh": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+      "trichYeu": "Quy định tiêu chí, điều kiện, thẩm quyền, trình tự, thủ tục cấp, thu hồi Giấy chứng nhận cơ sở ươm tạo công nghệ cao, công nghệ chiến lược, ươm tạo doanh nghiệp công nghệ cao, doanh nghiệp công nghệ chiến lược",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "A10",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "37/2026/TT-BCT",
+      "ngayBanHanh": "30/06/2026",
+      "coQuanBanHanh": "BỘ CÔNG THƯƠNG",
+      "trichYeu": "Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”",
+      "dieuKien": [
+        "ngayVietTay",
+        "temKySoMau"
+      ]
+    },
+    {
+      "ma": "A11",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "76/2026/TT-BQP",
+      "ngayBanHanh": "18/06/2026",
+      "coQuanBanHanh": "BỘ QUỐC PHÒNG",
+      "trichYeu": "Quy định tổ chức bộ máy của Cơ quan quản lý thi hành án hình sự, Cơ quan thi hành án hình sự, Cơ quan quản lý tạm giữ, tạm giam và cấm đi khỏi nơi cư trú trong Quân đội nhân dân",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "A12",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soKyHieu": "78/2026/TT-BQP",
+      "ngayBanHanh": "18/06/2026",
+      "coQuanBanHanh": "BỘ QUỐC PHÒNG",
+      "trichYeu": "Quy định việc tổ chức thăm gặp, làm việc đối với người bị tạm giữ, người bị tạm giam; chế độ ăn, ở và quản lý giam giữ người bị kết án tử hình đang bị tạm giam",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "B01",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "5655/VPCP-CĐS",
+      "ngayBanHanh": "16/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v triển khai hoạt động của Ban Chỉ đạo quốc gia về phát triển ngành công nghiệp bán dẫn",
+      "dieuKien": []
+    },
+    {
+      "ma": "B02",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8800/VPCP-PL",
+      "ngayBanHanh": "26/08/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v khẩn trương ban hành các văn bản quy định chi tiết luật, nghị quyết được Quốc hội khóa XVI thông qua tại Kỳ họp không thường lệ lần thứ nhất",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "B03",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8730/BTC-PTHT",
+      "ngayBanHanh": "24/06/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 18/6/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "B04",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "11787/BTC-PTHT",
+      "ngayBanHanh": "05/08/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Báo cáo tình hình giải ngân chi tiết vốn NSNN năm 2025 thực hiện các CTMTQG",
+      "dieuKien": []
+    },
+    {
+      "ma": "B05",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6696/VPCP-CN",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v áp dụng và xây dựng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật đường sắt đô thị",
+      "dieuKien": []
+    },
+    {
+      "ma": "B06",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "5973/VPCP-CN",
+      "ngayBanHanh": "24/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v triển khai đầu tư, xây dựng các trạm dừng nghỉ trên các tuyến đường bộ cao tốc",
+      "dieuKien": []
+    },
+    {
+      "ma": "B07",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6491/VPCP-CN",
+      "ngayBanHanh": "06/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v phương án tháo gỡ khó khăn vướng mắc về thời điểm tính tiền sử dụng đất, tiền thuê đất khi xác định giá trị quỹ đất thanh toán cho nhà đầu tư thực hiện dự án BT",
+      "dieuKien": []
+    },
+    {
+      "ma": "B08",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6436/VPCP-CN",
+      "ngayBanHanh": "03/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v báo cáo tình hình thực hiện Quyết định số 693/QĐ-TTg ngày 17 tháng 7 năm 2024 của Thủ tướng Chính phủ",
+      "dieuKien": []
+    },
+    {
+      "ma": "C01",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "304/TB-VPCP",
+      "ngayBanHanh": "15/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Thành phố Hồ Chí Minh",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C02",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "305/TB-VPCP",
+      "ngayBanHanh": "15/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Đồng Nai",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "ghiChu": "cổng ghi '305/ TB-VPCP' (thừa dấu cách)"
+    },
+    {
+      "ma": "C03",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "309/TB-VPCP",
+      "ngayBanHanh": "17/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về tình hình triển khai tình hình triển khai thực hiện Dự án đường sắt Lào Cai - Hà Nội - Hải Phòng",
+      "dieuKien": [
+        "dauDenDeChu",
+        "dauHoaToc"
+      ],
+      "ghiChu": "trích yếu IN lặp chữ 'tình hình triển khai tình hình triển khai' — giữ nguyên như bản in"
+    },
+    {
+      "ma": "C04",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "308/TB-VPCP",
+      "ngayBanHanh": "17/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về đầu tư nâng cấp hoàn thiện các tuyến đường bộ cao tốc đã đầu tư theo quy mô phân kỳ",
+      "dieuKien": []
+    },
+    {
+      "ma": "C05",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8267/BTC-PTHT",
+      "ngayBanHanh": "17/06/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 11/6/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C06",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "314/TB-VPCP",
+      "ngayBanHanh": "19/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà tại Hội nghị Ban Chỉ đạo triển khai các hoạt động kỷ niệm 80 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2027)",
+      "dieuKien": []
+    },
+    {
+      "ma": "C07",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "325/TB-VPCP",
+      "ngayBanHanh": "24/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu về việc tiếp thu, hoàn thiện dự thảo Quyết định của Thủ tướng Chính phủ phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm (KPI) về công tác xây dựng pháp luật",
+      "dieuKien": [
+        "dauDenDeChu"
+      ]
+    },
+    {
+      "ma": "C08",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "43/CĐ-TTg",
+      "ngayBanHanh": "25/06/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc quyết liệt triển khai các biện pháp cấp bách về phòng cháy, chữa cháy rừng",
+      "dieuKien": []
+    },
+    {
+      "ma": "C09",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "332/TB-VPCP",
+      "ngayBanHanh": "26/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về kiến nghị của Bộ Xây dựng giao cho Ủy ban nhân dân thành phố Hà Nội làm cơ quan chủ quản một số dự án đường sắt quốc gia khu vực Thành phố Hà Nội",
+      "dieuKien": []
+    },
+    {
+      "ma": "C10",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "732/TTg-CĐS",
+      "ngayBanHanh": "26/06/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "V/v cắt giảm, đơn giản hóa TTHC dựa trên dữ liệu, chuyển đổi số.",
+      "dieuKien": []
+    },
+    {
+      "ma": "C11",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "9091/BTC-PTHT",
+      "ngayBanHanh": "30/06/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 25/6/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C12",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "343/TB-VPCP",
+      "ngayBanHanh": "01/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo các công trình, dự án trọng điểm (Chuyên đề về giao thông vận tải)",
+      "dieuKien": []
+    },
+    {
+      "ma": "C13",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "345/TB-VPCP",
+      "ngayBanHanh": "01/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng, Trưởng Ban chỉ đạo điều hành giá tại cuộc họp Ban Chỉ đạo điều hành giá về kết quả công tác quản lý, điều hành giá Quý II và 6 tháng đầu năm 2026; định hướng công tác điều hành giá 6 tháng còn lại của năm 2026",
+      "dieuKien": [
+        "dauDenDeChu"
+      ]
+    },
+    {
+      "ma": "C14",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "329/TB-VPCP",
+      "ngayBanHanh": "24/06/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận Phiên họp chuyên đề của Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và Đề án 06 về thúc đẩy phát triển khoa học, công nghệ, đổi mới sáng tạo",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C15",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "344/TB-VPCP",
+      "ngayBanHanh": "01/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp về dự án Luật Đấu giá tài sản (sửa đổi)",
+      "dieuKien": []
+    },
+    {
+      "ma": "C16",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "9584/BTC-PTHT",
+      "ngayBanHanh": "07/07/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 02/7/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C17",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "357/TB-VPCP",
+      "ngayBanHanh": "08/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Hồ Quốc Dũng tại Hội nghị thúc đẩy triển khai Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026-2035 (giai đoạn I: từ năm 2026 đến năm 2030)",
+      "dieuKien": []
+    },
+    {
+      "ma": "C18",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "45/CĐ-TTg",
+      "ngayBanHanh": "08/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ",
+      "dieuKien": [
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C19",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6660/VPCP-KGVX",
+      "ngayBanHanh": "09/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v triển khai hỗ trợ xóa nhà tạm, nhà dột nát cho con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học",
+      "dieuKien": []
+    },
+    {
+      "ma": "C20",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "364/TB-VPCP",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại Hội nghị trực tuyến toàn quốc sơ kết công tác 6 tháng đầu năm, phương hướng, nhiệm vụ 6 tháng cuối năm 2026 của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả",
+      "dieuKien": []
+    },
+    {
+      "ma": "C21",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "365/TB-VPCP",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với lãnh đạo Thành phố Hồ Chí Minh",
+      "dieuKien": []
+    },
+    {
+      "ma": "C22",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "46/CĐ-TTg",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về tiếp tục tăng cường công tác phòng, chống đuối nước đối với trẻ em",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C23",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "47/CĐ-TTg",
+      "ngayBanHanh": "11/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đường thủy đặc biệt nghiêm trọng trên địa bàn đặc khu Phú Quốc, tỉnh An Giang",
+      "dieuKien": []
+    },
+    {
+      "ma": "C24",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "367/TB-VPCP",
+      "ngayBanHanh": "10/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với Ban Thường vụ Tỉnh ủy Tây Ninh",
+      "dieuKien": []
+    },
+    {
+      "ma": "C25",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "368/TB-VPCP",
+      "ngayBanHanh": "11/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Phiên họp thứ nhất của Ban Chỉ đạo Trung ương thực hiện các Chương trình mục tiêu quốc gia",
+      "dieuKien": []
+    },
+    {
+      "ma": "C26",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6726/VPCP-CN",
+      "ngayBanHanh": "11/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v quy định về quản lý chi phí đầu tư xây dựng, định mức xây dựng và giá xây dựng đường sắt đô thị",
+      "dieuKien": []
+    },
+    {
+      "ma": "C27",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6789/VPCP-CN",
+      "ngayBanHanh": "13/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v Dự án đầu tư xây dựng đường Vành đai 5 - Vùng thủ đô Hà Nội",
+      "dieuKien": []
+    },
+    {
+      "ma": "C28",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "371/TB-VPCP",
+      "ngayBanHanh": "14/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại phiên họp thứ hai của Hội đồng Thi đua - Khen thưởng Trung ương nhiệm kỳ 2026-2031",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C29",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "10079/BTC-PTHT",
+      "ngayBanHanh": "14/07/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 09/7/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C30",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "48/CĐ-TTg",
+      "ngayBanHanh": "17/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Hà Nội",
+      "dieuKien": []
+    },
+    {
+      "ma": "C31",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "6918/VPCP-CN",
+      "ngayBanHanh": "16/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v đầu tư tuyến đường bộ cao tốc Bảo Hà - Lai Châu",
+      "dieuKien": []
+    },
+    {
+      "ma": "C32",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "380/TB-VPCP",
+      "ngayBanHanh": "17/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Phú Thọ",
+      "dieuKien": []
+    },
+    {
+      "ma": "C33",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soKyHieu": "381/TB-VPCP",
+      "ngayBanHanh": "17/07/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Lào Cai",
+      "dieuKien": []
+    },
+    {
+      "ma": "C34",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "49/CĐ-TTg",
+      "ngayBanHanh": "17/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc chủ động ứng phó với mưa lớn khu vực miền núi Bắc Bộ",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C35",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "50/CĐ-TTg",
+      "ngayBanHanh": "20/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc đẩy nhanh tiến độ triển khai xây dựng, bảo đảm chất lượng các trường phổ thông nội trú liên cấp Tiểu học và Trung học cơ sở tại các xã biên giới đất liền",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C36",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "51/CĐ-TTg",
+      "ngayBanHanh": "21/07/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C37",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "10836/BTC-PTHT",
+      "ngayBanHanh": null,
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 16/7/2026",
+      "dieuKien": [
+        "soVietTay"
+      ],
+      "ghiChu": "bản in ĐỂ TRỐNG ngày ('ngày ___ tháng 7 năm 2026'); cổng ghi 23/07/2026 — không có trên ảnh nên nhãn ngày là vắng mặt"
+    },
+    {
+      "ma": "C38",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "52/CĐ-TTg",
+      "ngayBanHanh": "07/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về triển khai công tác cơ cấu lại vốn nhà nước tại doanh nghiệp",
+      "dieuKien": [
+        "dauHoaToc",
+        "soVietTay"
+      ]
+    },
+    {
+      "ma": "C39",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "53/CĐ-TTg",
+      "ngayBanHanh": "12/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng đường bộ cao tốc tại khu vực Đông Nam Bộ và Tây Nam Bộ",
+      "dieuKien": [
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C40",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "12489/BTC-PTHT",
+      "ngayBanHanh": "14/08/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 06/8/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C41",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8240/VPCP-CN",
+      "ngayBanHanh": "16/08/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v báo cáo về dự thảo Nghị quyết và giải trình ý kiến của đại biểu Quốc hội tại Phiên họp Tổ đại biểu Quốc hội và Phiên họp toàn thể của Quốc hội, Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C42",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "55/CĐ-TTg",
+      "ngayBanHanh": "19/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Bảo đảm trật tự, an toàn giao thông trong dịp nghỉ lễ Quốc khánh 02-9 và tháng cao điểm an toàn giao thông cho học sinh đến trường",
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C43",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "12748/BTC-PTHT",
+      "ngayBanHanh": "18/08/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 13/8/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C44",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "56/CĐ-TTg",
+      "ngayBanHanh": "21/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về bảo đảm trật tự, an toàn giao thông đối với hoạt động kinh doanh vận tải bằng xe ô tô",
+      "dieuKien": [
+        "dauHoaToc",
+        "soVietTay"
+      ]
+    },
+    {
+      "ma": "C45",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "57/CĐ-TTg",
+      "ngayBanHanh": "21/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc tiếp tục chủ động ứng phó thiên tai, tập trung khắc phục nhanh hậu quả mưa lũ",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C46",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "58/CĐ-TTg",
+      "ngayBanHanh": "22/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc khẩn trương cập nhật, rà soát, tổng hợp phân loại và đề xuất giải pháp tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài",
+      "dieuKien": [
+        "dauHoaToc",
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C47",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "62/CĐ-TTg",
+      "ngayBanHanh": "31/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc thực hiện chế độ, chính sách đối với học sinh thuộc diện đối tượng chính sách, đối tượng yếu thế, có hoàn cảnh gia đình khó khăn; học sinh thuộc vùng đồng bào dân tộc thiểu số, khu vực có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn",
+      "dieuKien": [
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C48",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8931/VPCP-PL",
+      "ngayBanHanh": "29/08/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v Báo cáo tình hình triển khai tổng rà soát hệ thống VBQPPL",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C49",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "8948/VPCP-CN",
+      "ngayBanHanh": "01/09/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v bảo đảm an toàn giao thông và quy định xử phạt vi phạm giao thông trong lĩnh vực đường bộ",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C50",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "60/CĐ-TTg",
+      "ngayBanHanh": "29/08/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về việc đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng công trình đường bộ cao tốc tại khu vực phía Bắc",
+      "dieuKien": [
+        "dauHoaToc",
+        "soVietTay"
+      ]
+    },
+    {
+      "ma": "C51",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "63/CĐ-TTg",
+      "ngayBanHanh": "08/09/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C52",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "14071/BTC-PTHT",
+      "ngayBanHanh": "08/09/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 03/9/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "ghiChu": "ngày viết tay khó đọc, lấy theo cổng (08/09/2026), khớp thời điểm ký số 09/09/2026"
+    },
+    {
+      "ma": "C53",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "14464/BTC-PTHT",
+      "ngayBanHanh": "15/09/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 10/9/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C54",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "1129/TTg-KGVX",
+      "ngayBanHanh": "16/09/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "V/v triển khai Chỉ thị số 17/CT-TTg của Thủ tướng Chính phủ về khám sức khỏe cho người dân",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    },
+    {
+      "ma": "C55",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "9561/VPCP-KGVX",
+      "ngayBanHanh": "19/09/2026",
+      "coQuanBanHanh": "VĂN PHÒNG CHÍNH PHỦ",
+      "trichYeu": "V/v cung ứng sách giáo khoa năm học 2026-2027",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ]
+    },
+    {
+      "ma": "C56",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soKyHieu": "66/CĐ-TTg",
+      "ngayBanHanh": "21/09/2026",
+      "coQuanBanHanh": "THỦ TƯỚNG CHÍNH PHỦ",
+      "trichYeu": "V/v chủ động ứng phó, khắc phục hậu quả mưa lũ",
+      "dieuKien": [
+        "ngayVietTay",
+        "dauHoaToc",
+        "soVietTay"
+      ]
+    },
+    {
+      "ma": "C57",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soKyHieu": "14950/BTC-PTHT",
+      "ngayBanHanh": "22/09/2026",
+      "coQuanBanHanh": "BỘ TÀI CHÍNH",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 17/9/2026",
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ]
+    }
+  ],
+  "lichSuSua": [
+    {
+      "ma": "A10",
+      "co": "soVietTay",
+      "cu": true,
+      "moi": false,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T10:47:08.580Z"
+    },
+    {
+      "ma": "C38",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:00:32.940Z"
+    },
+    {
+      "ma": "C44",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:01:56.501Z"
+    },
+    {
+      "ma": "C46",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:02:24.465Z"
+    },
+    {
+      "ma": "C46",
+      "co": "ngayVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:02:24.465Z"
+    },
+    {
+      "ma": "C50",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:03:27.854Z"
+    },
+    {
+      "ma": "C56",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:04:41.357Z"
+    }
+  ],
+  "capNhatLuc": "2026-09-28T11:37:15+00:00"
+}

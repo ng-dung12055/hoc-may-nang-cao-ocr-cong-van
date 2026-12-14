@@ -1,0 +1,718 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --chart-grid: #e5e7eb;
+  --chart-label: #6b7280;
+  --chart-tooltip-bg: #ffffff;
+  --chart-tooltip-border: #e5e7eb;
+  --chart-tooltip-text: #111827;
+  --chart-dot-stroke: #ffffff;
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --chart-grid: #334155;
+  --chart-label: #94a3b8;
+  --chart-tooltip-bg: #111827;
+  --chart-tooltip-border: #475569;
+  --chart-tooltip-text: #f3f4f6;
+  --chart-dot-stroke: #111827;
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+@layer components {
+  .action-primary {
+    @apply w-full flex items-center justify-center gap-2 bg-blue-600 text-white py-2.5 px-3 rounded-xl text-sm font-semibold hover:bg-blue-700 transition-colors;
+  }
+
+  .action-secondary {
+    @apply w-full flex items-center justify-center gap-2 border border-gray-200 text-gray-600 py-2.5 px-3 rounded-xl text-sm font-medium hover:bg-gray-50 transition-colors;
+  }
+
+  .detail-input {
+    @apply w-full border border-gray-200 rounded-xl px-3 py-2.5 text-xs text-gray-700 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20;
+  }
+
+  .summary-label {
+    @apply text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-2;
+  }
+
+  .filter-field {
+    @apply block min-w-0;
+  }
+
+  .filter-field > span {
+    @apply block text-[11px] font-semibold text-gray-500 mb-1;
+  }
+
+  .filter-control {
+    @apply w-full h-9 border border-gray-200 rounded-lg bg-white px-2.5 text-xs text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20;
+  }
+
+  .registry-button {
+    @apply h-9 inline-flex items-center justify-center gap-1.5 border rounded-lg px-3 text-xs font-semibold transition-colors whitespace-nowrap;
+  }
+
+  .registry-th {
+    @apply px-3 py-3 font-semibold whitespace-nowrap;
+  }
+
+  .registry-td {
+    @apply px-3 py-2.5 text-xs align-middle;
+  }
+
+  .registry-density-compact .registry-td {
+    @apply py-2;
+  }
+
+  .registry-density-comfortable .registry-td {
+    @apply py-4;
+  }
+
+  .registry-badge {
+    @apply inline-flex items-center rounded border px-2 py-0.5 text-[11px] font-medium whitespace-nowrap;
+  }
+
+  .pagination-button {
+    @apply min-w-8 h-8 inline-flex items-center justify-center border border-gray-200 rounded-lg bg-white text-gray-600 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+}
+
+/* Dark mode coverage for legacy screens that use explicit Tailwind gray utilities. */
+.dark {
+  color-scheme: dark;
+}
+
+.dark .bg-white {
+  background-color: #111827 !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #0f172a !important;
+}
+
+.dark [class*="bg-gray-50/"],
+.dark .bg-slate-50 {
+  background-color: rgba(15, 23, 42, 0.86) !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1f2937 !important;
+}
+
+.dark .bg-gray-200 {
+  background-color: #374151 !important;
+}
+
+.dark .bg-gray-300 {
+  background-color: #475569 !important;
+}
+
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  color: #f3f4f6 !important;
+}
+
+.dark .text-gray-700,
+.dark .text-gray-600,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #d1d5db !important;
+}
+
+.dark .text-gray-500,
+.dark .text-slate-500 {
+  color: #aeb8c7 !important;
+}
+
+.dark .text-gray-400 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-gray-300 {
+  color: #cbd5e1 !important;
+}
+
+.dark .border-gray-50,
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300 {
+  border-color: #334155 !important;
+}
+
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-300 {
+  border-color: #334155 !important;
+}
+
+.dark .divide-gray-50 > :not(:last-child),
+.dark .divide-gray-100 > :not(:last-child) {
+  border-color: #334155 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #111827;
+  border-color: #475569 !important;
+  color: #f3f4f6 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+.dark select option {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+.dark .hover\:bg-gray-50:hover,
+.dark .hover\:bg-gray-100:hover,
+.dark .hover\:bg-gray-200:hover {
+  background-color: #263449 !important;
+}
+
+.dark [class*="hover:bg-gray-50"]:hover,
+.dark [class*="hover:bg-gray-100"]:hover {
+  background-color: #263449 !important;
+}
+
+.dark .bg-blue-50,
+.dark [class*="bg-blue-50/"] {
+  background-color: rgba(30, 64, 175, 0.22) !important;
+}
+
+.dark .bg-blue-100 {
+  background-color: rgba(37, 99, 235, 0.26) !important;
+}
+
+.dark .bg-indigo-50,
+.dark [class*="bg-indigo-50/"] {
+  background-color: rgba(67, 56, 202, 0.2) !important;
+}
+
+.dark .bg-indigo-100 {
+  background-color: rgba(79, 70, 229, 0.25) !important;
+}
+
+.dark .bg-purple-50,
+.dark [class*="bg-purple-50/"] {
+  background-color: rgba(126, 34, 206, 0.2) !important;
+}
+
+.dark .bg-purple-100 {
+  background-color: rgba(147, 51, 234, 0.24) !important;
+}
+
+.dark .bg-green-50,
+.dark [class*="bg-green-50/"] {
+  background-color: rgba(21, 128, 61, 0.2) !important;
+}
+
+.dark .bg-green-100 {
+  background-color: rgba(22, 163, 74, 0.24) !important;
+}
+
+.dark .bg-emerald-50,
+.dark [class*="bg-emerald-50/"] {
+  background-color: rgba(5, 150, 105, 0.2) !important;
+}
+
+.dark .bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.24) !important;
+}
+
+.dark .bg-teal-50,
+.dark [class*="bg-teal-50/"],
+.dark .bg-cyan-50 {
+  background-color: rgba(13, 148, 136, 0.2) !important;
+}
+
+.dark .bg-teal-100,
+.dark .bg-cyan-100 {
+  background-color: rgba(13, 148, 136, 0.25) !important;
+}
+
+.dark .bg-yellow-50,
+.dark .bg-amber-50,
+.dark [class*="bg-amber-50/"],
+.dark .bg-orange-50,
+.dark [class*="bg-orange-50/"] {
+  background-color: rgba(180, 83, 9, 0.2) !important;
+}
+
+.dark .bg-yellow-100,
+.dark .bg-amber-100,
+.dark .bg-orange-100 {
+  background-color: rgba(217, 119, 6, 0.23) !important;
+}
+
+.dark .bg-red-50,
+.dark [class*="bg-red-50/"] {
+  background-color: rgba(185, 28, 28, 0.2) !important;
+}
+
+.dark .bg-red-100 {
+  background-color: rgba(220, 38, 38, 0.22) !important;
+}
+
+.dark .bg-rose-50,
+.dark [class*="bg-rose-50/"] {
+  background-color: rgba(190, 18, 60, 0.2) !important;
+}
+
+.dark .bg-rose-100 {
+  background-color: rgba(225, 29, 72, 0.22) !important;
+}
+
+.dark .border-blue-100,
+.dark .border-blue-200,
+.dark .border-indigo-100,
+.dark .border-indigo-200,
+.dark .border-purple-100,
+.dark .border-purple-200 {
+  border-color: rgba(129, 140, 248, 0.4) !important;
+}
+
+.dark .border-green-100,
+.dark .border-green-200,
+.dark .border-emerald-100,
+.dark .border-emerald-200,
+.dark .border-teal-100,
+.dark .border-teal-200 {
+  border-color: rgba(52, 211, 153, 0.35) !important;
+}
+
+.dark .border-yellow-100,
+.dark .border-yellow-200,
+.dark .border-amber-100,
+.dark .border-amber-200,
+.dark .border-orange-100,
+.dark .border-orange-200 {
+  border-color: rgba(251, 191, 36, 0.35) !important;
+}
+
+.dark .border-red-100,
+.dark .border-red-200,
+.dark .border-red-300,
+.dark .border-rose-100,
+.dark .border-rose-200,
+.dark .border-rose-300 {
+  border-color: rgba(248, 113, 113, 0.35) !important;
+}
+
+.dark .text-blue-600,
+.dark .text-blue-700,
+.dark .text-blue-800,
+.dark .text-blue-900,
+.dark .text-indigo-600,
+.dark .text-indigo-700,
+.dark .text-indigo-800 {
+  color: #a5b4fc !important;
+}
+
+.dark .text-purple-600,
+.dark .text-purple-700,
+.dark .text-purple-800 {
+  color: #d8b4fe !important;
+}
+
+.dark .text-green-600,
+.dark .text-green-700,
+.dark .text-green-800,
+.dark .text-emerald-600,
+.dark .text-emerald-700,
+.dark .text-emerald-800,
+.dark .text-teal-600,
+.dark .text-teal-700,
+.dark .text-teal-800,
+.dark .text-cyan-600,
+.dark .text-cyan-700 {
+  color: #6ee7b7 !important;
+}
+
+.dark .text-yellow-600,
+.dark .text-yellow-700,
+.dark .text-amber-600,
+.dark .text-amber-700,
+.dark .text-amber-800,
+.dark .text-orange-600,
+.dark .text-orange-800,
+.dark .text-orange-900,
+.dark .text-orange-700 {
+  color: #fcd34d !important;
+}
+
+.dark .text-red-600,
+.dark .text-red-700,
+.dark .text-red-800,
+.dark .text-rose-600,
+.dark .text-rose-700,
+.dark .text-rose-800 {
+  color: #fca5a5 !important;
+}
+
+.dark .hover\:bg-emerald-100:hover {
+  background-color: rgba(16, 185, 129, 0.34) !important;
+}
+
+.dark .hover\:bg-rose-100:hover {
+  background-color: rgba(225, 29, 72, 0.32) !important;
+}
+
+.dark .settings-switch-thumb {
+  background-color: #ffffff !important;
+}
+
+/* Document reader chrome follows dark mode while the legal document remains paper-white. */
+.dark .document-reader-shell {
+  background-color: #0f172a !important;
+}
+
+.dark .document-reader-header {
+  background-color: rgba(17, 24, 39, 0.97) !important;
+  border-color: #334155 !important;
+}
+
+.dark .document-paper {
+  background-color: #ffffff !important;
+  color: #1f2937 !important;
+  border-color: #cbd5e1 !important;
+  color-scheme: light;
+}
+
+.dark .document-paper .text-gray-900,
+.dark .document-paper .text-gray-800,
+.dark .document-paper .text-gray-700,
+.dark .document-paper .text-gray-600,
+.dark .document-paper .text-gray-500 {
+  color: #374151 !important;
+}
+
+.dark .document-paper .bg-gray-500 {
+  background-color: #6b7280 !important;
+}
+
+.dark .document-paper .text-blue-800,
+.dark .document-paper .text-blue-900 {
+  color: #1e3a8a !important;
+}
+
+.dark .document-paper [class*="bg-blue-50"] {
+  background-color: rgba(239, 246, 255, 0.72) !important;
+}
+
+/* Receive-document workspace uses dark application chrome around a paper-white document. */
+.dark .receive-panel {
+  background-color: #111827 !important;
+  border-color: #334155 !important;
+}
+
+.dark .receive-document-viewer {
+  background-color: #0b1220 !important;
+}
+
+.dark .receive-tab-bar {
+  background-color: #1e293b !important;
+}
+
+.dark .receive-ocr-text {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #d1d5db !important;
+}
+
+.dark .receive-metadata-form {
+  scrollbar-color: #475569 #111827;
+}
+
+/* ---------------------------------------------------------------------------
+   Bản in giấy: chỉ in đúng trang văn bản.
+
+   Trước đây nút "In" trên màn văn bản đã phát hành gọi window.print() mà không có
+   một quy tắc @media print nào, nên máy in ra ảnh chụp cả giao diện: thanh điều
+   hướng, thanh bên, khối lịch sử xử lý. Khối văn bản được đánh dấu bằng lớp
+   .document-print-area; mọi thứ ngoài nó bị ẩn khi in.
+   -------------------------------------------------------------------------- */
+@media print {
+  /* Chỉ ẩn giao diện khi trang HIỆN CÓ khối văn bản để in. Không có điều kiện
+     `:has()` này thì mọi trang khác (bảng điều khiển, danh sách, cấu hình) in ra
+     một tờ trắng vì `body *` đã bị ẩn mà không còn gì được bật lại. */
+  body:has(.document-print-area) {
+    background: #fff !important;
+  }
+
+  body:has(.document-print-area) * {
+    visibility: hidden;
+  }
+
+  .document-print-area,
+  .document-print-area * {
+    visibility: visible;
+  }
+
+  .document-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0 !important;
+    background: #fff !important;
+    overflow: visible !important;
+  }
+
+  .document-print-area .document-paper {
+    max-width: 100% !important;
+    min-height: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 15mm;
+}
+
+/* ---------------------------------------------------------------------------
+   Ô CHỌN (select) — một kiểu dùng chung cho cả 41 chỗ trong ứng dụng.
+
+   Trước đây mỗi nơi tự khai class riêng nên góc cạnh mỗi chỗ một khác, và phần lớn
+   giữ nguyên mũi tên mặc định của hệ điều hành — chính chỗ trông thô nhất.
+
+   Dùng select:not([multiple]) chứ không phải select trần: độ ưu tiên (0,1,1) đủ
+   thắng một class Tailwind đơn lẻ như .rounded-lg, nên bo góc về một mức thống nhất
+   thay vì mỗi màn một kiểu. Ô chọn nhiều dòng thì để nguyên, vì nó không có mũi tên.
+
+   GIỚI HẠN CẦN BIẾT: chỉ tạo dáng được ô KHI ĐÓNG. Danh sách lúc BUNG RA do hệ điều
+   hành vẽ, CSS không với tới — muốn bo góc cả danh sách thì phải thay <select> bằng
+   một thành phần tự dựng, và đánh đổi bàn phím, đọc màn hình, cùng hành vi quen
+   thuộc trên điện thoại. Không tự ý đổi.
+   --------------------------------------------------------------------------- */
+select:not([multiple]) {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 0.625rem;
+  padding-right: 2.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%236b7280' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.7rem center;
+  background-size: 1.15rem 1.15rem;
+  cursor: pointer;
+  transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+select:not([multiple]):hover:not(:disabled) {
+  border-color: #9ca3af;
+}
+
+/* Vòng sáng khi focus phải THẤY ĐƯỢC: người dùng bàn phím dựa hẳn vào nó để biết
+   mình đang ở ô nào. Dùng box-shadow thay outline để bám đúng góc bo. */
+select:not([multiple]):focus,
+select:not([multiple]):focus-visible {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgb(59 130 246 / 0.18);
+}
+
+select:not([multiple]):disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.dark select:not([multiple]) {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2394a3b8' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+}
+
+.dark select:not([multiple]):hover:not(:disabled) {
+  border-color: #64748b !important;
+}
+
+.dark select:not([multiple]):focus {
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 3px rgb(96 165 250 / 0.22);
+}
+
+/* Bản thân danh sách bung ra thì hệ điều hành vẽ, nhưng MÀU của từng dòng vẫn đặt
+   được — thiếu phần này thì ở chế độ tối danh sách hiện chữ đen trên nền trắng. */
+select:not([multiple]) option {
+  padding: 0.4rem 0.5rem;
+}

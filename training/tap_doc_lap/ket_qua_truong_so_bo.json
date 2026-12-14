@@ -1,0 +1,5644 @@
+{
+  "moTa": "Trích xuất trường trên tập kiểm tra độc lập — gopKetQuaTrang() trên kết quả OCR cấu hình triển khai",
+  "soBo": true,
+  "cauHinh": {
+    "dichVu": "PaddleOCR DB + VietOCR vgg_transformer, trọng số lần 2 (sha256 f5b445e4...), beam search",
+    "anh": "pdf dựng ở 144 dpi (tương đương pdf.js scale 2)",
+    "batDau": "mọi trang của văn bản"
+  },
+  "soVanBanDaDo": 77,
+  "soVanBanChuaQuetDu": 0,
+  "chinh_A_B": {
+    "soKyHieu": {
+      "soVanBan": 20,
+      "coNhan": 20,
+      "coDoan": 18,
+      "TP": 17,
+      "FP": 1,
+      "FN": 3,
+      "precision": 0.9444,
+      "recall": 0.85,
+      "f1": 0.8947,
+      "ci95Precision": [
+        0.7424,
+        0.9901
+      ],
+      "ci95Recall": [
+        0.6396,
+        0.9476
+      ],
+      "ci95F1": [
+        0.7568,
+        1
+      ],
+      "tiLeBoTrong": 0.1,
+      "tiLeGanDung": 0.85
+    },
+    "ngayBanHanh": {
+      "soVanBan": 20,
+      "coNhan": 20,
+      "coDoan": 20,
+      "TP": 20,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "ci95Precision": [
+        0.8389,
+        1
+      ],
+      "ci95Recall": [
+        0.8389,
+        1
+      ],
+      "ci95F1": [
+        1,
+        1
+      ],
+      "tiLeBoTrong": 0,
+      "tiLeGanDung": 1
+    },
+    "coQuanBanHanh": {
+      "soVanBan": 20,
+      "coNhan": 20,
+      "coDoan": 20,
+      "TP": 16,
+      "FP": 4,
+      "FN": 4,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "ci95Precision": [
+        0.584,
+        0.9193
+      ],
+      "ci95Recall": [
+        0.584,
+        0.9193
+      ],
+      "ci95F1": [
+        0.6,
+        0.95
+      ],
+      "tiLeBoTrong": 0,
+      "tiLeGanDung": 0.8
+    },
+    "trichYeu": {
+      "soVanBan": 20,
+      "coNhan": 20,
+      "coDoan": 9,
+      "TP": 3,
+      "FP": 6,
+      "FN": 17,
+      "precision": 0.3333,
+      "recall": 0.15,
+      "f1": 0.2069,
+      "ci95Precision": [
+        0.1206,
+        0.6458
+      ],
+      "ci95Recall": [
+        0.0524,
+        0.3604
+      ],
+      "ci95F1": [
+        0,
+        0.4138
+      ],
+      "tiLeBoTrong": 0.55,
+      "tiLeGanDung": 0.2
+    },
+    "loaiVanBan": {
+      "soVanBan": 20,
+      "coNhan": 20,
+      "coDoan": 7,
+      "TP": 0,
+      "FP": 7,
+      "FN": 20,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "ci95Precision": [
+        0,
+        0.3543
+      ],
+      "ci95Recall": [
+        0,
+        0.1611
+      ],
+      "ci95F1": [
+        0,
+        0
+      ],
+      "tiLeBoTrong": 0.65,
+      "tiLeGanDung": 0
+    },
+    "gop4Truong": {
+      "soVanBan": 80,
+      "coNhan": 80,
+      "coDoan": 67,
+      "TP": 56,
+      "FP": 11,
+      "FN": 24,
+      "precision": 0.8358,
+      "recall": 0.7,
+      "f1": 0.7619,
+      "ci95Precision": [
+        0.7294,
+        0.9058
+      ],
+      "ci95Recall": [
+        0.5923,
+        0.7894
+      ],
+      "ci95F1": [
+        0.6667,
+        0.8477
+      ],
+      "tiLeBoTrong": 0.1625,
+      "tiLeGanDung": 0.7125
+    }
+  },
+  "tatCa": {
+    "soKyHieu": {
+      "soVanBan": 77,
+      "coNhan": 77,
+      "coDoan": 65,
+      "TP": 47,
+      "FP": 18,
+      "FN": 30,
+      "precision": 0.7231,
+      "recall": 0.6104,
+      "f1": 0.662,
+      "ci95Precision": [
+        0.6042,
+        0.8171
+      ],
+      "ci95Recall": [
+        0.4987,
+        0.7116
+      ],
+      "ci95F1": [
+        0.5547,
+        0.7639
+      ],
+      "tiLeBoTrong": 0.1558,
+      "tiLeGanDung": 0.6494
+    },
+    "ngayBanHanh": {
+      "soVanBan": 77,
+      "coNhan": 76,
+      "coDoan": 75,
+      "TP": 69,
+      "FP": 6,
+      "FN": 7,
+      "precision": 0.92,
+      "recall": 0.9079,
+      "f1": 0.9139,
+      "ci95Precision": [
+        0.8363,
+        0.9628
+      ],
+      "ci95Recall": [
+        0.8219,
+        0.9547
+      ],
+      "ci95F1": [
+        0.8477,
+        0.9673
+      ],
+      "tiLeBoTrong": 0.0263,
+      "tiLeGanDung": 0.9079
+    },
+    "coQuanBanHanh": {
+      "soVanBan": 77,
+      "coNhan": 77,
+      "coDoan": 77,
+      "TP": 56,
+      "FP": 21,
+      "FN": 21,
+      "precision": 0.7273,
+      "recall": 0.7273,
+      "f1": 0.7273,
+      "ci95Precision": [
+        0.6188,
+        0.8142
+      ],
+      "ci95Recall": [
+        0.6188,
+        0.8142
+      ],
+      "ci95F1": [
+        0.6234,
+        0.8182
+      ],
+      "tiLeBoTrong": 0,
+      "tiLeGanDung": 0.7273
+    },
+    "trichYeu": {
+      "soVanBan": 77,
+      "coNhan": 77,
+      "coDoan": 47,
+      "TP": 12,
+      "FP": 35,
+      "FN": 65,
+      "precision": 0.2553,
+      "recall": 0.1558,
+      "f1": 0.1935,
+      "ci95Precision": [
+        0.1525,
+        0.3951
+      ],
+      "ci95Recall": [
+        0.0915,
+        0.2529
+      ],
+      "ci95F1": [
+        0.0992,
+        0.2923
+      ],
+      "tiLeBoTrong": 0.3896,
+      "tiLeGanDung": 0.1688
+    },
+    "loaiVanBan": {
+      "soVanBan": 77,
+      "coNhan": 77,
+      "coDoan": 45,
+      "TP": 17,
+      "FP": 28,
+      "FN": 60,
+      "precision": 0.3778,
+      "recall": 0.2208,
+      "f1": 0.2787,
+      "ci95Precision": [
+        0.2511,
+        0.5237
+      ],
+      "ci95Recall": [
+        0.1427,
+        0.3254
+      ],
+      "ci95F1": [
+        0.1709,
+        0.3876
+      ],
+      "tiLeBoTrong": 0.4156,
+      "tiLeGanDung": 0.2208
+    },
+    "gop4Truong": {
+      "soVanBan": 308,
+      "coNhan": 307,
+      "coDoan": 264,
+      "TP": 184,
+      "FP": 80,
+      "FN": 123,
+      "precision": 0.697,
+      "recall": 0.5993,
+      "f1": 0.6445,
+      "ci95Precision": [
+        0.639,
+        0.7493
+      ],
+      "ci95Recall": [
+        0.5436,
+        0.6526
+      ],
+      "ci95F1": [
+        0.5895,
+        0.698
+      ],
+      "tiLeBoTrong": 0.1433,
+      "tiLeGanDung": 0.6124
+    }
+  },
+  "theoNhom": {
+    "A": {
+      "soKyHieu": {
+        "soVanBan": 12,
+        "coNhan": 12,
+        "coDoan": 10,
+        "TP": 9,
+        "FP": 1,
+        "FN": 3,
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8182,
+        "ci95Precision": [
+          0.5958,
+          0.9821
+        ],
+        "ci95Recall": [
+          0.4677,
+          0.9111
+        ],
+        "ci95F1": [
+          0.5714,
+          1
+        ],
+        "tiLeBoTrong": 0.1667,
+        "tiLeGanDung": 0.75
+      },
+      "ngayBanHanh": {
+        "soVanBan": 12,
+        "coNhan": 12,
+        "coDoan": 12,
+        "TP": 12,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "ci95Precision": [
+          0.7575,
+          1
+        ],
+        "ci95Recall": [
+          0.7575,
+          1
+        ],
+        "ci95F1": [
+          1,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 1
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 12,
+        "coNhan": 12,
+        "coDoan": 12,
+        "TP": 9,
+        "FP": 3,
+        "FN": 3,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "ci95Precision": [
+          0.4677,
+          0.9111
+        ],
+        "ci95Recall": [
+          0.4677,
+          0.9111
+        ],
+        "ci95F1": [
+          0.5,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.75
+      },
+      "trichYeu": {
+        "soVanBan": 12,
+        "coNhan": 12,
+        "coDoan": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 12,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.7935
+        ],
+        "ci95Recall": [
+          0,
+          0.2425
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.9167,
+        "tiLeGanDung": 0
+      },
+      "loaiVanBan": {
+        "soVanBan": 12,
+        "coNhan": 12,
+        "coDoan": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 12,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.7935
+        ],
+        "ci95Recall": [
+          0,
+          0.2425
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.9167,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 48,
+        "coNhan": 48,
+        "coDoan": 35,
+        "TP": 30,
+        "FP": 5,
+        "FN": 18,
+        "precision": 0.8571,
+        "recall": 0.625,
+        "f1": 0.7229,
+        "ci95Precision": [
+          0.7062,
+          0.9374
+        ],
+        "ci95Recall": [
+          0.4836,
+          0.7478
+        ],
+        "ci95F1": [
+          0.5897,
+          0.8372
+        ],
+        "tiLeBoTrong": 0.2708,
+        "tiLeGanDung": 0.625
+      }
+    },
+    "B": {
+      "soKyHieu": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 8,
+        "TP": 8,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "ci95Precision": [
+          0.6756,
+          1
+        ],
+        "ci95Recall": [
+          0.6756,
+          1
+        ],
+        "ci95F1": [
+          1,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 1
+      },
+      "ngayBanHanh": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 8,
+        "TP": 8,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "ci95Precision": [
+          0.6756,
+          1
+        ],
+        "ci95Recall": [
+          0.6756,
+          1
+        ],
+        "ci95F1": [
+          1,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 1
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 8,
+        "TP": 7,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "ci95Precision": [
+          0.5291,
+          0.9776
+        ],
+        "ci95Recall": [
+          0.5291,
+          0.9776
+        ],
+        "ci95F1": [
+          0.625,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.875
+      },
+      "trichYeu": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 8,
+        "TP": 3,
+        "FP": 5,
+        "FN": 5,
+        "precision": 0.375,
+        "recall": 0.375,
+        "f1": 0.375,
+        "ci95Precision": [
+          0.1368,
+          0.6943
+        ],
+        "ci95Recall": [
+          0.1368,
+          0.6943
+        ],
+        "ci95F1": [
+          0.125,
+          0.75
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.5
+      },
+      "loaiVanBan": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 6,
+        "TP": 0,
+        "FP": 6,
+        "FN": 8,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.3903
+        ],
+        "ci95Recall": [
+          0,
+          0.3244
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.25,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 32,
+        "coNhan": 32,
+        "coDoan": 32,
+        "TP": 26,
+        "FP": 6,
+        "FN": 6,
+        "precision": 0.8125,
+        "recall": 0.8125,
+        "f1": 0.8125,
+        "ci95Precision": [
+          0.6469,
+          0.9111
+        ],
+        "ci95Recall": [
+          0.6469,
+          0.9111
+        ],
+        "ci95F1": [
+          0.6875,
+          0.9375
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.8438
+      }
+    },
+    "C": {
+      "soKyHieu": {
+        "soVanBan": 57,
+        "coNhan": 57,
+        "coDoan": 47,
+        "TP": 30,
+        "FP": 17,
+        "FN": 27,
+        "precision": 0.6383,
+        "recall": 0.5263,
+        "f1": 0.5769,
+        "ci95Precision": [
+          0.4954,
+          0.7603
+        ],
+        "ci95Recall": [
+          0.3992,
+          0.6501
+        ],
+        "ci95F1": [
+          0.4444,
+          0.7037
+        ],
+        "tiLeBoTrong": 0.1754,
+        "tiLeGanDung": 0.5789
+      },
+      "ngayBanHanh": {
+        "soVanBan": 57,
+        "coNhan": 56,
+        "coDoan": 55,
+        "TP": 49,
+        "FP": 6,
+        "FN": 7,
+        "precision": 0.8909,
+        "recall": 0.875,
+        "f1": 0.8829,
+        "ci95Precision": [
+          0.7817,
+          0.949
+        ],
+        "ci95Recall": [
+          0.7637,
+          0.9381
+        ],
+        "ci95F1": [
+          0.7963,
+          0.9558
+        ],
+        "tiLeBoTrong": 0.0357,
+        "tiLeGanDung": 0.875
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 57,
+        "coNhan": 57,
+        "coDoan": 57,
+        "TP": 40,
+        "FP": 17,
+        "FN": 17,
+        "precision": 0.7018,
+        "recall": 0.7018,
+        "f1": 0.7018,
+        "ci95Precision": [
+          0.5734,
+          0.8047
+        ],
+        "ci95Recall": [
+          0.5734,
+          0.8047
+        ],
+        "ci95F1": [
+          0.5789,
+          0.8246
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.7018
+      },
+      "trichYeu": {
+        "soVanBan": 57,
+        "coNhan": 57,
+        "coDoan": 38,
+        "TP": 9,
+        "FP": 29,
+        "FN": 48,
+        "precision": 0.2368,
+        "recall": 0.1579,
+        "f1": 0.1895,
+        "ci95Precision": [
+          0.1299,
+          0.3921
+        ],
+        "ci95Recall": [
+          0.0854,
+          0.2736
+        ],
+        "ci95F1": [
+          0.0851,
+          0.303
+        ],
+        "tiLeBoTrong": 0.3333,
+        "tiLeGanDung": 0.1579
+      },
+      "loaiVanBan": {
+        "soVanBan": 57,
+        "coNhan": 57,
+        "coDoan": 38,
+        "TP": 17,
+        "FP": 21,
+        "FN": 40,
+        "precision": 0.4474,
+        "recall": 0.2982,
+        "f1": 0.3579,
+        "ci95Precision": [
+          0.3015,
+          0.6029
+        ],
+        "ci95Recall": [
+          0.1953,
+          0.4266
+        ],
+        "ci95F1": [
+          0.2247,
+          0.4894
+        ],
+        "tiLeBoTrong": 0.3333,
+        "tiLeGanDung": 0.2982
+      },
+      "gop4Truong": {
+        "soVanBan": 228,
+        "coNhan": 227,
+        "coDoan": 197,
+        "TP": 128,
+        "FP": 69,
+        "FN": 99,
+        "precision": 0.6497,
+        "recall": 0.5639,
+        "f1": 0.6038,
+        "ci95Precision": [
+          0.5808,
+          0.7129
+        ],
+        "ci95Recall": [
+          0.4988,
+          0.6268
+        ],
+        "ci95F1": [
+          0.5403,
+          0.6651
+        ],
+        "tiLeBoTrong": 0.1366,
+        "tiLeGanDung": 0.5771
+      }
+    }
+  },
+  "theoLoai": {
+    "Thông tư": {
+      "soKyHieu": {
+        "soVanBan": 10,
+        "coNhan": 10,
+        "coDoan": 8,
+        "TP": 8,
+        "FP": 0,
+        "FN": 2,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "ci95Precision": [
+          0.6756,
+          1
+        ],
+        "ci95Recall": [
+          0.4902,
+          0.9433
+        ],
+        "ci95F1": [
+          0.6667,
+          1
+        ],
+        "tiLeBoTrong": 0.2,
+        "tiLeGanDung": 0.8
+      },
+      "ngayBanHanh": {
+        "soVanBan": 10,
+        "coNhan": 10,
+        "coDoan": 10,
+        "TP": 10,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "ci95Precision": [
+          0.7225,
+          1
+        ],
+        "ci95Recall": [
+          0.7225,
+          1
+        ],
+        "ci95F1": [
+          1,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 1
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 10,
+        "coNhan": 10,
+        "coDoan": 10,
+        "TP": 8,
+        "FP": 2,
+        "FN": 2,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "ci95Precision": [
+          0.4902,
+          0.9433
+        ],
+        "ci95Recall": [
+          0.4902,
+          0.9433
+        ],
+        "ci95F1": [
+          0.5,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.8
+      },
+      "trichYeu": {
+        "soVanBan": 10,
+        "coNhan": 10,
+        "coDoan": 0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 10,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": null,
+        "ci95Recall": [
+          0,
+          0.2775
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 1,
+        "tiLeGanDung": 0
+      },
+      "loaiVanBan": {
+        "soVanBan": 10,
+        "coNhan": 10,
+        "coDoan": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 10,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.7935
+        ],
+        "ci95Recall": [
+          0,
+          0.2775
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.9,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 40,
+        "coNhan": 40,
+        "coDoan": 28,
+        "TP": 26,
+        "FP": 2,
+        "FN": 14,
+        "precision": 0.9286,
+        "recall": 0.65,
+        "f1": 0.7647,
+        "ci95Precision": [
+          0.7735,
+          0.9802
+        ],
+        "ci95Recall": [
+          0.4951,
+          0.7787
+        ],
+        "ci95F1": [
+          0.6349,
+          0.8732
+        ],
+        "tiLeBoTrong": 0.3,
+        "tiLeGanDung": 0.65
+      }
+    },
+    "Nghị định": {
+      "soKyHieu": {
+        "soVanBan": 2,
+        "coNhan": 2,
+        "coDoan": 2,
+        "TP": 1,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "ci95Precision": [
+          0.0945,
+          0.9055
+        ],
+        "ci95Recall": [
+          0.0945,
+          0.9055
+        ],
+        "ci95F1": [
+          0,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.5
+      },
+      "ngayBanHanh": {
+        "soVanBan": 2,
+        "coNhan": 2,
+        "coDoan": 2,
+        "TP": 2,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "ci95Precision": [
+          0.3424,
+          1
+        ],
+        "ci95Recall": [
+          0.3424,
+          1
+        ],
+        "ci95F1": [
+          1,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 1
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 2,
+        "coNhan": 2,
+        "coDoan": 2,
+        "TP": 1,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "ci95Precision": [
+          0.0945,
+          0.9055
+        ],
+        "ci95Recall": [
+          0.0945,
+          0.9055
+        ],
+        "ci95F1": [
+          0,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.5
+      },
+      "trichYeu": {
+        "soVanBan": 2,
+        "coNhan": 2,
+        "coDoan": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 2,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.7935
+        ],
+        "ci95Recall": [
+          0,
+          0.6576
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.5,
+        "tiLeGanDung": 0
+      },
+      "loaiVanBan": {
+        "soVanBan": 2,
+        "coNhan": 2,
+        "coDoan": 0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": null,
+        "ci95Recall": [
+          0,
+          0.6576
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 1,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 8,
+        "coNhan": 8,
+        "coDoan": 7,
+        "TP": 4,
+        "FP": 3,
+        "FN": 4,
+        "precision": 0.5714,
+        "recall": 0.5,
+        "f1": 0.5333,
+        "ci95Precision": [
+          0.2505,
+          0.8418
+        ],
+        "ci95Recall": [
+          0.2152,
+          0.7848
+        ],
+        "ci95F1": [
+          0.1429,
+          0.875
+        ],
+        "tiLeBoTrong": 0.125,
+        "tiLeGanDung": 0.5
+      }
+    },
+    "Công văn": {
+      "soKyHieu": {
+        "soVanBan": 28,
+        "coNhan": 28,
+        "coDoan": 25,
+        "TP": 17,
+        "FP": 8,
+        "FN": 11,
+        "precision": 0.68,
+        "recall": 0.6071,
+        "f1": 0.6415,
+        "ci95Precision": [
+          0.4841,
+          0.828
+        ],
+        "ci95Recall": [
+          0.4241,
+          0.7643
+        ],
+        "ci95F1": [
+          0.4528,
+          0.8148
+        ],
+        "tiLeBoTrong": 0.1071,
+        "tiLeGanDung": 0.7143
+      },
+      "ngayBanHanh": {
+        "soVanBan": 28,
+        "coNhan": 27,
+        "coDoan": 28,
+        "TP": 24,
+        "FP": 4,
+        "FN": 3,
+        "precision": 0.8571,
+        "recall": 0.8889,
+        "f1": 0.8727,
+        "ci95Precision": [
+          0.6851,
+          0.943
+        ],
+        "ci95Recall": [
+          0.7194,
+          0.9615
+        ],
+        "ci95F1": [
+          0.7407,
+          0.9818
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.8889
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 28,
+        "coNhan": 28,
+        "coDoan": 28,
+        "TP": 23,
+        "FP": 5,
+        "FN": 5,
+        "precision": 0.8214,
+        "recall": 0.8214,
+        "f1": 0.8214,
+        "ci95Precision": [
+          0.6441,
+          0.9212
+        ],
+        "ci95Recall": [
+          0.6441,
+          0.9212
+        ],
+        "ci95F1": [
+          0.6786,
+          0.9643
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.8214
+      },
+      "trichYeu": {
+        "soVanBan": 28,
+        "coNhan": 28,
+        "coDoan": 28,
+        "TP": 11,
+        "FP": 17,
+        "FN": 17,
+        "precision": 0.3929,
+        "recall": 0.3929,
+        "f1": 0.3929,
+        "ci95Precision": [
+          0.2357,
+          0.5759
+        ],
+        "ci95Recall": [
+          0.2357,
+          0.5759
+        ],
+        "ci95F1": [
+          0.2143,
+          0.5714
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.4286
+      },
+      "loaiVanBan": {
+        "soVanBan": 28,
+        "coNhan": 28,
+        "coDoan": 20,
+        "TP": 0,
+        "FP": 20,
+        "FN": 28,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.1611
+        ],
+        "ci95Recall": [
+          0,
+          0.1206
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.2857,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 112,
+        "coNhan": 111,
+        "coDoan": 109,
+        "TP": 75,
+        "FP": 34,
+        "FN": 36,
+        "precision": 0.6881,
+        "recall": 0.6757,
+        "f1": 0.6818,
+        "ci95Precision": [
+          0.596,
+          0.7674
+        ],
+        "ci95Recall": [
+          0.584,
+          0.7556
+        ],
+        "ci95F1": [
+          0.5946,
+          0.7658
+        ],
+        "tiLeBoTrong": 0.027,
+        "tiLeGanDung": 0.7117
+      }
+    },
+    "Thông báo": {
+      "soKyHieu": {
+        "soVanBan": 19,
+        "coNhan": 19,
+        "coDoan": 16,
+        "TP": 10,
+        "FP": 6,
+        "FN": 9,
+        "precision": 0.625,
+        "recall": 0.5263,
+        "f1": 0.5714,
+        "ci95Precision": [
+          0.3864,
+          0.8152
+        ],
+        "ci95Recall": [
+          0.3171,
+          0.7267
+        ],
+        "ci95F1": [
+          0.3429,
+          0.7778
+        ],
+        "tiLeBoTrong": 0.1579,
+        "tiLeGanDung": 0.5263
+      },
+      "ngayBanHanh": {
+        "soVanBan": 19,
+        "coNhan": 19,
+        "coDoan": 19,
+        "TP": 18,
+        "FP": 1,
+        "FN": 1,
+        "precision": 0.9474,
+        "recall": 0.9474,
+        "f1": 0.9474,
+        "ci95Precision": [
+          0.7536,
+          0.9906
+        ],
+        "ci95Recall": [
+          0.7536,
+          0.9906
+        ],
+        "ci95F1": [
+          0.8421,
+          1
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.9474
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 19,
+        "coNhan": 19,
+        "coDoan": 19,
+        "TP": 12,
+        "FP": 7,
+        "FN": 7,
+        "precision": 0.6316,
+        "recall": 0.6316,
+        "f1": 0.6316,
+        "ci95Precision": [
+          0.4104,
+          0.8085
+        ],
+        "ci95Recall": [
+          0.4104,
+          0.8085
+        ],
+        "ci95F1": [
+          0.4211,
+          0.8421
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.6316
+      },
+      "trichYeu": {
+        "soVanBan": 19,
+        "coNhan": 19,
+        "coDoan": 5,
+        "TP": 0,
+        "FP": 5,
+        "FN": 19,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.4345
+        ],
+        "ci95Recall": [
+          0,
+          0.1682
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.7368,
+        "tiLeGanDung": 0
+      },
+      "loaiVanBan": {
+        "soVanBan": 19,
+        "coNhan": 19,
+        "coDoan": 17,
+        "TP": 17,
+        "FP": 0,
+        "FN": 2,
+        "precision": 1,
+        "recall": 0.8947,
+        "f1": 0.9444,
+        "ci95Precision": [
+          0.8157,
+          1
+        ],
+        "ci95Recall": [
+          0.6861,
+          0.9706
+        ],
+        "ci95F1": [
+          0.8485,
+          1
+        ],
+        "tiLeBoTrong": 0.1053,
+        "tiLeGanDung": 0.8947
+      },
+      "gop4Truong": {
+        "soVanBan": 76,
+        "coNhan": 76,
+        "coDoan": 59,
+        "TP": 40,
+        "FP": 19,
+        "FN": 36,
+        "precision": 0.678,
+        "recall": 0.5263,
+        "f1": 0.5926,
+        "ci95Precision": [
+          0.551,
+          0.7831
+        ],
+        "ci95Recall": [
+          0.4155,
+          0.6346
+        ],
+        "ci95F1": [
+          0.4769,
+          0.7015
+        ],
+        "tiLeBoTrong": 0.2237,
+        "tiLeGanDung": 0.5263
+      }
+    },
+    "Công điện": {
+      "soKyHieu": {
+        "soVanBan": 18,
+        "coNhan": 18,
+        "coDoan": 14,
+        "TP": 11,
+        "FP": 3,
+        "FN": 7,
+        "precision": 0.7857,
+        "recall": 0.6111,
+        "f1": 0.6875,
+        "ci95Precision": [
+          0.5241,
+          0.9243
+        ],
+        "ci95Recall": [
+          0.3862,
+          0.797
+        ],
+        "ci95F1": [
+          0.4667,
+          0.8824
+        ],
+        "tiLeBoTrong": 0.2222,
+        "tiLeGanDung": 0.6111
+      },
+      "ngayBanHanh": {
+        "soVanBan": 18,
+        "coNhan": 18,
+        "coDoan": 16,
+        "TP": 15,
+        "FP": 1,
+        "FN": 3,
+        "precision": 0.9375,
+        "recall": 0.8333,
+        "f1": 0.8824,
+        "ci95Precision": [
+          0.7167,
+          0.9889
+        ],
+        "ci95Recall": [
+          0.6078,
+          0.9416
+        ],
+        "ci95F1": [
+          0.7273,
+          1
+        ],
+        "tiLeBoTrong": 0.1111,
+        "tiLeGanDung": 0.8333
+      },
+      "coQuanBanHanh": {
+        "soVanBan": 18,
+        "coNhan": 18,
+        "coDoan": 18,
+        "TP": 12,
+        "FP": 6,
+        "FN": 6,
+        "precision": 0.6667,
+        "recall": 0.6667,
+        "f1": 0.6667,
+        "ci95Precision": [
+          0.4375,
+          0.8372
+        ],
+        "ci95Recall": [
+          0.4375,
+          0.8372
+        ],
+        "ci95F1": [
+          0.4444,
+          0.8889
+        ],
+        "tiLeBoTrong": 0,
+        "tiLeGanDung": 0.6667
+      },
+      "trichYeu": {
+        "soVanBan": 18,
+        "coNhan": 18,
+        "coDoan": 13,
+        "TP": 1,
+        "FP": 12,
+        "FN": 17,
+        "precision": 0.0769,
+        "recall": 0.0556,
+        "f1": 0.0645,
+        "ci95Precision": [
+          0.0137,
+          0.3331
+        ],
+        "ci95Recall": [
+          0.0099,
+          0.2576
+        ],
+        "ci95F1": [
+          0,
+          0.2
+        ],
+        "tiLeBoTrong": 0.2778,
+        "tiLeGanDung": 0.0556
+      },
+      "loaiVanBan": {
+        "soVanBan": 18,
+        "coNhan": 18,
+        "coDoan": 7,
+        "TP": 0,
+        "FP": 7,
+        "FN": 18,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "ci95Precision": [
+          0,
+          0.3543
+        ],
+        "ci95Recall": [
+          0,
+          0.1759
+        ],
+        "ci95F1": [
+          0,
+          0
+        ],
+        "tiLeBoTrong": 0.6111,
+        "tiLeGanDung": 0
+      },
+      "gop4Truong": {
+        "soVanBan": 72,
+        "coNhan": 72,
+        "coDoan": 61,
+        "TP": 39,
+        "FP": 22,
+        "FN": 33,
+        "precision": 0.6393,
+        "recall": 0.5417,
+        "f1": 0.5865,
+        "ci95Precision": [
+          0.5139,
+          0.7483
+        ],
+        "ci95Recall": [
+          0.4274,
+          0.6517
+        ],
+        "ci95F1": [
+          0.4697,
+          0.7007
+        ],
+        "tiLeBoTrong": 0.1528,
+        "tiLeGanDung": 0.5417
+      }
+    }
+  },
+  "nguyenNhanLoi": {
+    "soKyHieu": {
+      "vietTay": 12,
+      "khac": 6,
+      "dauDen": 2,
+      "temKySo": 5,
+      "catCut": 2,
+      "saiVaiKyTu": 1,
+      "boTrong": 2
+    },
+    "ngayBanHanh": {
+      "vietTay": 6,
+      "doanKhiKhongCo": 1,
+      "khac": 1
+    },
+    "coQuanBanHanh": {
+      "temKySo": 19,
+      "khac": 2
+    },
+    "trichYeu": {
+      "khongDangVv": 30,
+      "khac": 11,
+      "catCut": 15,
+      "saiVaiKyTu": 1,
+      "dauDen": 2,
+      "temKySo": 6
+    }
+  },
+  "theoDieuKien": {
+    "soKyHieu_vietTay": {
+      "soVanBan": 34,
+      "coNhan": 34,
+      "coDoan": 26,
+      "TP": 22,
+      "FP": 4,
+      "FN": 12,
+      "precision": 0.8462,
+      "recall": 0.6471,
+      "f1": 0.7333,
+      "ci95Precision": [
+        0.6647,
+        0.9385
+      ],
+      "ci95Recall": [
+        0.4791,
+        0.7851
+      ],
+      "ci95F1": [
+        0.5818,
+        0.8615
+      ],
+      "tiLeBoTrong": 0.2353,
+      "tiLeGanDung": 0.7059
+    },
+    "soKyHieu_in": {
+      "soVanBan": 43,
+      "coNhan": 43,
+      "coDoan": 39,
+      "TP": 25,
+      "FP": 14,
+      "FN": 18,
+      "precision": 0.641,
+      "recall": 0.5814,
+      "f1": 0.6098,
+      "ci95Precision": [
+        0.4842,
+        0.7726
+      ],
+      "ci95Recall": [
+        0.4333,
+        0.7162
+      ],
+      "ci95F1": [
+        0.4578,
+        0.7529
+      ],
+      "tiLeBoTrong": 0.093,
+      "tiLeGanDung": 0.6047
+    },
+    "ngay_vietTay": {
+      "soVanBan": 31,
+      "coNhan": 31,
+      "coDoan": 29,
+      "TP": 25,
+      "FP": 4,
+      "FN": 6,
+      "precision": 0.8621,
+      "recall": 0.8065,
+      "f1": 0.8333,
+      "ci95Precision": [
+        0.6944,
+        0.945
+      ],
+      "ci95Recall": [
+        0.6372,
+        0.9081
+      ],
+      "ci95F1": [
+        0.6909,
+        0.9508
+      ],
+      "tiLeBoTrong": 0.0645,
+      "tiLeGanDung": 0.8065
+    },
+    "ngay_in": {
+      "soVanBan": 46,
+      "coNhan": 45,
+      "coDoan": 46,
+      "TP": 44,
+      "FP": 2,
+      "FN": 1,
+      "precision": 0.9565,
+      "recall": 0.9778,
+      "f1": 0.967,
+      "ci95Precision": [
+        0.8547,
+        0.988
+      ],
+      "ci95Recall": [
+        0.8843,
+        0.9961
+      ],
+      "ci95F1": [
+        0.9111,
+        1
+      ],
+      "tiLeBoTrong": 0,
+      "tiLeGanDung": 0.9778
+    }
+  },
+  "chiTiet": [
+    {
+      "ma": "A01",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 20,
+      "soTrang": 20,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "temKySoMau"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "36/2026/TT-BCT",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "30/06/2026",
+          "doan": "30/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ CÔNG THƯƠNG",
+          "doan": "Thời Gian Ký: 03.07.2026 14:12:15 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -1.6429
+        },
+        "trichYeu": {
+          "nhan": "Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp”",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A02",
+      "nhom": "A",
+      "loaiVanBan": "Nghị định",
+      "soTrangDung": 8,
+      "soTrang": 23,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "272/2026/NĐ-CP",
+          "doan": "CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.0714
+        },
+        "ngayBanHanh": {
+          "nhan": "04/07/2026",
+          "doan": "04/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "CHÍNH PHỦ",
+          "doan": "Hệ Cơ Quan Phát Hành: Văn Phòng Chính Phủ Cơ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -2.8889
+        },
+        "trichYeu": {
+          "nhan": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Nghị quyết số 253/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội về các cơ chế, chính sách phát triển năng lượng quốc gia giai đoạn 2026 - 2030",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Nghị định",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A03",
+      "nhom": "A",
+      "loaiVanBan": "Nghị định",
+      "soTrangDung": 4,
+      "soTrang": 26,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "315/2026/NĐ-CP",
+          "doan": "315/2026/NĐ-CP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "10/08/2026",
+          "doan": "10/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "CHÍNH PHỦ",
+          "doan": "CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định về kiểm định và kiểm tra an ninh thiết bị kỹ thuật bảo vệ bí mật nhà nước",
+          "doan": "Bàn giao đối tượng kiểm định, trong đó nêu cụ thể thời gian, địa điểm bàn giao đối tượng kiểm định. Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định thì đơn vị kiểm định yêu cầu",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.7561
+        },
+        "loaiVanBan": {
+          "nhan": "Nghị định",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A04",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 4,
+      "soTrang": 21,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "64/2026/TT-BGDĐT",
+          "doan": "64/2026/TT-BGDĐT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "10/08/2026",
+          "doan": "10/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+          "doan": "Bộ Giáo Dục và Đào Tạo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định mã số, chuẩn nghề nghiệp, bổ nhiệm, xếp lương và chế độ làm việc đối với giáo viên trung học nghề",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A05",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 4,
+      "soTrang": 13,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "103/2026/TT-BTC",
+          "doan": "103/2026/TT-BTC",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "17/07/2026",
+          "doan": "17/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Hướng dẫn về cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A06",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 4,
+      "soTrang": 27,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "98/2026/TT-BTC",
+          "doan": "98/2026/TT-BTC",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Ban hành Quy chế mẫu về kiểm toán nội bộ áp dụng cho cơ quan nhà nước, đơn vị sự nghiệp công lập",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A07",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 80,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "48/2026/TT-BKHCN",
+          "doan": "48/2026/TT-BKHCN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "01/08/2026",
+          "doan": "01/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+          "doan": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định trình tự, thủ tục xét tài trợ, đặt hàng và ký hợp đồng thực hiện nhiệm vụ nghiên cứu và phát triển công nghệ chiến lược thuộc Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt về công nghệ chiến lược",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A08",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 11,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "65/2026/TT-BGDĐT",
+          "doan": "65/2026/TT-BGDĐT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "11/08/2026",
+          "doan": "11/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+          "doan": "Bộ Giáo Dục và Đào Tạo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định về điều kiện, trình tự, thủ tục, thẩm quyền công nhận văn bằng do cơ sở giáo dục nước ngoài cấp để sử dụng tại Việt Nam",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A09",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 39,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "38/2026/TT-BKHCN",
+          "doan": "38/2026/TT-BKHCN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "01/07/2026",
+          "doan": "01/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+          "doan": "Bộ Khoa Học và Công Nghệ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định tiêu chí, điều kiện, thẩm quyền, trình tự, thủ tục cấp, thu hồi Giấy chứng nhận cơ sở ươm tạo công nghệ cao, công nghệ chiến lược, ươm tạo doanh nghiệp công nghệ cao, doanh nghiệp công nghệ chiến lược",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A10",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 20,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "temKySoMau"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "37/2026/TT-BCT",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "30/06/2026",
+          "doan": "30/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ CÔNG THƯƠNG",
+          "doan": "Thời Gian Ký: 03.07.2026 14:12:44 %07:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -1.6429
+        },
+        "trichYeu": {
+          "nhan": "Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A11",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 9,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "76/2026/TT-BQP",
+          "doan": "76/2026/TT-BQP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "18/06/2026",
+          "doan": "18/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ QUỐC PHÒNG",
+          "doan": "Bộ Quốc Phòng",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định tổ chức bộ máy của Cơ quan quản lý thi hành án hình sự, Cơ quan thi hành án hình sự, Cơ quan quản lý tạm giữ, tạm giam và cấm đi khỏi nơi cư trú trong Quân đội nhân dân",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "A12",
+      "nhom": "A",
+      "loaiVanBan": "Thông tư",
+      "soTrangDung": 3,
+      "soTrang": 8,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "78/2026/TT-BQP",
+          "doan": "78/2026/TT-BQP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "18/06/2026",
+          "doan": "18/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ QUỐC PHÒNG",
+          "doan": "Bộ Quốc Phòng",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Quy định việc tổ chức thăm gặp, làm việc đối với người bị tạm giữ, người bị tạm giam; chế độ ăn, ở và quản lý giam giữ người bị kết án tử hình đang bị tạm giam",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông tư",
+          "doan": "Quyết định",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.125
+        }
+      }
+    },
+    {
+      "ma": "B01",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "5655/VPCP-CĐS",
+          "doan": "5655/VPCP-CĐS",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "16/06/2026",
+          "doan": "16/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Thời Gian Ký: 17.06.2026 16:03:16:0307:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.9474
+        },
+        "trichYeu": {
+          "nhan": "V/v triển khai hoạt động của Ban Chỉ đạo quốc gia về phát triển ngành công nghiệp bán dẫn",
+          "doan": "Triển khai hoạt động của Ban Chỉ đạo quốc gia về phát triển ngành công nghiệp bán dẫn",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "B02",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8800/VPCP-PL",
+          "doan": "8800/VPCP-PL",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "26/08/2026",
+          "doan": "26/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v khẩn trương ban hành các văn bản quy định chi tiết luật, nghị quyết được Quốc hội khóa XVI thông qua tại Kỳ họp không thường lệ lần thứ nhất",
+          "doan": "Khẩn trương ban hành các văn bản quy định chi tiết luật, nghị quyết được Quốc hội khóa",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.6143
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "B03",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8730/BTC-PTHT",
+          "doan": "8730/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "24/06/2026",
+          "doan": "24/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 18/6/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "B04",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 142,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "11787/BTC-PTHT",
+          "doan": "11787/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "05/08/2026",
+          "doan": "05/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Báo cáo tình hình giải ngân chi tiết vốn NSNN năm 2025 thực hiện các CTMTQG",
+          "doan": "Báo cáo tình hình giải ngân chi tiết vốn NSNN năm 2025 thực hiện các CTMTQG",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "B05",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6696/VPCP-CN",
+          "doan": "6696/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v áp dụng và xây dựng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật đường sắt đô thị",
+          "doan": "Áp dụng và xây dựng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật đường sắt đô thị",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "B06",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "5973/VPCP-CN",
+          "doan": "5973/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "24/06/2026",
+          "doan": "24/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v triển khai đầu tư, xây dựng các trạm dừng nghỉ trên các tuyến đường bộ cao tốc",
+          "doan": "Triển khai đầu tư, xây dựng các trạm dừng nghị trên các tuyến đường bộ cao tốc",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.9872
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "B07",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6491/VPCP-CN",
+          "doan": "6491/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "06/07/2026",
+          "doan": "06/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v phương án tháo gỡ khó khăn vướng mắc về thời điểm tính tiền sử dụng đất, tiền thuê đất khi xác định giá trị quỹ đất thanh toán cho nhà đầu tư thực hiện dự án BT",
+          "doan": "Phương án tháo gỡ khó khăn vướng mắc về thời điểm tính tiền sử dụng đất, tiền thuê đất",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5375
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "B08",
+      "nhom": "B",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6436/VPCP-CN",
+          "doan": "6436/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "03/07/2026",
+          "doan": "03/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v báo cáo tình hình thực hiện Quyết định số 693/QĐ-TTg ngày 17 tháng 7 năm 2024 của Thủ tướng Chính phủ",
+          "doan": "Báo cáo tình hình thực hiện Quyết định số 693/QĐ-TTg ngày 17 tháng 7 năm 2024 của",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.802
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Quyết định",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C01",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 6,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "304/TB-VPCP",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "15/06/2026",
+          "doan": "15/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Thành phố Hồ Chí Minh",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C02",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 7,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "305/TB-VPCP",
+          "doan": "305/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "15/06/2026",
+          "doan": "15/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Quan Phát Hành: Văn Phòng Chính Phủ Cơ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Đồng Nai",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C03",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "dauDenDeChu",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "309/TB-VPCP",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "17/06/2026",
+          "doan": "17/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về tình hình triển khai tình hình triển khai thực hiện Dự án đường sắt Lào Cai - Hà Nội - Hải Phòng",
+          "doan": "Xây dựng trình Chính phủ ban hành Nghị quyết của Chính phủ sửa đổi Nghị quyết số 127/NQ-CP ngày 13/5/2025 triển khai Nghị quyết số 187/2025/QH15 của Quốc hội: Bộ Xây dựng chủ trì, phối hợp với các bộ, cơ quan",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1412
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C04",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "308/TB-VPCP",
+          "doan": "Cơ quan: VĂN PHÒNG CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.7273
+        },
+        "ngayBanHanh": {
+          "nhan": "17/06/2026",
+          "doan": "17/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "NGƯỜI KÝ: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về đầu tư nâng cấp hoàn thiện các tuyến đường bộ cao tốc đã đầu tư theo quy mô phân kỳ",
+          "doan": "Thời gian ký: 18.06.2026 11:41:07 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.0745
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C05",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 10,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8267/BTC-PTHT",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "17/06/2026",
+          "doan": "17/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 11/6/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "C06",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 6,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "314/TB-VPCP",
+          "doan": "314/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "19/06/2026",
+          "doan": "19/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà tại Hội nghị Ban Chỉ đạo triển khai các hoạt động kỷ niệm 80 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2027)",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C07",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "dauDenDeChu"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "325/TB-VPCP",
+          "doan": "325/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "24/06/2026",
+          "doan": "24/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu về việc tiếp thu, hoàn thiện dự thảo Quyết định của Thủ tướng Chính phủ phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm (KPI) về công tác xây dựng pháp luật",
+          "doan": "Tiếp thu, hoàn thiện dự thảo Quyết định của Thủ tướng Chính phủ phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm (KPI) về công tác xây dựng pháp luật",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.7339
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C08",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 4,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "43/CĐ-TTg",
+          "doan": "SỞ QUAN: VĂN PHÒNG CHÍNH PHỦ TIỆ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -1.6667
+        },
+        "ngayBanHanh": {
+          "nhan": "25/06/2026",
+          "doan": "25/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Người Ký: Cổng Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Về việc quyết liệt triển khai các biện pháp cấp bách về phòng cháy, chữa cháy rừng",
+          "doan": "Thời gian ký: 26.06.2026 14:14:36 %07:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1351
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Quyết định",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C09",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "332/TB-VPCP",
+          "doan": "332/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "26/06/2026",
+          "doan": "26/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về kiến nghị của Bộ Xây dựng giao cho Ủy ban nhân dân thành phố Hà Nội làm cơ quan chủ quản một số dự án đường sắt quốc gia khu vực Thành phố Hà Nội",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C10",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "732/TTg-CĐS",
+          "doan": "732/TTg-CĐS",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "26/06/2026",
+          "doan": "26/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v cắt giảm, đơn giản hóa TTHC dựa trên dữ liệu, chuyển đổi số.",
+          "doan": "Cắt giảm, đơn giản hóa TTHC dựa trên dữ liệu, chuyển đổi số",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C11",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "9091/BTC-PTHT",
+          "doan": "9091/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "30/06/2026",
+          "doan": "30/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 25/6/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "C12",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "343/TB-VPCP",
+          "doan": "343/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "01/07/2026",
+          "doan": "01/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo các công trình, dự án trọng điểm (Chuyên đề về giao thông vận tải)",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C13",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [
+        "dauDenDeChu"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "345/TB-VPCP",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "01/07/2026",
+          "doan": "01/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng, Trưởng Ban chỉ đạo điều hành giá tại cuộc họp Ban Chỉ đạo điều hành giá về kết quả công tác quản lý, điều hành giá Quý II và 6 tháng đầu năm 2026; định hướng công tác điều hành giá 6 tháng còn lại của năm 2026",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C14",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 12,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "329/TB-VPCP",
+          "doan": "329/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "24/06/2026",
+          "doan": "24/06/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận Phiên họp chuyên đề của Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và Đề án 06 về thúc đẩy phát triển khoa học, công nghệ, đổi mới sáng tạo",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C15",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "344/TB-VPCP",
+          "doan": "quan: VĂN PHÒNG CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.6364
+        },
+        "ngayBanHanh": {
+          "nhan": "01/07/2026",
+          "doan": "01/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "TRỜI KÝ: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ S",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4737
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp về dự án Luật Đấu giá tài sản (sửa đổi)",
+          "doan": "Thời gian kứ: 07.07.2026 15:26:20 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.098
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C16",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "9584/BTC-PTHT",
+          "doan": "9584/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "07/07/2026",
+          "doan": "07/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 02/7/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C17",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "357/TB-VPCP",
+          "doan": "357/TB-",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.6364
+        },
+        "ngayBanHanh": {
+          "nhan": "08/07/2026",
+          "doan": "08/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Chính phủ Hồ Quốc Dũng tại Hội nghị thúc đẩy triển khai Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026-2035 (giai đoạn I: từ năm 2026 đến năm 2030)",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C18",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "45/CĐ-TTg",
+          "doan": "45/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "08/07/2026",
+          "doan": "08/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Vản Phong Chinh Phu",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.3158
+        },
+        "trichYeu": {
+          "nhan": "Về việc đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ",
+          "doan": "Đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ Sục Thông Tin và truyến Thông Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.4595
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Kế hoạch",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C19",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6660/VPCP-KGVX",
+          "doan": "66660/VPCP-KGVX",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.9286
+        },
+        "ngayBanHanh": {
+          "nhan": "09/07/2026",
+          "doan": "09/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v triển khai hỗ trợ xóa nhà tạm, nhà dột nát cho con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học",
+          "doan": "Triển khai hỗ trợ xóa nhà tạm, nhà dột nát cho con đẻ của người hoạt động kháng chiến bị",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.7928
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C20",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "364/TB-VPCP",
+          "doan": "364/TB-",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.6364
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại Hội nghị trực tuyến toàn quốc sơ kết công tác 6 tháng đầu năm, phương hướng, nhiệm vụ 6 tháng cuối năm 2026 của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C21",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "365/TB-VPCP",
+          "doan": "hinhphu.vn",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Người Ký: Công Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với lãnh đạo Thành phố Hồ Chí Minh",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C22",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "46/CĐ-TTg",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về tiếp tục tăng cường công tác phòng, chống đuối nước đối với trẻ em",
+          "doan": "Tăng cường công tác phòng, chống đuối nước đối với trẻ em, trong đó yêu cầu quán triệt nghiêm túc công tác phòng, chống đuối nước trẻ em là nhiệm vụ trọng tâm",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.5217
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C23",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "47/CĐ-TTg",
+          "doan": "Thời gian kứ: 13.07.2026 09:10:27 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -2.7778
+        },
+        "ngayBanHanh": {
+          "nhan": "11/07/2026",
+          "doan": "11/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Người Ký: Công Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Về khắc phục hậu quả vụ tai nạn giao thông đường thủy đặc biệt nghiêm trọng trên địa bàn đặc khu Phú Quốc, tỉnh An Giang",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C24",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 7,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "367/TB-VPCP",
+          "doan": "Cơ quan: VĂN PHÒNG CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.7273
+        },
+        "ngayBanHanh": {
+          "nhan": "10/07/2026",
+          "doan": "10/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "NGƯỜI KÝ: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với Ban Thường vụ Tỉnh ủy Tây Ninh",
+          "doan": "Thời gian ký: 13.07.2026 14:44:59 %07:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.0965
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C25",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 12,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "368/TB-VPCP",
+          "doan": "368/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "11/07/2026",
+          "doan": "11/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Phiên họp thứ nhất của Ban Chỉ đạo Trung ương thực hiện các Chương trình mục tiêu quốc gia",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C26",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6726/VPCP-CN",
+          "doan": "Thời gian kử: 13.07.2026 16:23:32 %07:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -1.6667
+        },
+        "ngayBanHanh": {
+          "nhan": "11/07/2026",
+          "doan": "11/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Người Ký: Công Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "V/v quy định về quản lý chi phí đầu tư xây dựng, định mức xây dựng và giá xây dựng đường sắt đô thị",
+          "doan": "Quy định về quản lý chi phí đầu tư xây dựng, định mức xây dựng và Cục thông tim và truyền thông chính phủ giá xây dựng đường sắt đô thị ĐẾN GIÓ:..... Ngày.......1.3./.7.7.7./20",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1474
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Kế hoạch",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C27",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6789/VPCP-CN",
+          "doan": "hail: tho",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "13/07/2026",
+          "doan": "13/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Người Ký: Cổng Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "V/v Dự án đầu tư xây dựng đường Vành đai 5 - Vùng thủ đô Hà Nội",
+          "doan": "VĂN PHÒNG CHÍNH PHỦ Thời gian ký: 14.07.2026 16:07:43 %07:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.0877
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "C28",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 4,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "371/TB-VPCP",
+          "doan": "371/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "14/07/2026",
+          "doan": "06/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.7778
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại phiên họp thứ hai của Hội đồng Thi đua - Khen thưởng Trung ương nhiệm kỳ 2026-2031",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C29",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "10079/BTC-PTHT",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "14/07/2026",
+          "doan": "14/07/2020",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.8889
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 09/7/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C30",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "48/CĐ-TTg",
+          "doan": "- Y1",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        },
+        "ngayBanHanh": {
+          "nhan": "17/07/2026",
+          "doan": "17/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Người Ký: Cóng Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Hà Nội",
+          "doan": "Thời gian ký: 17.07.2026 14:36:36 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.117
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C31",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "6918/VPCP-CN",
+          "doan": "Thời gian kứ: 17.07.2026 15:16:55 407:00",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -1.75
+        },
+        "ngayBanHanh": {
+          "nhan": "16/07/2026",
+          "doan": "16/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Người Ký: Công Thông Tin Điện Tử Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.4211
+        },
+        "trichYeu": {
+          "nhan": "V/v đầu tư tuyến đường bộ cao tốc Bảo Hà - Lai Châu",
+          "doan": "Đầu tư tuyến đường bộ cao tốc Bảo Hà - Lai Châu",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "C32",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 6,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "380/TB-VPCP",
+          "doan": "380/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "17/07/2026",
+          "doan": "17/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Phú Thọ",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C33",
+      "nhom": "C",
+      "loaiVanBan": "Thông báo",
+      "soTrangDung": 3,
+      "soTrang": 7,
+      "dieuKien": [],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "381/TB-VPCP",
+          "doan": "381/TB-VPCP",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "17/07/2026",
+          "doan": "17/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Lào Cai",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Thông báo",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        }
+      }
+    },
+    {
+      "ma": "C34",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "49/CĐ-TTg",
+          "doan": "49/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "17/07/2026",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.2105
+        },
+        "trichYeu": {
+          "nhan": "Về việc chủ động ứng phó với mưa lớn khu vực miền núi Bắc Bộ",
+          "doan": "Chủ động ứng phó với mưa lớn khu vực miền núi Bắc Bộ THỦ TƯỚNG CHÍNH PHỦ điện: - Bộ trưởng các Bộ: Nông nghiệp và Môi trường, Quốc phòng, Công an",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.75
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C35",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "50/CĐ-TTg",
+          "doan": "50/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "20/07/2026",
+          "doan": "20/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.2105
+        },
+        "trichYeu": {
+          "nhan": "Về việc đẩy nhanh tiến độ triển khai xây dựng, bảo đảm chất lượng các trường phổ thông nội trú liên cấp Tiểu học và Trung học cơ sở tại các xã biên giới đất liền",
+          "doan": "Đẩy nhanh tiến độ triển khai xây dựng, bảo đảm chất lượng các trường phổ thông nội trú liên cấp Tiểu học và Trung học cơ sở tại các xã biên giới đất liền",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C36",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "51/CĐ-TTg",
+          "doan": "51/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "21/07/2026",
+          "doan": "21/07/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C37",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 13,
+      "dieuKien": [
+        "soVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "10836/BTC-PTHT",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": null,
+          "doan": "16/07/2026",
+          "coNhan": false,
+          "coDoan": true,
+          "ketQua": "THUA",
+          "giongKyTu": 0
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 16/7/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C38",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "52/CĐ-TTg",
+          "doan": "5 2 /CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "07/08/2026",
+          "doan": "07/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về triển khai công tác cơ cấu lại vốn nhà nước tại doanh nghiệp",
+          "doan": "Ban hành Kế hoạch cơ cấu lại vốn nhà nước tại doanh nghiệp giai đoạn 2026-2030 trên phạm vi toàn quốc, báo cáo Thủ tướng Chính phủ trong quý IV năm 2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.7937
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Quyết định",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C39",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "53/CĐ-TTg",
+          "doan": "53/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "12/08/2026",
+          "doan": "12/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về việc đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng đường bộ cao tốc tại khu vực Đông Nam Bộ và Tây Nam Bộ",
+          "doan": "Đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng đường bộ cao tốc tại khu vực Đông Nam Bộ và Tây Nam Bộ THỦ TƯỚNG CHÍNH PHỦ ĐIỆN:",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.7706
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C40",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "12489/BTC-PTHT",
+          "doan": "124 89/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "14/08/2026",
+          "doan": "19/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.8889
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "BỘ TÀI CHÍNH",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 06/8/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 06/8/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C41",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8240/VPCP-CN",
+          "doan": "8240/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "16/08/2026",
+          "doan": "16/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v báo cáo về dự thảo Nghị quyết và giải trình ý kiến của đại biểu Quốc hội tại Phiên họp Tổ đại biểu Quốc hội và Phiên họp toàn thể của Quốc hội, Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội",
+          "doan": "Báo cáo về dự thảo Nghị quyết và giải trình ý kiến của đại biểu Quốc hội tại Phiên họp Tổ đại biểu Quốc hội và",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.4059
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C42",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 4,
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "55/CĐ-TTg",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "19/08/2026",
+          "doan": "19/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Bảo đảm trật tự, an toàn giao thông trong dịp nghỉ lễ Quốc khánh 02-9 và tháng cao điểm an toàn giao thông cho học sinh đến trường",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C43",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 14,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "12748/BTC-PTHT",
+          "doan": "12748/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "18/08/2026",
+          "doan": "18/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 13/8/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C44",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 4,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "56/CĐ-TTg",
+          "doan": "56/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "21/08/2026",
+          "doan": "21/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về bảo đảm trật tự, an toàn giao thông đối với hoạt động kinh doanh vận tải bằng xe ô tô",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C45",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "57/CĐ-TTg",
+          "doan": "57/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "21/08/2026",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về việc tiếp tục chủ động ứng phó thiên tai, tập trung khắc phục nhanh hậu quả mưa lũ",
+          "doan": "Tiếp tục chủ động ứng phó thiên tai, tập trung khắc phục nhanh hậu quả mưa lũ THỦ TƯỚNG CHÍNH PHỦ điện:",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.6753
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C46",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 4,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "58/CĐ-TTg",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "22/08/2026",
+          "doan": "13/04/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.6667
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về việc khẩn trương cập nhật, rà soát, tổng hợp phân loại và đề xuất giải pháp tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài",
+          "doan": "Khẩn trương cập nhật, rà soát, tổng hợp phân loại và đề xuất giải pháp tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài THỦ TƯỚNG CHÍNH PHỦ ĐIỆN:",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.8077
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C47",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "62/CĐ-TTg",
+          "doan": "62/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "31/08/2026",
+          "doan": "31/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về việc thực hiện chế độ, chính sách đối với học sinh thuộc diện đối tượng chính sách, đối tượng yếu thế, có hoàn cảnh gia đình khó khăn; học sinh thuộc vùng đồng bào dân tộc thiểu số, khu vực có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn",
+          "doan": "Thực hiện chế độ, chính sách đối với học sinh thuộc diện đối tượng chính sách, đối tượng yếu thế, có hoàn cảnh gia đình khó khăn; học sinh thuộc vùng đồng bào dân tộc thiểu số, khu vực có điều kiện",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.8208
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.1111
+        }
+      }
+    },
+    {
+      "ma": "C48",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8931/VPCP-PL",
+          "doan": "8951/VPCP-PL",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.9167
+        },
+        "ngayBanHanh": {
+          "nhan": "29/08/2026",
+          "doan": "29/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v Báo cáo tình hình triển khai tổng rà soát hệ thống VBQPPL",
+          "doan": "Báo cáo tình hình triển khai tổng rà soát hệ thống VBQPPL",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C49",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "8948/VPCP-CN",
+          "doan": "8948/VPCP-CN",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "01/09/2026",
+          "doan": "01/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v bảo đảm an toàn giao thông và quy định xử phạt vi phạm giao thông trong lĩnh vực đường bộ",
+          "doan": "Bảo đảm an toàn giao thông và quy định xử phạt vi phạm giao thông trong lĩnh vực đường bộ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C50",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 3,
+      "soTrang": 3,
+      "dieuKien": [
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "60/CĐ-TTg",
+          "doan": "60/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "29/08/2026",
+          "doan": "29/08/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về việc đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng công trình đường bộ cao tốc tại khu vực phía Bắc",
+          "doan": "Đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng công trình đường bộ cao tốc tại khu vực phía Bắc THỦ TƯỚNG CHÍNH PHỦ ĐIỆN:",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.7549
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C51",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "soVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "63/CĐ-TTg",
+          "doan": "63/CĐ-TTg",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "08/09/2026",
+          "doan": "08/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C52",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 15,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "14071/BTC-PTHT",
+          "doan": "1407L/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.9286
+        },
+        "ngayBanHanh": {
+          "nhan": "08/09/2026",
+          "doan": "01/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.875
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 03/9/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C53",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 18,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "14464/BTC-PTHT",
+          "doan": "14464/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "15/09/2026",
+          "doan": "15/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "Bộ Tài Chính",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 10/9/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.5762
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    },
+    {
+      "ma": "C54",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 5,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "1129/TTg-KGVX",
+          "doan": "1129/TTg-KGVX",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "ngayBanHanh": {
+          "nhan": "16/09/2026",
+          "doan": "16/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v triển khai Chỉ thị số 17/CT-TTg của Thủ tướng Chính phủ về khám sức khỏe cho người dân",
+          "doan": "Triển khai Chỉ thị số 17/CT-TTg của Thủ tướng Chính phủ về khám sức khỏe cho người dân",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Báo cáo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.125
+        }
+      }
+    },
+    {
+      "ma": "C55",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 1,
+      "soTrang": 1,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "9561/VPCP-KGVX",
+          "doan": "VĂN PHÒNG CHÍNH PHỦ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.0714
+        },
+        "ngayBanHanh": {
+          "nhan": "19/09/2026",
+          "doan": "19/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "VĂN PHÒNG CHÍNH PHỦ",
+          "doan": "Cơ Quan Phát Hành: Văn Phòng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0
+        },
+        "trichYeu": {
+          "nhan": "V/v cung ứng sách giáo khoa năm học 2026-2027",
+          "doan": "Cung ứng sách giáo khoa năm học 2026-2027",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C56",
+      "nhom": "C",
+      "loaiVanBan": "Công điện",
+      "soTrangDung": 2,
+      "soTrang": 2,
+      "dieuKien": [
+        "ngayVietTay",
+        "dauHoaToc"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "66/CĐ-TTg",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        },
+        "ngayBanHanh": {
+          "nhan": "21/09/2026",
+          "doan": "21/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "THỦ TƯỚNG CHÍNH PHỦ",
+          "doan": "Thủ Tướng Chính Phủ",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v chủ động ứng phó, khắc phục hậu quả mưa lũ",
+          "doan": "Chủ động ứng phó, khắc phục hậu quả mưa lũ THỦ TƯỚNG CHÍNH PHỦ điện: - Chủ tịch Ủy ban nhân dân các tỉnh, thành phố",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": -0.6905
+        },
+        "loaiVanBan": {
+          "nhan": "Công điện",
+          "doan": null,
+          "coNhan": true,
+          "coDoan": false,
+          "ketQua": "BO_TRONG",
+          "giongKyTu": 0
+        }
+      }
+    },
+    {
+      "ma": "C57",
+      "nhom": "C",
+      "loaiVanBan": "Công văn",
+      "soTrangDung": 3,
+      "soTrang": 16,
+      "dieuKien": [
+        "soVietTay",
+        "ngayVietTay"
+      ],
+      "truong": {
+        "soKyHieu": {
+          "nhan": "14950/BTC-PTHT",
+          "doan": "1415P/BTC-PTHT",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.8571
+        },
+        "ngayBanHanh": {
+          "nhan": "22/09/2026",
+          "doan": "22/09/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "coQuanBanHanh": {
+          "nhan": "BỘ TÀI CHÍNH",
+          "doan": "BỘ TÀI CHÍNH",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "trichYeu": {
+          "nhan": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 17/9/2026",
+          "doan": "Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 17/9/2026",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "TP",
+          "giongKyTu": 1
+        },
+        "loaiVanBan": {
+          "nhan": "Công văn",
+          "doan": "Thông báo",
+          "coNhan": true,
+          "coDoan": true,
+          "ketQua": "SAI",
+          "giongKyTu": 0.375
+        }
+      }
+    }
+  ]
+}

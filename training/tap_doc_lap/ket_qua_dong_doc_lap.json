@@ -1,0 +1,354 @@
+{
+  "tap": "tap_doc_lap_12_van_ban",
+  "nguon": {
+    "nen": {
+      "trongSo": "(mô hình nền)",
+      "beam": false
+    },
+    "lan1": {
+      "trongSo": "training\\ket_qua\\ban_truoc_hoa.pth",
+      "beam": false
+    },
+    "lan2": {
+      "trongSo": "training\\ket_qua\\vgg_transformer_hanhchinh.pth",
+      "beam": false
+    }
+  },
+  "moHinh": {
+    "nen": {
+      "soDong": 1816,
+      "soVanBan": 12,
+      "soKyTu": 112362,
+      "cer": 0.004815,
+      "wer": 0.016562,
+      "dungNguyenDong": 0.829295,
+      "cerMacroTheoVanBan": 0.004529,
+      "ci95Cer_theoVanBan": [
+        0.003608,
+        0.006034
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.003409,
+        0.005657
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.004074,
+        0.005636
+      ],
+      "cerDongDai": 0.004621,
+      "soDongDai": 1476,
+      "cerCumTheThuc": 0.005013,
+      "soDongTheThuc": 31,
+      "theoVanBan": {
+        "A01": {
+          "soDong": 61,
+          "cer": 0.00451,
+          "wer": 0.020349,
+          "phanDong": 0.0336
+        },
+        "A02": {
+          "soDong": 177,
+          "cer": 0.006798,
+          "wer": 0.030087,
+          "phanDong": 0.0975
+        },
+        "A03": {
+          "soDong": 178,
+          "cer": 0.004468,
+          "wer": 0.016071,
+          "phanDong": 0.098
+        },
+        "A04": {
+          "soDong": 189,
+          "cer": 0.003024,
+          "wer": 0.013415,
+          "phanDong": 0.1041
+        },
+        "A05": {
+          "soDong": 182,
+          "cer": 0.00657,
+          "wer": 0.016878,
+          "phanDong": 0.1002
+        },
+        "A06": {
+          "soDong": 56,
+          "cer": 0.001003,
+          "wer": 0.004412,
+          "phanDong": 0.0308
+        },
+        "A07": {
+          "soDong": 186,
+          "cer": 0.002562,
+          "wer": 0.01124,
+          "phanDong": 0.1024
+        },
+        "A08": {
+          "soDong": 197,
+          "cer": 0.008122,
+          "wer": 0.022012,
+          "phanDong": 0.1085
+        },
+        "A09": {
+          "soDong": 182,
+          "cer": 0.002353,
+          "wer": 0.011219,
+          "phanDong": 0.1002
+        },
+        "A10": {
+          "soDong": 71,
+          "cer": 0.004708,
+          "wer": 0.023899,
+          "phanDong": 0.0391
+        },
+        "A11": {
+          "soDong": 165,
+          "cer": 0.004771,
+          "wer": 0.013182,
+          "phanDong": 0.0909
+        },
+        "A12": {
+          "soDong": 172,
+          "cer": 0.005456,
+          "wer": 0.013716,
+          "phanDong": 0.0947
+        }
+      }
+    },
+    "lan1": {
+      "soDong": 1816,
+      "soVanBan": 12,
+      "soKyTu": 112362,
+      "cer": 0.001077,
+      "wer": 0.003703,
+      "dungNguyenDong": 0.9587,
+      "cerMacroTheoVanBan": 0.001338,
+      "ci95Cer_theoVanBan": [
+        0.000809,
+        0.001454
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.000857,
+        0.001933
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.000799,
+        0.001388
+      ],
+      "cerDongDai": 0.001031,
+      "soDongDai": 1476,
+      "cerCumTheThuc": 0.005013,
+      "soDongTheThuc": 31,
+      "theoVanBan": {
+        "A01": {
+          "soDong": 61,
+          "cer": 0.003307,
+          "wer": 0.018895,
+          "phanDong": 0.0336
+        },
+        "A02": {
+          "soDong": 177,
+          "cer": 0.001789,
+          "wer": 0.008314,
+          "phanDong": 0.0975
+        },
+        "A03": {
+          "soDong": 178,
+          "cer": 0.000821,
+          "wer": 0.001205,
+          "phanDong": 0.098
+        },
+        "A04": {
+          "soDong": 189,
+          "cer": 0.00042,
+          "wer": 0.00115,
+          "phanDong": 0.1041
+        },
+        "A05": {
+          "soDong": 182,
+          "cer": 0.000927,
+          "wer": 0.003452,
+          "phanDong": 0.1002
+        },
+        "A06": {
+          "soDong": 56,
+          "cer": 0.001003,
+          "wer": 0.004412,
+          "phanDong": 0.0308
+        },
+        "A07": {
+          "soDong": 186,
+          "cer": 0.000939,
+          "wer": 0.004651,
+          "phanDong": 0.1024
+        },
+        "A08": {
+          "soDong": 197,
+          "cer": 0.000843,
+          "wer": 0.001693,
+          "phanDong": 0.1085
+        },
+        "A09": {
+          "soDong": 182,
+          "cer": 0.000523,
+          "wer": 0.000774,
+          "phanDong": 0.1002
+        },
+        "A10": {
+          "soDong": 71,
+          "cer": 0.0034,
+          "wer": 0.01761,
+          "phanDong": 0.0391
+        },
+        "A11": {
+          "soDong": 165,
+          "cer": 0.000954,
+          "wer": 0.001818,
+          "phanDong": 0.0909
+        },
+        "A12": {
+          "soDong": 172,
+          "cer": 0.001129,
+          "wer": 0.001663,
+          "phanDong": 0.0947
+        }
+      }
+    },
+    "lan2": {
+      "soDong": 1816,
+      "soVanBan": 12,
+      "soKyTu": 112362,
+      "cer": 0.000739,
+      "wer": 0.002787,
+      "dungNguyenDong": 0.970264,
+      "cerMacroTheoVanBan": 0.00097,
+      "ci95Cer_theoVanBan": [
+        0.000435,
+        0.001137
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.000469,
+        0.001598
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.00051,
+        0.001005
+      ],
+      "cerDongDai": 0.000649,
+      "soDongDai": 1476,
+      "cerCumTheThuc": 0.005013,
+      "soDongTheThuc": 31,
+      "theoVanBan": {
+        "A01": {
+          "soDong": 61,
+          "cer": 0.003608,
+          "wer": 0.020349,
+          "phanDong": 0.0336
+        },
+        "A02": {
+          "soDong": 177,
+          "cer": 0.001431,
+          "wer": 0.00673,
+          "phanDong": 0.0975
+        },
+        "A03": {
+          "soDong": 178,
+          "cer": 0.000456,
+          "wer": 0.001205,
+          "phanDong": 0.098
+        },
+        "A04": {
+          "soDong": 189,
+          "cer": 0.000252,
+          "wer": 0.000383,
+          "phanDong": 0.1041
+        },
+        "A05": {
+          "soDong": 182,
+          "cer": 0.000927,
+          "wer": 0.003452,
+          "phanDong": 0.1002
+        },
+        "A06": {
+          "soDong": 56,
+          "cer": 0.000334,
+          "wer": 0.001471,
+          "phanDong": 0.0308
+        },
+        "A07": {
+          "soDong": 186,
+          "cer": 0.00111,
+          "wer": 0.002713,
+          "phanDong": 0.1024
+        },
+        "A08": {
+          "soDong": 197,
+          "cer": 0.00046,
+          "wer": 0.001355,
+          "phanDong": 0.1085
+        },
+        "A09": {
+          "soDong": 182,
+          "cer": 0.000174,
+          "wer": 0.000774,
+          "phanDong": 0.1002
+        },
+        "A10": {
+          "soDong": 71,
+          "cer": 0.002354,
+          "wer": 0.011321,
+          "phanDong": 0.0391
+        },
+        "A11": {
+          "soDong": 165,
+          "cer": 0.00053,
+          "wer": 0.001364,
+          "phanDong": 0.0909
+        },
+        "A12": {
+          "soDong": 172,
+          "cer": 0.0,
+          "wer": 0.0,
+          "phanDong": 0.0947
+        }
+      }
+    }
+  },
+  "soCap": {
+    "nen->lan1": {
+      "soDongGhepCap": 1816,
+      "hieuCer": -0.003738,
+      "ci95HieuCer_theoVanBan": [
+        -0.004909,
+        -0.002572
+      ],
+      "soDongTotLen": 271,
+      "soDongXauDi": 27,
+      "soVanBanTotLen": 11,
+      "soVanBan": 12
+    },
+    "nen->lan2": {
+      "soDongGhepCap": 1816,
+      "hieuCer": -0.004076,
+      "ci95HieuCer_theoVanBan": [
+        -0.005291,
+        -0.002841
+      ],
+      "soDongTotLen": 281,
+      "soDongXauDi": 15,
+      "soVanBanTotLen": 12,
+      "soVanBan": 12
+    },
+    "lan1->lan2": {
+      "soDongGhepCap": 1816,
+      "hieuCer": -0.000338,
+      "ci95HieuCer_theoVanBan": [
+        -0.000568,
+        -0.000149
+      ],
+      "soDongTotLen": 29,
+      "soDongXauDi": 9,
+      "soVanBanTotLen": 9,
+      "soVanBan": 12
+    }
+  }
+}

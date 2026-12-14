@@ -1,0 +1,22 @@
+# Chứng thư CA là DER NHỊ PHÂN, không phải văn bản.
+#
+# Git trên Windows mặc định core.autocrlf=true nên nó "sửa" dấu xuống dòng trong
+# mọi tệp nó tưởng là văn bản. Byte 0x0A nằm giữa một chứng thư DER bị đổi thành
+# 0x0D 0x0A là chứng thư hỏng — và hỏng IM LẶNG: máy vừa commit vẫn chạy tốt vì tệp
+# trên đĩa còn nguyên, chỉ máy nào CLONE VỀ mới nhận bản hỏng. Khi đó mọi chữ ký của
+# cơ quan nhà nước tụt về "chưa xác định tin cậy" mà không ai hiểu vì sao.
+*.crt binary
+*.cer binary
+*.der binary
+*.pdf binary
+
+# SQL và script shell luôn checkout ở dạng LF, trên mọi máy.
+#
+# Sổ migration từng băm nguyên byte của tệp .sql, nên cùng một commit checkout trên
+# Windows (CRLF) và trên Linux/CI (LF) ra hai mã băm — phát hành API từ một bản
+# checkout CRLF đã làm production dừng lúc khởi động (18/10/2026). Bộ kiểm nay đã bỏ
+# qua khác biệt xuống dòng (soMigration.cacMaBamHopLe); dòng này để tệp trên đĩa
+# của mọi máy cũng giống nhau. Script .sh chạy bằng bash trên máy chủ: CRLF làm
+# bash vấp "$'\r': command not found".
+*.sql text eol=lf
+*.sh text eol=lf

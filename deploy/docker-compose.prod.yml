@@ -1,0 +1,155 @@
+# Triển khai production trên VPS dùng chung với các dịch vụ khác.
+#
+# Nguyên tắc để không đụng vào hệ thống đang chạy trên cùng máy chủ:
+#   · PostgreSQL KHÔNG mở cổng ra host — máy chủ đã có một PostgreSQL riêng ở 5432.
+#     Container này chỉ nói chuyện với API qua mạng nội bộ của Docker.
+#   · API chỉ lắng nghe trên 127.0.0.1 — nginx của máy chủ là lớp duy nhất ra Internet.
+#   · Tên container và volume mang tiền tố riêng để không trùng dịch vụ khác.
+#   · Giao diện là file tĩnh, do nginx sẵn có phục vụ — không chạy thêm container web
+#     (RAM trên máy chủ này còn hạn chế).
+
+name: qlcv-ocr-cks
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: qlcv_prod_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-qlcv_ocr_cks}
+      POSTGRES_USER: ${POSTGRES_USER:-qlcv_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD bắt buộc phải đặt}
+    volumes:
+      - qlcv_prod_pgdata:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-qlcv_user} -d ${POSTGRES_DB:-qlcv_ocr_cks}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./services/api
+    container_name: qlcv_prod_api
+    restart: unless-stopped
+    # Chỉ mở trên loopback: Internet vào qua nginx, không truy cập thẳng cổng này được
+    ports:
+      - "127.0.0.1:${API_PORT:-4100}:4000"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-qlcv_user}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-qlcv_ocr_cks}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET bắt buộc, tối thiểu 32 ký tự}
+      TOKEN_TTL: ${TOKEN_TTL:-8h}
+      CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS bắt buộc, ví dụ https://ocr.example.com}
+      # Chưa nối cổng SMS/email thì để "none": giao diện sẽ không mở luồng OTP không thể hoàn thành
+      OTP_DELIVERY: ${OTP_DELIVERY:-none}
+      NODE_ENV: production
+      FILE_STORAGE_DIR: /app/data/files
+      # GHIM CUNG, khong doc tu .env. Sau khi bo ma xac nhan, tran theo IP la mot
+      # trong hai lop con lai chan quet tai khoan — de no doc bien moi truong thi
+      # mot bien lac tren may chu (hoac dat 0) la tat sach lop do ma khong ai thay.
+      LOGIN_RATE_LIMIT: "20"
+    volumes:
+      - qlcv_prod_files:/app/data/files
+      # API tự chạy 02_nang_cap.sql lúc khởi động để database đã có dữ liệu bắt kịp
+      # mã nguồn — Postgres chỉ chạy thư mục init khi thư mục dữ liệu còn rỗng, nên
+      # cột thêm vào 01_schema.sql không bao giờ tới được máy chủ này. Cùng một tệp
+      # với postgres bên trên, cố ý: chép sang chỗ khác là bắt đầu lệch.
+      - ./database/init:/app/database/init:ro
+      # Sổ migration có phiên bản và đường lùi — xem soMigration.js
+      - ./database/migrations:/app/database/migrations:ro
+      # Kết quả đo độ chính xác OCR trên bộ chuẩn, để màn báo cáo đọc
+      - ./database/moc-do:/app/database/moc-do:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:4000/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Dịch vụ OCR chính xác cao (PaddleOCR phát hiện vùng chữ + VietOCR nhận dạng).
+  # Chạy bằng profile riêng để `docker compose up -d` mặc định không kéo theo —
+  # đây là thành phần nặng nhất, chỉ bật khi máy chủ đủ tài nguyên.
+  #   Bật:  docker compose --profile ocr up -d ocr-service
+  #   Tắt:  docker compose stop ocr-service
+  ocr-service:
+    build: ./services/ocr-service
+    container_name: qlcv_prod_ocr
+    restart: unless-stopped
+    profiles: ["ocr"]
+    # Chỉ loopback: nginx là lớp duy nhất ra Internet
+    ports:
+      - "127.0.0.1:${OCR_SERVICE_PORT:-8001}:8000"
+    environment:
+      VIETOCR_MODEL: ${VIETOCR_MODEL:-vgg_transformer}
+      # Trọng số đã tinh chỉnh trên 14.295 ảnh dòng cắt từ công văn scan thật. Đo
+      # trên 5 văn bản để riêng, không dòng nào lọt vào huấn luyện: tỉ lệ lỗi ký tự
+      # 1,28% -> 0,94%. Trên cả trang: 1,35% -> 0,58% (ảnh chụp) và 3,44% -> 2,27%
+      # (bản scan). Xem training/README.md.
+      #
+      # Sai đường dẫn thì dịch vụ DỪNG HẲN chứ không lặng lẽ quay về mô hình nền —
+      # chạy nhầm mô hình mà không biết là kiểu hỏng khó lần ra nhất.
+      VIETOCR_WEIGHTS: ${VIETOCR_WEIGHTS:-/trong_so/vgg_transformer_hanhchinh.pth}
+      # Các tham số chất lượng nhận dạng — giá trị mặc định đã đo trên bản scan
+      # thật, xem chú thích trong services/ocr-service/main.py trước khi đổi
+      OCR_DET_SIDE_LEN: ${OCR_DET_SIDE_LEN:-960}
+      # 0 = suy trần tỉ lệ cắt dòng từ chính cấu hình vietocr (image_max_width /
+      # image_height, trừ một bước làm tròn). Đừng ghim số tay ở đây: đổi
+      # VIETOCR_MAX_WIDTH mà quên sửa số này là cắt sai ngay.
+      OCR_MAX_CROP_ASPECT: ${OCR_MAX_CROP_ASPECT:-0}
+      # Lề nền chừa quanh dòng chữ trước khi nhận dạng, tính theo chiều cao dòng.
+      # Đây là tham số có sức nặng lớn nhất với chất lượng đọc — quét cả dải rồi
+      # mới chốt 0,12, xem bảng số đo trong main.py.
+      OCR_CROP_MARGIN: ${OCR_CROP_MARGIN:-0.12}
+      VIETOCR_BEAMSEARCH: ${VIETOCR_BEAMSEARCH:-1}
+      # Số luồng tính toán, phải khớp với trần cpus bên dưới thì mới dùng hết phần
+      # được cấp. Chừa lại 1 trên 4 nhân cho nginx và các website khác trên cùng máy.
+      # Số lượt OCR chạy SONG SONG. GIỮ 1 — đây là chốt an toàn, không phải nút
+      # tăng thông lượng.
+      #
+      # Trước đây biến này không được truyền vào, nên đặt trong .env cũng vô tác
+      # dụng. Nối được vào rồi thì đo ra ngay điều quan trọng hơn: đặt 2 và bắn hai
+      # yêu cầu cùng lúc thì tiến trình nhận SIGSEGV và CHẾT HẲN — cả dịch vụ đổ,
+      # không riêng yêu cầu thứ hai, và mất gần hai phút nạp lại mô hình.
+      #
+      # PaddlePaddle vẫn cảnh báo điều này ở mỗi lần khởi động: bản dựng của nó
+      # không gọi song song được từ nhiều luồng trong cùng một tiến trình.
+      #
+      # Xem chú thích dài trong services/ocr-service/main.py trước khi đổi số này.
+      OCR_SONG_SONG: ${OCR_SONG_SONG:-1}
+      # Bao nhieu tep duoc XEP HANG cho toi luot. Vuot tran thi tra 503 ngay.
+      #
+      # Khong chan thi hang doi dai vo han, ma moi tep mat 60-120 giay va chi chay
+      # duoc mot luot mot luc. Do duoc tren may chu: hang vuot 600 giay thi nginx cat
+      # thanh 504, nguoi dung tuong that bai nen bam lai, va moi lan bam lai lam cham
+      # them cho tat ca. Tra loi 'dang ban' ngay thi ho biet de doi.
+      OCR_TRAN_HANG_DOI: ${OCR_TRAN_HANG_DOI:-3}
+      OMP_NUM_THREADS: ${OCR_THREADS:-3}
+      MKL_NUM_THREADS: ${OCR_THREADS:-3}
+    volumes:
+      # Trọng số 151MB — không nhét vào image để lần phát hành nào cũng phải đẩy lại
+      # từng ấy dữ liệu qua mạng. Tệp nằm ngoài git (dựng lại được bằng
+      # training/tinh_chinh.py), scripts/deploy-vps.sh ocr lo việc đưa lên máy chủ.
+      - ./services/ocr-service/trong_so:/trong_so:ro
+    deploy:
+      resources:
+        limits:
+          # Trần cứng: OCR có phình bộ nhớ thì Docker kill riêng nó, không để
+          # kernel OOM-killer chọn nhầm dịch vụ khác trên cùng máy chủ
+          memory: ${OCR_MEMORY_LIMIT:-2500m}
+          # 3 trên 4 nhân. Trần này là chốt chặn cứng: dù OCR có ngốn bao nhiêu
+          # thì vẫn luôn còn trọn một nhân cho nginx và bốn website khác, nên
+          # trang của họ không bao giờ bị bỏ đói. Hạ nhanh bằng biến môi trường
+          # nếu thấy máy chủ căng.
+          cpus: "${OCR_CPUS:-3.0}"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+
+volumes:
+  qlcv_prod_pgdata:
+  qlcv_prod_files:

@@ -1,0 +1,155 @@
+name: CI
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+
+jobs:
+  # Kiểm tra tĩnh + unit test: nhanh, không cần hạ tầng
+  build-and-unit:
+    name: Biên dịch và kiểm thử đơn vị
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Cài đặt phụ thuộc
+        run: npm ci
+
+      - name: Kiểm tra kiểu TypeScript (strict)
+        run: npm run typecheck
+
+      - name: Kiểm thử đơn vị bộ tách trường OCR
+        run: npm run test:unit
+
+      # layout.py và cat_dong.py chỉ dùng thư viện chuẩn nên không cần cài gì thêm
+      # — đó là lý do chúng được tách khỏi main.py, vốn kéo theo PaddleOCR và
+      # PyTorch vài GB.
+      - name: Cài Python cho kiểm thử hình học
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kiểm thử phân vùng khối thể thức công văn
+        run: python services/ocr-service/tests/test_layout.py
+
+      - name: Kiểm thử chọn nhát cắt ảnh dòng dài
+        run: python services/ocr-service/tests/test_cat_dong.py
+
+      - name: Đóng gói bản phát hành
+        run: npm run build:fast
+
+      - name: Bảo đảm bundle không chứa mật khẩu demo
+        run: |
+          if grep -rlE "admin123|vtdv123|ld123" dist/assets/*.js; then
+            echo "::error::Mật khẩu demo bị lọt vào gói phát hành"
+            exit 1
+          fi
+          echo "Bundle sạch — không có mật khẩu demo"
+
+      # Thiếu mấy tệp này thì mọi công văn quét đen trắng (CCITT G4/JBIG2) và ảnh
+      # JPEG2000 dựng ra trang TRẮNG TRƠN mà không báo lỗi gì. Nội dung bản vá nằm
+      # trong vite.config.ts, còn đây là chốt để không ai gỡ nhầm.
+      - name: Bảo đảm gói có tài nguyên pdfjs nạp lúc chạy
+        run: |
+          for tep in pdfjs-wasm/jbig2.wasm pdfjs-wasm/openjpeg.wasm; do
+            if [ ! -f "dist/$tep" ]; then
+              echo "::error::Thiếu dist/$tep — PDF quét sẽ dựng ra trang trắng"
+              exit 1
+            fi
+          done
+          for thu in pdfjs-fonts pdfjs-cmaps; do
+            if [ -z "$(ls -A dist/$thu 2>/dev/null)" ]; then
+              echo "::error::Thiếu dist/$thu — PDF không nhúng phông sẽ dựng sai mặt chữ"
+              exit 1
+            fi
+          done
+          echo "Đủ tài nguyên pdfjs"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+
+  # Kiểm thử đầu-cuối: dựng PostgreSQL + API + web dev server thật rồi chạy Playwright
+  e2e:
+    name: Kiểm thử đầu-cuối
+    runs-on: ubuntu-latest
+    needs: build-and-unit
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Cài đặt phụ thuộc
+        run: npm ci
+
+      - name: Cài trình duyệt Chromium cho Playwright
+        # playwright-core CHỨ KHÔNG PHẢI playwright. Kho này chỉ phụ thuộc
+        # playwright-core (bản 1.49.1), nên `npx playwright install` sẽ tải về gói
+        # `playwright` BẢN MỚI NHẤT rồi cài trình duyệt theo bản đó — một số hiệu
+        # khác hẳn. Sau đó chromium.executablePath() của playwright-core 1.49.1 đi
+        # tìm số hiệu của chính nó, không thấy, và 7 trên 8 bộ kiểm thử đổ với câu
+        # "Khong tim thay Chromium" trong khi bước cài vẫn báo thành công.
+        run: npx playwright-core install --with-deps chromium
+
+      # Chạy sớm, ngay sau khi có trình duyệt: bài này không cần database hay API,
+      # mà lỗi nó canh thì chặn đứng toàn bộ nghiệp vụ tiếp nhận công văn giấy.
+      - name: Kiểm thử dựng ảnh trang PDF trong trình duyệt
+        run: npm run test:browser
+
+      - name: Dựng PostgreSQL và API
+        env:
+          JWT_SECRET: ci-secret-chi-dung-trong-kiem-thu-toi-thieu-32-ky-tu
+          LOGIN_RATE_LIMIT: "500"
+        run: |
+          docker compose up -d --build postgres api
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:4000/health > /dev/null; then
+              echo "API sẵn sàng"; exit 0
+            fi
+            sleep 2
+          done
+          echo "::error::API không khởi động trong 120 giây"
+          docker compose logs api
+          exit 1
+
+      - name: Chạy web dev server
+        env:
+          # Khối "Tài khoản demo — đăng nhập nhanh" chỉ tồn tại khi cờ này bật, và
+          # BẢY trên tám bộ kiểm thử đầu-cuối đăng nhập qua đúng khối đó. Trên máy
+          # phát triển cờ nằm trong .env, mà .env thì ngoài git — nên CI không có,
+          # khối không hiện, và cả bảy bộ chết ở cùng một câu "waiting for
+          # getByText('Tài khoản demo — đăng nhập nhanh')" nghe chẳng liên quan gì
+          # tới nguyên nhân thật.
+          VITE_ENABLE_DEMO_LOGIN: "true"
+        run: |
+          npm run dev -- --host 127.0.0.1 --port 5173 &
+          for i in $(seq 1 45); do
+            if curl -sf http://localhost:5173 > /dev/null; then
+              echo "Web sẵn sàng"; exit 0
+            fi
+            sleep 2
+          done
+          echo "::error::Web dev server không khởi động trong 90 giây"
+          exit 1
+
+      - name: Kiểm thử đầu-cuối
+        env:
+          # Bộ test tự tìm Chromium do Playwright cài trên Linux
+          PLAYWRIGHT_CHROMIUM_PATH: ""
+        run: npm run test:e2e
+
+      - name: Nhật ký API khi thất bại
+        if: failure()
+        run: docker compose logs api postgres

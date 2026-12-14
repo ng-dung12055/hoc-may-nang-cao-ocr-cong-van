@@ -1,0 +1,55 @@
+# Bản GPU của dịch vụ OCR — CHỈ để chạy những mẻ quét dài trên máy có card đồ hoạ
+# (vd. tập kiểm tra độc lập, training/tap_doc_lap). Máy chủ triển khai dùng Dockerfile.
+#
+# Cùng mã nguồn, cùng phiên bản paddleocr/vietocr/numpy, cùng cấu hình nhúng với bản
+# CPU; chỉ khác nền CUDA, paddlepaddle-gpu và torch bản CUDA. Kết quả KHÔNG giống hệt bản
+# CPU: training/so_sanh_cpu_gpu.py trên 12 trang của tập kiểm tra độc lập cho 10 trang
+# giống từng ký tự, 2 trang lệch 4/1.117 dòng (chữ số viết tay, ô số trong bảng) — beam
+# search nhạy với sai số dấu phẩy động. Số liệu bài báo đo trên bản CPU như khi triển khai.
+#
+#   docker build -f services/ocr-service/Dockerfile.gpu -t qlcv-ocr-service-gpu services/ocr-service
+#   docker run -d --gpus all -p 8050:8000 -v "$PWD/services/ocr-service/trong_so:/trong_so:ro" qlcv-ocr-service-gpu
+FROM nvidia/cuda:12.0.1-cudnn8-runtime-ubuntu22.04
+
+ENV DEBIAN_FRONTEND=noninteractive PIP_NO_CACHE_DIR=1 VIETOCR_DEVICE=cuda
+RUN printf 'Acquire::ForceIPv4 "true";\nAcquire::Retries "5";\nAcquire::http::Timeout "30";\nAcquire::https::Timeout "30";\nAcquire::Queue-Mode "access";\n' \
+      > /etc/apt/apt.conf.d/99-mang-kem
+# Ubuntu 22.04 mang sẵn Python 3.10 — đúng bản của ảnh CPU (python:3.10-slim)
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends python3 python3-pip libgl1 libglib2.0-0 libgomp1 \
+    && ln -sf /usr/bin/python3 /usr/bin/python \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+RUN pip install torch==2.3.1 torchvision==0.18.1 \
+    --index-url https://download.pytorch.org/whl/cu121 \
+    --extra-index-url https://pypi.org/simple
+
+# ĐÚNG từng phiên bản của ảnh CPU (rang-buoc-gpu.txt là pip freeze của nó), --no-deps để
+# pip không tự giải lại phụ thuộc ra bản mới hơn. requirements.txt chỉ ghim gói chính;
+# opencv, scipy, shapely... trôi theo ngày dựng, mà khác opencv là khác ảnh cắt dòng.
+COPY rang-buoc-gpu.txt .
+RUN pip install --no-deps -r rang-buoc-gpu.txt paddlepaddle-gpu==2.6.2
+
+COPY cau_hinh ./cau_hinh
+# Hâm nóng bộ dò PaddleOCR (DB) như ảnh CPU. Không hâm nóng trọng số nền vietocr: mẻ
+# quét GPU luôn gắn trọng số tinh chỉnh qua /trong_so. use_gpu=False vì `docker build`
+# không thấy card đồ hoạ — bước này chỉ để tải trọng số về; lúc chạy (--gpus all) main.py
+# để PaddleOCR tự chọn GPU.
+RUN python - <<'EOF'
+import numpy as np
+from paddleocr import PaddleOCR
+det = PaddleOCR(lang="en", use_angle_cls=False, show_log=False, use_gpu=False)
+det.ocr(np.full((64, 256, 3), 255, dtype=np.uint8), det=True, rec=False, cls=False)
+EOF
+
+COPY main.py layout.py cat_dong.py ./
+# Ảnh -runtime chỉ có libcudnn.so.8, libcublas.so.12... mà Paddle dlopen tên KHÔNG số
+# (libcudnn.so) — thiếu thì lượt OCR đầu tiên chết với "Cannot load cudnn shared library".
+# Đặt cuối để không làm hỏng cache các lớp pip phía trên.
+RUN cd /usr/lib/x86_64-linux-gnu && ln -sf libcudnn.so.8 libcudnn.so \
+    && cd /usr/local/cuda/lib64 \
+    && for l in cublas:12 cublasLt:12 cudart:12 curand:10 cusolver:11 cusparse:12 cufft:11; do \
+         ln -sf "lib${l%%:*}.so.${l##*:}" "lib${l%%:*}.so"; done
+EXPOSE 8000
+CMD ["python", "-m", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]

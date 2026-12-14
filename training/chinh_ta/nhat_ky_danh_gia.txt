@@ -1,0 +1,140 @@
+Mô hình: 3837 âm tiết · λ=0.95
+Quét lưới 40 điểm trên 1500 câu val (39.3s)
+  γ    θ   P(ngữ cảnh)  R(từ thật)  F1
+  0.5  3      0.576       0.776  0.661
+  1    3      0.653       0.773  0.708
+  2    3      0.784       0.764  0.774
+  3    3      0.864       0.757  0.807
+  4    0      0.684       0.780  0.729
+  4    1      0.805       0.768  0.786
+  4    2      0.866       0.757  0.808
+  4    3      0.937       0.747  0.831
+  4    4      0.953       0.733  0.829
+  4    5      0.973       0.699  0.814
+  4    6      0.979       0.656  0.786
+  4    8      0.996       0.551  0.710
+→ Chọn γ=4, θ=3 (F1=0.8313, P=0.9371, R=0.747)
+
+[TEST] A. Chỉ từ điển + luật âm tiết
+  P=0.9984 R=0.7651 F1=0.8663 · gợi ý đúng top-1 0.9681, top-3 0.9923 · báo nhầm 0.07/1000 từ
+  recall theo loại lỗi: {
+  mu: '695/696 = 99.9%',
+  thanh: '1039/1039 = 100.0%',
+  net: '882/886 = 99.5%',
+  them_bot: '492/522 = 94.3%',
+  'them_bot+tuThat': '0/117 = 0.0%',
+  'thanh+tuThat': '0/505 = 0.0%',
+  'net+tuThat': '0/86 = 0.0%',
+  'mu+tuThat': '0/211 = 0.0%'
+}
+  precision theo mức: { loi: '2990/2992 = 99.9%', nghi: '118/121 = 97.5%' }
+
+[TEST] B. A + ngữ cảnh bigram (đầy đủ)
+  P=0.9392 R=0.9389 F1=0.9391 · gợi ý đúng top-1 0.9709, top-3 0.9927 · báo nhầm 3.39/1000 từ
+  recall theo loại lỗi: {
+  mu: '695/696 = 99.9%',
+  thanh: '1039/1039 = 100.0%',
+  net: '882/886 = 99.5%',
+  them_bot: '492/522 = 94.3%',
+  'them_bot+tuThat': '51/117 = 43.6%',
+  'thanh+tuThat': '424/505 = 84.0%',
+  'net+tuThat': '47/86 = 54.7%',
+  'mu+tuThat': '184/211 = 87.2%'
+}
+  precision theo mức: { loi: '2990/2992 = 99.9%', nghi: '824/1069 = 77.1%' }
+
+[TEST sạch] báo nhầm 3.53/1000 từ (257 chỗ trên 3000 câu)
+
+[OCR thật] 2021_01_25_so_139_nop-bao-cao-kq-cong-tac.json: 32 dòng → 14 chỗ
+   CAM HAi            ngu_canh       → Hội, Tại, Phải
+   ĐỎ  NÔI            ngoai_tu_dien  → NỘI, NƠI, VỚI
+   CAM ÔNG            ngu_canh       → NÔNG, CÔNG, ĐỘNG
+   ĐỎ  họcọcủa        sai_am_tiet    → 
+   CAM bản            ngu_canh       → bảo, án, bao
+   CAM ông            ngu_canh       → ương, đông, động
+   ĐỎ  banh           ngoai_tu_dien  → ban, danh, hành
+   CAM hoa            ngu_canh       → hóa, khoa, hoạt
+   CAM Nan            ngoai_tu_dien  → Này, Nam, An
+   ĐỎ  đết            ngoai_tu_dien  → kết, đến, để
+   ĐỎ  ịnh            ngoai_tu_dien  → định, lệnh, in
+   ĐỎ  nôi            ngoai_tu_dien  → nội, nơi, nối
+
+[OCR thật] 21.8.2020-cong-van-cdt-gui-bqt.json: 40 dòng → 25 chỗ
+   CAM HỌ             ngu_canh       → CÓ, HỘI, HÀ
+   CAM NỘI            ngu_canh       → HỘI, NỘP, NƠI
+   CAM Hancorp        sai_am_tiet    → 
+   CAM Plaza          sai_am_tiet    → Place, Plain, Plia
+   CAM Hancorp        sai_am_tiet    → 
+   CAM Plazan         sai_am_tiet    → Plain, Plan
+   CAM Nộng           ngoai_tu_dien  → Động, Dụng, Hàng
+   CAM Hancorp        sai_am_tiet    → 
+   CAM Plaz           sai_am_tiet    → Plia, Plib, Plan
+   CAM Han            ngoai_tu_dien  → Sản, Hạn, Ban
+   ĐỎ  corp           sai_am_tiet    → cp, con, cop
+   CAM Plaza          sai_am_tiet    → Place, Plain, Plia
+
+[OCR thật] cong-van-yeu-cau-xu-.json: 51 dòng → 34 chỗ
+   CAM HỦY            ngu_canh       → ỦY, QUỸ
+   CAM NỘI            ngu_canh       → HỘI, NỘP, ĐỐI
+   CAM ĐÒN            ngoai_tu_dien  → NỀN, ĐỔI, TẦN
+   CAM vài            ngu_canh       → và, vị, tài
+   CAM nheo           ngoai_tu_dien  → nhân, theo, nhu
+   CAM Rồng           ngoai_tu_dien  → Trong, Đồng, Rộng
+   ĐỎ  cg             sai_am_tiet    → cơ, có, cho
+   CAM Phả            ngoai_tu_dien  → Phải, Phủ, Phá
+   CAM Lạn            ngoai_tu_dien  → Lập, Ban, Đại
+   CAM nhau           ngu_canh       → nhân, nhà, nha
+   ĐỎ  hoat           sai_am_tiet    → hoạt, hóa, hoàn
+   ĐỎ  dong           ngoai_tu_dien  → dung, công, đăng
+
+[OCR thật] cong-van.json: 72 dòng → 20 chỗ
+   CAM HỌ             ngu_canh       → HỘI, HỌP, DO
+   CAM MAI            ngu_canh       → MÃ
+   CAM quật           ngu_canh       → luật, suất, xuất
+   CAM ấp             ngu_canh       → cấp, áp, lập
+   CAM dầu            ngu_canh       → dấu, đầu, đấu
+   CAM quận           ngu_canh       → quan, quản, tuân
+   CAM hoàng          ngu_canh       → hàng, hoàn, hỏng
+   ĐỎ  Tyên           sai_am_tiet    → Ty, Trên, Tên
+   CAM việt           ngu_canh       → việc, viên, viết
+   CAM Thịnh          ngoai_tu_dien  → Chính, Trình, Thành
+   CAM ti             ngu_canh       → thì, tờ, vi
+   CAM bô             ngu_canh       → bổ, bộ, bố
+
+[OCR thật] cv81-73-dubxd-pg1.json: 27 dòng → 6 chỗ
+   ĐỎ  đải            ngoai_tu_dien  → đại, đổi, tài
+   CAM tối            ngu_canh       → thì, với, tôi
+   ĐỎ  bộngia         sai_am_tiet    → 
+   ĐỎ  liêu           ngoai_tu_dien  → liệu, liên, viên
+   CAM Mộc            ngoai_tu_dien  → Mục, Mật, Môi
+   CAM GIẤP           ngoai_tu_dien  → GIÁO, GIAO, GIẤY
+
+[OCR thật] mau-cong-van-chi-dao-cap-nhat-nam-2022.json: 34 dòng → 21 chỗ
+   ĐỎ  HÒI            ngoai_tu_dien  → HỘI, THÌ, NƠI
+   ĐỎ  núch           sai_am_tiet    → sách, tích, cách
+   CAM xãi            ngoai_tu_dien  → tại, hải, xã
+   CAM Nằng           ngoai_tu_dien  → Nẵng, Năng, Hàng
+   CAM Nẫng           ngoai_tu_dien  → Nẵng, Nâng, Năng
+   CAM Xuyễn          ngoai_tu_dien  → Xuyên, Quyền, Tuyến
+   CAM Uy             ngu_canh       → Ủy, Ký, Quỹ
+   ĐỎ  khố            ngoai_tu_dien  → phố, khó, hồ
+   ĐỎ  dong           ngoai_tu_dien  → đóng, dụng, dung
+   CAM hỗ             ngu_canh       → hà, đồ, bộ
+   ĐỎ  Nắ             sai_am_tiet    → Có, Số, Năm
+   CAM Nẳng           ngoai_tu_dien  → Năng, Nặng, Nẵng
+
+[OCR thật] srf-cv-chap-thuan-ubcknn.json: 36 dòng → 12 chỗ
+   ĐỎ  vôn            ngoai_tu_dien  → vốn, vấn, văn
+   CAM cố             ngu_canh       → cổ, số, có
+   CAM Đước           ngoai_tu_dien  → Được, Nước, Dưới
+   ĐỎ  quyến          ngoai_tu_dien  → quyết, quyền, quý
+   CAM tinh           ngu_canh       → tin, minh, tính
+   ĐỎ  ng             sai_am_tiet    → nợ, nghe, nq
+   ĐỎ  mu             ngoai_tu_dien  → mũ, mù, mủ
+   CAM lại            ngu_canh       → là, mại, tại
+   ĐỎ  ph             sai_am_tiet    → phê, qh, phí
+   CAM QUẢNG          ngu_canh       → QUẢN, QUAN
+   CAM TAI            ngu_canh       → HAI
+   CAM CA             ngu_canh       → VÀ, LÀ
+
+Đã ghi γ, θ vào public/models/chinh-ta-vi.json và kết quả vào training/chinh_ta/ket_qua_danh_gia.json

@@ -1,0 +1,79 @@
+{
+  "nguoiSoat": "Meii",
+  "nguoiSoatId": [],
+  "phienBanNhanDaSoat": "b5d08e46f5b3",
+  "luc": "2026-09-28T11:37:15+00:00",
+  "soVanBanDaSoat": 77,
+  "soTruongDaSoat": 308,
+  "dongYNguyenVan": 308,
+  "suaChiHinhThuc": 0,
+  "suaThat": 0,
+  "tiLeDongThuan": 1.0,
+  "dongThuanTheoTruong": {
+    "soKyHieu": 77,
+    "ngayBanHanh": 77,
+    "coQuanBanHanh": 77,
+    "trichYeu": 77
+  },
+  "coDieuKienDoi": 7,
+  "chiTietSua": [],
+  "chiTietCo": [
+    {
+      "ma": "A10",
+      "co": "soVietTay",
+      "cu": true,
+      "moi": false,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T10:47:08.580Z"
+    },
+    {
+      "ma": "C38",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:00:32.940Z"
+    },
+    {
+      "ma": "C44",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:01:56.501Z"
+    },
+    {
+      "ma": "C46",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:02:24.465Z"
+    },
+    {
+      "ma": "C46",
+      "co": "ngayVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:02:24.465Z"
+    },
+    {
+      "ma": "C50",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:03:27.854Z"
+    },
+    {
+      "ma": "C56",
+      "co": "soVietTay",
+      "cu": false,
+      "moi": true,
+      "nguoi": "Meii",
+      "luc": "2026-09-28T11:04:41.357Z"
+    }
+  ],
+  "soatDu": true
+}

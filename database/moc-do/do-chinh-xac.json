@@ -1,0 +1,29 @@
+{
+  "ghiChu": "Số đo trên bộ dữ liệu nghiên cứu (data/OCR), có bản gõ tay đối chiếu. Sinh bởi services/ocr-service/tests/do_moc.py và do_cer.py — KHÔNG sửa tay tệp này.",
+  "doLuc": "2026-08-12",
+  "moHinh": "VietOCR vgg_transformer, trọng số tinh chỉnh lần 2",
+  "mucDong": {
+    "cer": 0.0098,
+    "wer": 0.0336,
+    "dongDungNguyenVen": 0.8152,
+    "soDong": 2316,
+    "ghiChu": "5 văn bản để riêng, không dùng khi huấn luyện"
+  },
+  "moHinhNen": { "cer": 0.0128 },
+  "theoMucNhieu": [
+    { "vanBan": "49-2026-TTBCA", "nhieu": 0, "soDong": 251, "cer": 0.0010 },
+    { "vanBan": "22-2026-TTNHNN", "nhieu": 0, "soDong": 181, "cer": 0.0018 },
+    { "vanBan": "9-2023-TTBKHDT", "nhieu": 3, "soDong": 65, "cer": 0.0023 },
+    { "vanBan": "6-2023-TTBKHDT", "nhieu": 4, "soDong": 55, "cer": 0.0087 },
+    { "vanBan": "9-2023-TTBLDTBXH", "nhieu": 5, "soDong": 1764, "cer": 0.0168 }
+  ],
+  "mucTrang": {
+    "cerTheoChuoi": 0.0289,
+    "cerBoThuTu": 0.0061,
+    "soTrang": 43,
+    "soKyTu": 84273,
+    "ghiChu": "Chênh 4,7 lần giữa hai cách đo cho thấy khoảng hai phần ba lỗi mức trang là do SẮP SAI TRÌNH TỰ (khối ký hai cột, bảng phụ lục), không phải đọc sai chữ."
+  },
+  "banQuetSach": { "cerMucDong": 0.0014, "cerMucTrang": 0.0009, "soTrang": 16 },
+  "gioiHan": "Bộ dữ liệu nghiên cứu là văn bản quy phạm pháp luật đã số hoá; công văn hành chính viết tay hoặc dấu mờ chưa nằm trong bộ này."
+}

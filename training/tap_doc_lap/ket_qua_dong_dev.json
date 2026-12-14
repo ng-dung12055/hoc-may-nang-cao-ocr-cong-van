@@ -1,0 +1,228 @@
+{
+  "tap": "dev_5_van_ban",
+  "nguon": {
+    "nen": {
+      "trongSo": "(mô hình nền)",
+      "beam": false
+    },
+    "lan1": {
+      "trongSo": "training\\ket_qua\\ban_truoc_hoa.pth",
+      "beam": false
+    },
+    "lan2": {
+      "trongSo": "training\\ket_qua\\vgg_transformer_hanhchinh.pth",
+      "beam": false
+    }
+  },
+  "moHinh": {
+    "nen": {
+      "soDong": 2316,
+      "soVanBan": 5,
+      "soKyTu": 66520,
+      "cer": 0.012808,
+      "wer": 0.041562,
+      "dungNguyenDong": 0.81304,
+      "cerMacroTheoVanBan": 0.011389,
+      "ci95Cer_theoVanBan": [
+        0.003433,
+        0.019075
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.004664,
+        0.018113
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.011412,
+        0.014333
+      ],
+      "cerDongDai": 0.013443,
+      "soDongDai": 578,
+      "cerCumTheThuc": 0.031429,
+      "soDongTheThuc": 16,
+      "theoVanBan": {
+        "22-2026-TTNHNN": {
+          "soDong": 181,
+          "cer": 0.002483,
+          "wer": 0.009823,
+          "phanDong": 0.0782
+        },
+        "49-2026-TTBCA": {
+          "soDong": 251,
+          "cer": 0.003313,
+          "wer": 0.011111,
+          "phanDong": 0.1084
+        },
+        "6-2023-TTBKHDT": {
+          "soDong": 55,
+          "cer": 0.011729,
+          "wer": 0.041237,
+          "phanDong": 0.0237
+        },
+        "9-2023-TTBKHDT": {
+          "soDong": 65,
+          "cer": 0.020136,
+          "wer": 0.053922,
+          "phanDong": 0.0281
+        },
+        "9-2023-TTBLDTBXH": {
+          "soDong": 1764,
+          "cer": 0.019282,
+          "wer": 0.063153,
+          "phanDong": 0.7617
+        }
+      }
+    },
+    "lan1": {
+      "soDong": 2316,
+      "soVanBan": 5,
+      "soKyTu": 66520,
+      "cer": 0.009426,
+      "wer": 0.032047,
+      "dungNguyenDong": 0.824698,
+      "cerMacroTheoVanBan": 0.00589,
+      "ci95Cer_theoVanBan": [
+        0.001634,
+        0.014723
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.001772,
+        0.011452
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.008275,
+        0.010663
+      ],
+      "cerDongDai": 0.00614,
+      "soDongDai": 578,
+      "cerCumTheThuc": 0.017143,
+      "soDongTheThuc": 16,
+      "theoVanBan": {
+        "22-2026-TTNHNN": {
+          "soDong": 181,
+          "cer": 0.001774,
+          "wer": 0.004715,
+          "phanDong": 0.0782
+        },
+        "49-2026-TTBCA": {
+          "soDong": 251,
+          "cer": 0.001441,
+          "wer": 0.00216,
+          "phanDong": 0.1084
+        },
+        "6-2023-TTBKHDT": {
+          "soDong": 55,
+          "cer": 0.008043,
+          "wer": 0.02651,
+          "phanDong": 0.0237
+        },
+        "9-2023-TTBKHDT": {
+          "soDong": 65,
+          "cer": 0.002269,
+          "wer": 0.006127,
+          "phanDong": 0.0281
+        },
+        "9-2023-TTBLDTBXH": {
+          "soDong": 1764,
+          "cer": 0.015925,
+          "wer": 0.056404,
+          "phanDong": 0.7617
+        }
+      }
+    },
+    "lan2": {
+      "soDong": 2316,
+      "soVanBan": 5,
+      "soKyTu": 66520,
+      "cer": 0.009832,
+      "wer": 0.033633,
+      "dungNguyenDong": 0.815199,
+      "cerMacroTheoVanBan": 0.006116,
+      "ci95Cer_theoVanBan": [
+        0.001388,
+        0.015556
+      ],
+      "ci95CerMacro_theoVanBan": [
+        0.001567,
+        0.012033
+      ],
+      "ci95Cer_theoDong_thamKhao": [
+        0.008697,
+        0.011094
+      ],
+      "cerDongDai": 0.006065,
+      "soDongDai": 578,
+      "cerCumTheThuc": 0.014286,
+      "soDongTheThuc": 16,
+      "theoVanBan": {
+        "22-2026-TTNHNN": {
+          "soDong": 181,
+          "cer": 0.001774,
+          "wer": 0.004715,
+          "phanDong": 0.0782
+        },
+        "49-2026-TTBCA": {
+          "soDong": 251,
+          "cer": 0.001008,
+          "wer": 0.001543,
+          "phanDong": 0.1084
+        },
+        "6-2023-TTBKHDT": {
+          "soDong": 55,
+          "cer": 0.008713,
+          "wer": 0.027982,
+          "phanDong": 0.0237
+        },
+        "9-2023-TTBKHDT": {
+          "soDong": 65,
+          "cer": 0.002269,
+          "wer": 0.006127,
+          "phanDong": 0.0281
+        },
+        "9-2023-TTBLDTBXH": {
+          "soDong": 1764,
+          "cer": 0.016814,
+          "wer": 0.059587,
+          "phanDong": 0.7617
+        }
+      }
+    }
+  },
+  "soCap": {
+    "nen->lan1": {
+      "soDongGhepCap": 2316,
+      "hieuCer": -0.003382,
+      "ci95HieuCer_theoVanBan": [
+        -0.008234,
+        -0.001482
+      ],
+      "soDongTotLen": 268,
+      "soDongXauDi": 212,
+      "soVanBanTotLen": 5,
+      "soVanBan": 5
+    },
+    "nen->lan2": {
+      "soDongGhepCap": 2316,
+      "hieuCer": -0.002977,
+      "ci95HieuCer_theoVanBan": [
+        -0.008294,
+        -0.001557
+      ],
+      "soDongTotLen": 266,
+      "soDongXauDi": 229,
+      "soVanBanTotLen": 5,
+      "soVanBan": 5
+    },
+    "lan1->lan2": {
+      "soDongGhepCap": 2316,
+      "hieuCer": 0.000406,
+      "ci95HieuCer_theoVanBan": [
+        -0.000286,
+        0.000833
+      ],
+      "soDongTotLen": 86,
+      "soDongXauDi": 112,
+      "soVanBanTotLen": 1,
+      "soVanBan": 5
+    }
+  }
+}

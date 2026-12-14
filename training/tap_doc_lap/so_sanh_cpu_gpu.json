@@ -1,0 +1,195 @@
+{
+  "dichVuGpu": "http://127.0.0.1:8050",
+  "trang": [
+    {
+      "trang": "C51/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        43,
+        43
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        235526,
+        23800
+      ]
+    },
+    {
+      "trang": "C16/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        47,
+        47
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        105708,
+        26909
+      ]
+    },
+    {
+      "trang": "A05/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        41,
+        41
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        62735,
+        19325
+      ]
+    },
+    {
+      "trang": "C08/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        41,
+        41
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        67337,
+        21081
+      ]
+    },
+    {
+      "trang": "B01/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        38,
+        38
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        31305,
+        12858
+      ]
+    },
+    {
+      "trang": "C37/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        48,
+        48
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        104552,
+        28149
+      ]
+    },
+    {
+      "trang": "C26/trang_0001.json",
+      "textGiong": false,
+      "soDong": [
+        54,
+        54
+      ],
+      "dongKhac": 1,
+      "boCucGiong": false,
+      "thoiGianCpuGpu": [
+        119114,
+        26049
+      ],
+      "viDuKhac": [
+        [
+          "Ngày.......1.3./.7.7.7./20.",
+          "Ngày.......1.3./.7.2/20./.2./."
+        ]
+      ]
+    },
+    {
+      "trang": "C06/trang_0001.json",
+      "textGiong": true,
+      "soDong": [
+        43,
+        43
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        88210,
+        28143
+      ]
+    },
+    {
+      "trang": "C14/trang_0002.json",
+      "textGiong": true,
+      "soDong": [
+        43,
+        43
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        68763,
+        31370
+      ]
+    },
+    {
+      "trang": "B04/trang_0109.json",
+      "textGiong": true,
+      "soDong": [
+        283,
+        283
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        334794,
+        35168
+      ]
+    },
+    {
+      "trang": "B04/trang_0132.json",
+      "textGiong": false,
+      "soDong": [
+        295,
+        295
+      ],
+      "dongKhac": 3,
+      "boCucGiong": false,
+      "thoiGianCpuGpu": [
+        65413,
+        35988
+      ],
+      "viDuKhac": [
+        [
+          "75.069",
+          "15.069"
+        ],
+        [
+          "vốn ngân sách địa phương",
+          "vốn ngán sách địa phương"
+        ],
+        [
+          "i80.739",
+          "180.739"
+        ]
+      ]
+    },
+    {
+      "trang": "C30/trang_0002.json",
+      "textGiong": true,
+      "soDong": [
+        41,
+        41
+      ],
+      "dongKhac": 0,
+      "boCucGiong": true,
+      "thoiGianCpuGpu": [
+        160110,
+        29195
+      ]
+    }
+  ],
+  "giongHet": 10,
+  "tong": 12
+}

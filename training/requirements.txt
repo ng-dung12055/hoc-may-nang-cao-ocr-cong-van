@@ -1,0 +1,5 @@
+# Phụ thuộc cho đường huấn luyện. KHÔNG cài lên máy chủ VPS: nó chỉ chạy trên máy
+# có GPU. Máy chủ chỉ cần tệp trọng số sinh ra, và vẫn dùng vietocr sẵn có.
+vietocr==0.3.13
+torch>=2.0
+pillow>=10.0

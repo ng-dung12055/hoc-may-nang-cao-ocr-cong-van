@@ -1,0 +1,1547 @@
+{
+  "moTa": "Tập kiểm tra độc lập: bản quét văn bản hành chính ban hành SAU ngày dựng corpus huấn luyện",
+  "dongBangLuc": "2026-09-27T16:20:25+00:00",
+  "quyTacChon": {
+    "khoangThoiGian": [
+      "2026-06-15",
+      "2026-09-25"
+    ],
+    "lyDoMocThoiGian": "mọi tệp TXT làm corpus (data/OCR) có từ 2026-06-04",
+    "nguonBanQuet": "vanban.chinhphu.vn, docid 218300-219640, mọi trang là ảnh quét",
+    "nhomA": "Nghị định/Thông tư quét, có DOCX trên Công báo >= 3000 ký tự; xáo với hạt giống 20260927; tối đa 2 văn bản mỗi cơ quan; lấy 12; dùng 5 trang đầu",
+    "nhomB": "Công văn quét; xáo với hạt giống 20260927; lấy 8; dùng mọi trang",
+    "nhomC": "Mọi Công văn, Công điện, Thông báo quét còn lại (không bốc mẫu); chỉ đo trường",
+    "soUngVienHopLe": {
+      "A": 238,
+      "B": 28,
+      "C": 57
+    },
+    "hatGiong": 20260927
+  },
+  "camKet": "Không sửa mô hình, cấu hình dịch vụ OCR hay luật bóc tách trường dựa trên kết quả tập này. Mô hình đem đo là trọng số đã chọn trước (vgg_transformer_hanhchinh.pth, lần 2).",
+  "vanBan": [
+    {
+      "ma": "A01",
+      "nhom": "A",
+      "docid": 218713,
+      "soKyHieu": "36/2026/TT-BCT",
+      "ngayBanHanh": "30-06-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Công thương",
+      "nguoiKy": "Trương Thanh Hoài",
+      "trichYeu": "Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO\"; \"Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương\" và \"Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp\"",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218713",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/36-bct.signed.pdf",
+        "tep": "218713_36-bct.signed.pdf",
+        "sha256": "ea73b9d7332a1c58a67c511882be1470386bdc38c9a2cbb949c79280b8a3225a",
+        "soTrang": 20
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218713.docx",
+        "sha256": "519a04e9c47ed48ce693b4107aff7ac0596329280b2846d832a038072158ea9e"
+      }
+    },
+    {
+      "ma": "A02",
+      "nhom": "A",
+      "docid": 218787,
+      "soKyHieu": "272/2026/NĐ-CP",
+      "ngayBanHanh": "04-07-2026",
+      "loaiVanBan": "Nghị định",
+      "coQuanBanHanh": "Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Nghị quyết số 253/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội về các cơ chế, chính sách phát triển năng lượng quốc gia giai đoạn 2026-2030",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218787",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/272-ndcp.signed.pdf",
+        "tep": "218787_272-ndcp.signed.pdf",
+        "sha256": "dcc1884b1ff8e204bed321d523a17c19af8bcc6f0a0506da70b6e9e1ffb4fd2f",
+        "soTrang": 23
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218787.docx",
+        "sha256": "8a905ea1966f708fa5c5cbc630aef511129986df41f59de37829bcc6df3a64ee"
+      }
+    },
+    {
+      "ma": "A03",
+      "nhom": "A",
+      "docid": 219155,
+      "soKyHieu": "315/2026/NĐ-CP",
+      "ngayBanHanh": "10-08-2026",
+      "loaiVanBan": "Nghị định",
+      "coQuanBanHanh": "Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Quy định về kiểm định và kiểm tra an ninh thiết bị kỹ thuật bảo vệ bí mật nhà nước",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219155",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/315_2026_nd-cp_10082026-signed.signed.pdf",
+        "tep": "219155_315_2026_nd-cp_10082026-signed.signed.pdf",
+        "sha256": "0c54daddfaf229cb2c1a5ecbbf333442c77f19be7191ed82f15cf621c9fbc698",
+        "soTrang": 26
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "219155.docx",
+        "sha256": "d0bc0bffe0d72c93ee83b62858ed8842826de2888b9da89393c878091e0499db"
+      }
+    },
+    {
+      "ma": "A04",
+      "nhom": "A",
+      "docid": 219176,
+      "soKyHieu": "64/2026/TT-BGDĐT",
+      "ngayBanHanh": "10-08-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Giáo dục và Đào tạo",
+      "nguoiKy": "Phạm Ngọc Thưởng",
+      "trichYeu": "Quy định mã số, chuẩn nghề nghiệp, bổ nhiệm, xếp lương và chế độ làm việc đối với giáo viên trung học nghề",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219176",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/64-bgddt.signed.pdf",
+        "tep": "219176_64-bgddt.signed.pdf",
+        "sha256": "2fa111181ffc5ad45ad15e11684ee3f7fc64f3ca7847077187dbb2ee4c46c7a9",
+        "soTrang": 21
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "219176.docx",
+        "sha256": "6eda21a782ac8908bcf64201c3b98625483aa804200866523ebf840005bcaf99"
+      }
+    },
+    {
+      "ma": "A05",
+      "nhom": "A",
+      "docid": 219089,
+      "soKyHieu": "103/2026/TT-BTC",
+      "ngayBanHanh": "17-07-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Nguyễn Đức Tâm",
+      "trichYeu": "Hướng dẫn về cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219089",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/103_21072026_174028.signed.pdf",
+        "tep": "219089_103_21072026_174028.signed.pdf",
+        "sha256": "0ca049a111a6f39e17a08fbd802dead74e22d086386021cd170acec97e8e3dd8",
+        "soTrang": 13
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "219089.docx",
+        "sha256": "6557fded2252a30069e8e02f214ac1adf3aab09847118111e8f9fb26046d0965"
+      }
+    },
+    {
+      "ma": "A06",
+      "nhom": "A",
+      "docid": 218895,
+      "soKyHieu": "98/2026/TT-BTC",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "Ban hành Quy chế mẫu về kiểm toán nội bộ áp dụng cho cơ quan nhà nước, đơn vị sự nghiệp công lập",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218895",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/98-btc.pdf",
+        "tep": "218895_98-btc.pdf",
+        "sha256": "a54c8680c09704f81cee1ef97ac90508d1c0d8511b55152806aa7f1d27d463b5",
+        "soTrang": 27
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218895.docx",
+        "sha256": "482ef9ca7b0853fa9f8fda5e39952f9a462940bfdb8309061c056638698f3e72"
+      }
+    },
+    {
+      "ma": "A07",
+      "nhom": "A",
+      "docid": 219162,
+      "soKyHieu": "48/2026/TT-BKHCN",
+      "ngayBanHanh": "01-08-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Khoa học và Công nghệ",
+      "nguoiKy": "Vũ Hải Quân",
+      "trichYeu": "Quy định trình tự, thủ tục xét tài trợ, đặt hàng và ký hợp đồng thực hiện nhiệm vụ nghiên cứu và phát triển công nghệ chiến lược thuộc Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt về công nghệ chiến lược",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219162",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/48-bkhcn.signed.pdf",
+        "tep": "219162_48-bkhcn.signed.pdf",
+        "sha256": "a33d8cbad20971eecb0957043973a226f1dac18bb3953ccfe00d521c28670cb2",
+        "soTrang": 80
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "219162.docx",
+        "sha256": "d57fcf25361ef14c5791d9013a3c143300a34f1e578bd8ce8f20f08168be6faf"
+      }
+    },
+    {
+      "ma": "A08",
+      "nhom": "A",
+      "docid": 219177,
+      "soKyHieu": "65/2026/TT-BGDĐT",
+      "ngayBanHanh": "11-08-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Giáo dục và Đào tạo",
+      "nguoiKy": "Phạm Ngọc Thưởng",
+      "trichYeu": "Quy định về điều kiện, trình tự, thủ tục, thẩm quyền công nhận văn bằng do cơ sở giáo dục nước ngoài cấp để sử dụng tại Việt Nam",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219177",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/65-bgddt.signed.pdf",
+        "tep": "219177_65-bgddt.signed.pdf",
+        "sha256": "e686e8e7e764fb53292fbc86c9a949e28e63156b2ce15f27c3505a4918273825",
+        "soTrang": 11
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "219177.docx",
+        "sha256": "11d27a75bec64ec7e69f843403886fc659b48f8016c3cfd71081153f7863d017"
+      }
+    },
+    {
+      "ma": "A09",
+      "nhom": "A",
+      "docid": 218817,
+      "soKyHieu": "38/2026/TT-BKHCN",
+      "ngayBanHanh": "01-07-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Khoa học và Công nghệ",
+      "nguoiKy": "Vũ Hải Quân",
+      "trichYeu": "Quy định tiêu chí, điều kiện, thẩm quyền, trình tự, thủ tục cấp, thu hồi Giấy chứng nhận cơ sở ươm tạo công nghệ cao, công nghệ chiến lược, ươm tạo doanh nghiệp công nghệ cao, doanh nghiệp công nghệ chiến lược",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218817",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/38-bkhcn.signed.pdf",
+        "tep": "218817_38-bkhcn.signed.pdf",
+        "sha256": "f41e7e89708ec8ac485a22f0a82a6c104fbc658f4ef4d6b8aaba7932f54b396e",
+        "soTrang": 39
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218817.docx",
+        "sha256": "f3a19a80abb036c453af5c823308e97d8965b03a4450873e4b52e11b394d7b2e"
+      }
+    },
+    {
+      "ma": "A10",
+      "nhom": "A",
+      "docid": 218714,
+      "soKyHieu": "37/2026/TT-BCT",
+      "ngayBanHanh": "30-06-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Công thương",
+      "nguoiKy": "Trương Thanh Hoài",
+      "trichYeu": "Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn\"",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218714",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bct.signed.pdf",
+        "tep": "218714_37-bct.signed.pdf",
+        "sha256": "2f2405a875e93509aedc855aabdd9e5563f5d6e58c925f9278cc86fd993b040c",
+        "soTrang": 20
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218714.docx",
+        "sha256": "87d05c0e255100c61f4272976539f5b71e546d18d8f688ab9f3bfb41fdd08b36"
+      }
+    },
+    {
+      "ma": "A11",
+      "nhom": "A",
+      "docid": 218517,
+      "soKyHieu": "76/2026/TT-BQP",
+      "ngayBanHanh": "18-06-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Quốc phòng",
+      "nguoiKy": "Nguyễn Văn Gấu",
+      "trichYeu": "Quy định tổ chức bộ máy của Cơ quan quản lý thi hành án hình sự, Cơ quan thi hành án hình sự, Cơ quan quản lý tạm giữ, tạm giam và cấm đi khỏi nơi cư trú trong Quân đội nhân dân",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218517",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/76-bqp.pdf",
+        "tep": "218517_76-bqp.pdf",
+        "sha256": "1b4ae17e0db3f4127214805098c5546bf021bc4b0ef740f32d4c01e78a554737",
+        "soTrang": 9
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218517.docx",
+        "sha256": "3b9c6776cbf5a5ae11123dde0d59b67f6526924ad389566844a08fc54d1198d6"
+      }
+    },
+    {
+      "ma": "A12",
+      "nhom": "A",
+      "docid": 218519,
+      "soKyHieu": "78/2026/TT-BQP",
+      "ngayBanHanh": "18-06-2026",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Quốc phòng",
+      "nguoiKy": "Nguyễn Văn Gấu",
+      "trichYeu": "Quy định việc tổ chức thăm gặp, làm việc đối với người bị tạm giữ, người bị tạm giam; chế độ ăn, ở và quản lý giam giữ người bị kết án tử hình đang bị tạm giam",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218519",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/78-bqp.pdf",
+        "tep": "218519_78-bqp.pdf",
+        "sha256": "bc8a1a03b9542075252783df9bfba5b6195f24d8a6222162aef9387960bb7cb5",
+        "soTrang": 8
+      },
+      "soTrangDung": 5,
+      "banGo": {
+        "nguon": "congbao.chinhphu.vn (DOCX)",
+        "tep": "218519.docx",
+        "sha256": "a3e02cd2650de819640cfb2ff23d9f6c9d414ef656154e6ee485edbdfd5c2df1"
+      }
+    },
+    {
+      "ma": "B01",
+      "nhom": "B",
+      "docid": 218474,
+      "soKyHieu": "5655/VPCP-CĐS",
+      "ngayBanHanh": "16-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đỗ Ngọc Huỳnh",
+      "trichYeu": "V/v triển khai hoạt động của Ban Chỉ đạo quốc gia về phát triển ngành công nghiệp bán dẫn",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218474",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/5655-cds.signed.pdf",
+        "tep": "218474_5655-cds.signed.pdf",
+        "sha256": "933421e21a83ba1333ae076fea1ca4da6bda43376e91f36139f1a0d7e7a96f50",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "B02",
+      "nhom": "B",
+      "docid": 219291,
+      "soKyHieu": "8800/VPCP-PL",
+      "ngayBanHanh": "26-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "V/v khẩn trương ban hành các văn bản quy định chi tiết luật, nghị quyết được Quốc hội khóa XVI thông qua tại Kỳ họp không thường lệ lần thứ nhất",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219291",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/8800_vpcp-pl_26082026-signed.signed.pdf",
+        "tep": "219291_8800_vpcp-pl_26082026-signed.signed.pdf",
+        "sha256": "940ac2d529ed8c2738fe1c64f372c18ff346659654575ab82618d4f20c357bf9",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "B03",
+      "nhom": "B",
+      "docid": 218575,
+      "soKyHieu": "8730/BTC-PTHT",
+      "ngayBanHanh": "24-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 18/6/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218575",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/8730-btc.pdf",
+        "tep": "218575_8730-btc.pdf",
+        "sha256": "99b76d5a6e8879552a4bd3ca6b6a89f9f6f3319ef13bd933f3e1685f65a14f07",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "B04",
+      "nhom": "B",
+      "docid": 219143,
+      "soKyHieu": "11787/BTC-PTHT",
+      "ngayBanHanh": "05-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Báo cáo tình hình giải ngân chi tiết vốn NSNN năm 2025 thực hiện các CTMTQG",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219143",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/11787_btc.signed.pdf",
+        "tep": "219143_11787_btc.signed.pdf",
+        "sha256": "a1e5c622680308da72862ece6b3f4b94f2d023539d485df8e74d91d219e7d906",
+        "soTrang": 142
+      },
+      "soTrangDung": 142
+    },
+    {
+      "ma": "B05",
+      "nhom": "B",
+      "docid": 218846,
+      "soKyHieu": "6696/VPCP-CN",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v áp dụng và xây dựng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật đường sắt đô thị",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218846",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6696-cn.signed.pdf",
+        "tep": "218846_6696-cn.signed.pdf",
+        "sha256": "e559f45b2923350b490ee32be014b66d298859f74f318d0d2e7ee1a8a414343e",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "B06",
+      "nhom": "B",
+      "docid": 218577,
+      "soKyHieu": "5973/VPCP-CN",
+      "ngayBanHanh": "24-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v triển khai đầu tư, xây dựng các trạm dừng nghỉ trên các tuyến đường bộ cao tốc",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218577",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/5973-cn.signed.pdf",
+        "tep": "218577_5973-cn.signed.pdf",
+        "sha256": "e332d56307beffe954ae237339f64050adb4dc19f452b154896635e97600c3be",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "B07",
+      "nhom": "B",
+      "docid": 218781,
+      "soKyHieu": "6491/VPCP-CN",
+      "ngayBanHanh": "06-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v phương án tháo gỡ khó khăn vướng mắc về thời điểm tính tiền sử dụng đất, tiền thuê đất khi xác định giá trị quỹ đất thanh toán cho nhà đầu tư thực hiện dự án BT",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218781",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6491-cn.signed.pdf",
+        "tep": "218781_6491-cn.signed.pdf",
+        "sha256": "642ef4e5ce759f259709ad24828bd4aa726b07a421ccb8445415f20d8a697b1a",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "B08",
+      "nhom": "B",
+      "docid": 218780,
+      "soKyHieu": "6436/VPCP-CN",
+      "ngayBanHanh": "03-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v báo cáo tình hình thực hiện Quyết định số 693/QĐ-TTg ngày 17 tháng 7 năm 2024 của Thủ tướng Chính phủ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218780",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6436-cn.signed.pdf",
+        "tep": "218780_6436-cn.signed.pdf",
+        "sha256": "21fa2581ccc86c2c700b1cf9969dc5a2ba0a27c3f15f67a87df8ec7bde397645",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C01",
+      "nhom": "C",
+      "docid": 218444,
+      "soKyHieu": "304/TB-VPCP",
+      "ngayBanHanh": "15-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Thành phố Hồ Chí Minh",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218444",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/304-tbvpcp.signed.pdf",
+        "tep": "218444_304-tbvpcp.signed.pdf",
+        "sha256": "324d679aa403e9aa461f411022f7fafd1f43efa71c1626d5073f8970d3d72d26",
+        "soTrang": 6
+      },
+      "soTrangDung": 6
+    },
+    {
+      "ma": "C02",
+      "nhom": "C",
+      "docid": 218446,
+      "soKyHieu": "305/ TB-VPCP",
+      "ngayBanHanh": "15-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Đồng Nai",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218446",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/305-tbvpcp.signed.pdf",
+        "tep": "218446_305-tbvpcp.signed.pdf",
+        "sha256": "4a4aada1530acf6af6e3e576867effd555bb5f6bf3d8f9f686aff288811141b9",
+        "soTrang": 7
+      },
+      "soTrangDung": 7
+    },
+    {
+      "ma": "C03",
+      "nhom": "C",
+      "docid": 218480,
+      "soKyHieu": "309/TB-VPCP",
+      "ngayBanHanh": "17-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về tình hình triển khai tình hình triển khai thực hiện Dự án đường sắt Lào Cai - Hà Nội - Hải Phòng",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218480",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/309-tb-vpcp.signed.pdf",
+        "tep": "218480_309-tb-vpcp.signed.pdf",
+        "sha256": "a57f36ee1493146ced2b43385d25b731da1e2287f01cc956ac19d743b535df2e",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C04",
+      "nhom": "C",
+      "docid": 218482,
+      "soKyHieu": "308/TB-VPCP",
+      "ngayBanHanh": "17-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về đầu tư nâng cấp hoàn thiện các tuyến đường bộ cao tốc đã đầu tư theo quy mô phân kỳ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218482",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/308-tb-vpvp.signed.pdf",
+        "tep": "218482_308-tb-vpvp.signed.pdf",
+        "sha256": "ecd45163cdde68fa56575dea58ec240c0f212be77339b40291183238c750ff86",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C05",
+      "nhom": "C",
+      "docid": 218497,
+      "soKyHieu": "8267/BTC-PTHT",
+      "ngayBanHanh": "17-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 11/6/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218497",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/8267_btc-17.6.26.pdf",
+        "tep": "218497_8267_btc-17.6.26.pdf",
+        "sha256": "fb96b8114fdaee5f598bf94643485136acb3d531f3ea62c3f9c1c20a3ea2e771",
+        "soTrang": 10
+      },
+      "soTrangDung": 10
+    },
+    {
+      "ma": "C06",
+      "nhom": "C",
+      "docid": 218504,
+      "soKyHieu": "314/TB-VPCP",
+      "ngayBanHanh": "19-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đỗ Ngọc Huỳnh",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà tại Hội nghị Ban Chỉ đạo triển khai các hoạt động kỷ niệm 80 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2027)",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218504",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/314-tb-vpcp.signed.pdf",
+        "tep": "218504_314-tb-vpcp.signed.pdf",
+        "sha256": "f3848d3b384c9dcf680abfe52d6b3d1e1884f20ba643bb46736e48ad6de44471",
+        "soTrang": 6
+      },
+      "soTrangDung": 6
+    },
+    {
+      "ma": "C07",
+      "nhom": "C",
+      "docid": 218560,
+      "soKyHieu": "325/TB-VPCP",
+      "ngayBanHanh": "24-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Nguyễn Văn Thắng",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu về việc tiếp thu, hoàn thiện dự thảo Quyết định của Thủ tướng Chính phủ phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm (KPI) về công tác xây dựng pháp luật",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218560",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/325tb.signed.pdf",
+        "tep": "218560_325tb.signed.pdf",
+        "sha256": "5cd6bb13aa3fe462617adb09b898f66500ed122b523f5d9c2772184795c257b8",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C08",
+      "nhom": "C",
+      "docid": 218579,
+      "soKyHieu": "43/CĐ-TTg",
+      "ngayBanHanh": "25-06-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Hồ Quốc Dũng",
+      "trichYeu": "Về việc quyết liệt triển khai các biện pháp cấp bách về phòng cháy, chữa cháy rừng",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218579",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/43-cd-ttg.signed.pdf",
+        "tep": "218579_43-cd-ttg.signed.pdf",
+        "sha256": "35bdd2d97e3751eaea325604ffebd6116d669bd7f449e450baafad65d7b97a10",
+        "soTrang": 4
+      },
+      "soTrangDung": 4
+    },
+    {
+      "ma": "C09",
+      "nhom": "C",
+      "docid": 218588,
+      "soKyHieu": "332/TB-VPCP",
+      "ngayBanHanh": "26-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về kiến nghị của Bộ Xây dựng giao cho Ủy ban nhân dân thành phố Hà Nội làm cơ quan chủ quản một số dự án đường sắt quốc gia khu vực Thành phố Hà Nội",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218588",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/332-tbvpcp.signed.pdf",
+        "tep": "218588_332-tbvpcp.signed.pdf",
+        "sha256": "bd57be0e492535655529e4b8a14104fae3cde281a0dac45b45a84af02a8a4626",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C10",
+      "nhom": "C",
+      "docid": 218599,
+      "soKyHieu": "732/TTg-CĐS",
+      "ngayBanHanh": "26-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Thị Thanh Trà",
+      "trichYeu": "V/v cắt giảm, đơn giản hóa TTHC dựa trên dữ liệu, chuyển đổi số",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218599",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/732-cds.signed.pdf",
+        "tep": "218599_732-cds.signed.pdf",
+        "sha256": "326d295cf9c941deb32ee4d32fee42362c54eaf3c026a2fc4643460c9b00996a",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C11",
+      "nhom": "C",
+      "docid": 218634,
+      "soKyHieu": "9091/BTC-PTHT",
+      "ngayBanHanh": "30-06-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 25/6/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218634",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/9091-btc.pdf",
+        "tep": "218634_9091-btc.pdf",
+        "sha256": "0b2115c9e17c1656ca603642f60ac28c939b54c3ce5bcdb41f378f3845463130",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "C12",
+      "nhom": "C",
+      "docid": 218638,
+      "soKyHieu": "343/TB-VPCP",
+      "ngayBanHanh": "01-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo các công trình, dự án trọng điểm (Chuyên đề về giao thông vận tải)",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218638",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/343-tb-2026.signed.pdf",
+        "tep": "218638_343-tb-2026.signed.pdf",
+        "sha256": "f35f0097bf87bf7dd344fbefc81a775141a70bf95d3288e8da2727bde4a5bb58",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C13",
+      "nhom": "C",
+      "docid": 218656,
+      "soKyHieu": "345/TB-VPCP",
+      "ngayBanHanh": "01-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Mai Thị Thu Vân",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng, Trưởng Ban chỉ đạo điều hành giá tại cuộc họp Ban Chỉ đạo điều hành giá về kết quả công tác quản lý, điều hành giá Quý II và 6 tháng đầu năm 2026; định hướng công tác điều hành giá 6 tháng còn lại của năm 2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218656",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/345-tbvpcp.signed.pdf",
+        "tep": "218656_345-tbvpcp.signed.pdf",
+        "sha256": "a2bcdbe1c3fece05211452ddf91286269d7d908e10fae076d20f9f0f5a8344bc",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C14",
+      "nhom": "C",
+      "docid": 218778,
+      "soKyHieu": "329/TB-VPCP",
+      "ngayBanHanh": "24-06-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận Phiên họp chuyên đề của Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và Đề án 06 về thúc đẩy phát triển khoa học, công nghệ, đổi mới sáng tạo",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218778",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/329-tb-vpcp.signed.pdf",
+        "tep": "218778_329-tb-vpcp.signed.pdf",
+        "sha256": "c5d0c65658ca49d93434649b4c28012357fd3b4438c774d357b3fc1db88a45b3",
+        "soTrang": 12
+      },
+      "soTrangDung": 12
+    },
+    {
+      "ma": "C15",
+      "nhom": "C",
+      "docid": 218786,
+      "soKyHieu": "344/TB-VPCP",
+      "ngayBanHanh": "01-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Nguyễn Văn Thắng",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp về dự án Luật Đấu giá tài sản (sửa đổi)",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218786",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/344-tb-vpcp.signed.pdf",
+        "tep": "218786_344-tb-vpcp.signed.pdf",
+        "sha256": "99ae412a574e2f466e36abb10c509abbb200046b27ff25144ed2ee25a67f638f",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C16",
+      "nhom": "C",
+      "docid": 218791,
+      "soKyHieu": "9584/BTC-PTHT",
+      "ngayBanHanh": "07-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 02/7/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218791",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/9584_btc.pdf",
+        "tep": "218791_9584_btc.pdf",
+        "sha256": "53b11196b307b5bca75678a75798e8ba9ec5da03bac8d0e3de81290e4a496d8f",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "C17",
+      "nhom": "C",
+      "docid": 218805,
+      "soKyHieu": "357/TB-VPCP",
+      "ngayBanHanh": "08-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Chính phủ Hồ Quốc Dũng tại Hội nghị thúc đẩy triển khai Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026-2035 (giai đoạn I: từ năm 2026 đến năm 2030)",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218805",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/357-tb.signed.pdf",
+        "tep": "218805_357-tb.signed.pdf",
+        "sha256": "90fb37ec2ba4c57c1fb7fc2353e96bb24fd3bd3e9bd8c566ab403a608bb0ed0c",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C18",
+      "nhom": "C",
+      "docid": 218809,
+      "soKyHieu": "45/CĐ-TTg",
+      "ngayBanHanh": "08-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Lê Minh Hưng",
+      "trichYeu": "Về việc đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218809",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/45-cd.signed.pdf",
+        "tep": "218809_45-cd.signed.pdf",
+        "sha256": "0f94117c2a71019efb0b3897ce56b0a56513fe6d68a9c125b8f0f80ec38e4736",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C19",
+      "nhom": "C",
+      "docid": 218843,
+      "soKyHieu": "6660/VPCP-KGVX",
+      "ngayBanHanh": "09-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đỗ Ngọc Huỳnh",
+      "trichYeu": "V/v triển khai hỗ trợ xóa nhà tạm, nhà dột nát cho con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218843",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6660-mkgvx.signed.pdf",
+        "tep": "218843_6660-mkgvx.signed.pdf",
+        "sha256": "42faa14235b2b85dbce27b62ce0641a830b01fa906f15eb1948a0b9a17bd0539",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C20",
+      "nhom": "C",
+      "docid": 218845,
+      "soKyHieu": "364/TB-VPCP",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Nguyễn Văn Thắng",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại Hội nghị trực tuyến toàn quốc sơ kết công tác 6 tháng đầu năm, phương hướng, nhiệm vụ 6 tháng cuối năm 2026 của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218845",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/364-tb.signed.pdf",
+        "tep": "218845_364-tb.signed.pdf",
+        "sha256": "d37117f9a24cf0f41a81f1ae16f68cd3d20df9aa029e087b0789682d032855a9",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C21",
+      "nhom": "C",
+      "docid": 218847,
+      "soKyHieu": "365/TB-VPCP",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với lãnh đạo Thành phố Hồ Chí Minh",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218847",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/365-mtb.signed.pdf",
+        "tep": "218847_365-mtb.signed.pdf",
+        "sha256": "09c1c793dabe940e449dbd4ea2991c80ffc482cafb85d735184d229ecc76b666",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C22",
+      "nhom": "C",
+      "docid": 218848,
+      "soKyHieu": "46/CĐ-TTg",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Thị Thanh Trà",
+      "trichYeu": "Về tiếp tục tăng cường công tác phòng, chống đuối nước đối với trẻ em",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218848",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/46-cd.signed.pdf",
+        "tep": "218848_46-cd.signed.pdf",
+        "sha256": "5d6cc3a4b168529c3b3be8b4435427a2192d04d6d6bb7f508c4c8fda8c5d0adb",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C23",
+      "nhom": "C",
+      "docid": 218852,
+      "soKyHieu": "47/CĐ-TTg",
+      "ngayBanHanh": "11-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đường thủy đặc biệt nghiêm trọng trên địa bàn đặc khu Phú Quốc, tỉnh An Giang",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218852",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/47-cd.signed.pdf",
+        "tep": "218852_47-cd.signed.pdf",
+        "sha256": "34f069c8deec132975a5a12043d58145ace3fa95b3df4953729ba5e40b442e60",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C24",
+      "nhom": "C",
+      "docid": 218853,
+      "soKyHieu": "367/TB-VPCP",
+      "ngayBanHanh": "10-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với Ban Thường vụ Tỉnh ủy Tây Ninh",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218853",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/367-tb.signed.pdf",
+        "tep": "218853_367-tb.signed.pdf",
+        "sha256": "b7b50615727afa696cfe95caf6eb684d8f0fb9bcb67c477451f42f0b38dd5757",
+        "soTrang": 7
+      },
+      "soTrangDung": 7
+    },
+    {
+      "ma": "C25",
+      "nhom": "C",
+      "docid": 218854,
+      "soKyHieu": "368/TB-VPCP",
+      "ngayBanHanh": "11-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Phiên họp thứ nhất của Ban Chỉ đạo Trung ương thực hiện các Chương trình mục tiêu quốc gia",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218854",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/368-tb.signed.pdf",
+        "tep": "218854_368-tb.signed.pdf",
+        "sha256": "cce6dc1c6da5ef907df7398fb61f6a182c5e18a98b8e1f0910dcf343472119db",
+        "soTrang": 12
+      },
+      "soTrangDung": 12
+    },
+    {
+      "ma": "C26",
+      "nhom": "C",
+      "docid": 218856,
+      "soKyHieu": "6726/VPCP-CN",
+      "ngayBanHanh": "11-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v quy định về quản lý chi phí đầu tư xây dựng, định mức xây dựng và giá xây dựng đường sắt đô thị",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218856",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6726-cn.signed.pdf",
+        "tep": "218856_6726-cn.signed.pdf",
+        "sha256": "6e46ef378bf201486368c2f0628009c1fdc378c207184355b29471d21a3269dd",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C27",
+      "nhom": "C",
+      "docid": 218865,
+      "soKyHieu": "6789/VPCP-CN",
+      "ngayBanHanh": "13-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v Dự án đầu tư xây dựng đường Vành đai 5 - Vùng thủ đô Hà Nội",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218865",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6789-cn.signed.pdf",
+        "tep": "218865_6789-cn.signed.pdf",
+        "sha256": "4016fe4f609f7a36abfee1f0d713cb2d42474c8141001d099ca92d59c566e69e",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C28",
+      "nhom": "C",
+      "docid": 218867,
+      "soKyHieu": "371/TB-VPCP",
+      "ngayBanHanh": "14-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại phiên họp thứ hai của Hội đồng Thi đua - Khen thưởng Trung ương nhiệm kỳ 2026-2031",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218867",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/371-tb.signed.pdf",
+        "tep": "218867_371-tb.signed.pdf",
+        "sha256": "fba905d6650634e466a4721047ab74671a40b41e65c6f699c9c68b02846147ee",
+        "soTrang": 4
+      },
+      "soTrangDung": 4
+    },
+    {
+      "ma": "C29",
+      "nhom": "C",
+      "docid": 218869,
+      "soKyHieu": "10079/BTC-PTHT",
+      "ngayBanHanh": "14-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 09/7/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218869",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/10079_btc.pdf",
+        "tep": "218869_10079_btc.pdf",
+        "sha256": "5c84b24448d3695b4d685a673eb1f1a2f9cbca00a21d58fe8d0fc599a190489d",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "C30",
+      "nhom": "C",
+      "docid": 218901,
+      "soKyHieu": "48/CĐ-TTg",
+      "ngayBanHanh": "17-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Hà Nội",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218901",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/48-cd-ttg.signed.pdf",
+        "tep": "218901_48-cd-ttg.signed.pdf",
+        "sha256": "9c86b7ffa9280896e96ba29f73ce757e12439d869bffae3e694fcd173014a02e",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C31",
+      "nhom": "C",
+      "docid": 218903,
+      "soKyHieu": "6918/VPCP-CN",
+      "ngayBanHanh": "16-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v đầu tư tuyến đường bộ cao tốc Bảo Hà - Lai Châu",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218903",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/6918-vpcpcn.signed.pdf",
+        "tep": "218903_6918-vpcpcn.signed.pdf",
+        "sha256": "8bb3f67edab89155ee4cc2f1e478635299d82e8e8491997fc377ede2341d4395",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C32",
+      "nhom": "C",
+      "docid": 218909,
+      "soKyHieu": "380/TB-VPCP",
+      "ngayBanHanh": "17-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Phú Thọ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218909",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/380tb.signed.pdf",
+        "tep": "218909_380tb.signed.pdf",
+        "sha256": "cc03586ce1ecc63061f4c9457f3af3707037033eedfa645007cc66b2fc36c442",
+        "soTrang": 6
+      },
+      "soTrangDung": 6
+    },
+    {
+      "ma": "C33",
+      "nhom": "C",
+      "docid": 218910,
+      "soKyHieu": "381/TB-VPCP",
+      "ngayBanHanh": "17-07-2026",
+      "loaiVanBan": "Thông báo",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Lào Cai",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218910",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/381tb.signed.pdf",
+        "tep": "218910_381tb.signed.pdf",
+        "sha256": "cd196bde1eed090ff43772d501ca8536288824f0e7ac5a84e55d00abb198c88d",
+        "soTrang": 7
+      },
+      "soTrangDung": 7
+    },
+    {
+      "ma": "C34",
+      "nhom": "C",
+      "docid": 218927,
+      "soKyHieu": "49/CĐ-TTg",
+      "ngayBanHanh": "17-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Hồ Quốc Dũng",
+      "trichYeu": "Về việc chủ động ứng phó với mưa lớn khu vực miền núi Bắc Bộ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218927",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/49_cd-ttg_17072026-signed.signed.pdf",
+        "tep": "218927_49_cd-ttg_17072026-signed.signed.pdf",
+        "sha256": "b6c768be895fb97d18fbb163dbe33dc92207b973932ac2334c2f06300edbd660",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C35",
+      "nhom": "C",
+      "docid": 218928,
+      "soKyHieu": "50/CĐ-TTg",
+      "ngayBanHanh": "20-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Lê Tiến Châu",
+      "trichYeu": "Về việc đẩy nhanh tiến độ triển khai xây dựng, bảo đảm chất lượng các trường phổ thông nội trú liên cấp Tiểu học và Trung học cơ sở tại các xã biên giới đất liền",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218928",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/50_cd-ttg_20072026-signed.signed.pdf",
+        "tep": "218928_50_cd-ttg_20072026-signed.signed.pdf",
+        "sha256": "d95c33573bd42e025e3cc86c737b55e46522b17f7b7a451677af4f9d13380db4",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C36",
+      "nhom": "C",
+      "docid": 218939,
+      "soKyHieu": "51/CĐ-TTg",
+      "ngayBanHanh": "21-07-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218939",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/51_cd-ttg_21072026-signed.signed.pdf",
+        "tep": "218939_51_cd-ttg_21072026-signed.signed.pdf",
+        "sha256": "f58582060b6b8b548ec4839102aa2880e7612577c25dcaf0519c949daa58f1c8",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C37",
+      "nhom": "C",
+      "docid": 218959,
+      "soKyHieu": "10836/BTC-PTHT",
+      "ngayBanHanh": "23-07-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 16/7/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=218959",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/10836_260723.signed.pdf",
+        "tep": "218959_10836_260723.signed.pdf",
+        "sha256": "f9f465833e5901f96a3f80efaa812e9e83e8d1431f59cbb6f211a152c6da57ad",
+        "soTrang": 13
+      },
+      "soTrangDung": 13
+    },
+    {
+      "ma": "C38",
+      "nhom": "C",
+      "docid": 219129,
+      "soKyHieu": "52/CĐ-TTg",
+      "ngayBanHanh": "07-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Nguyễn Văn Thắng",
+      "trichYeu": "Về triển khai công tác cơ cấu lại vốn nhà nước tại doanh nghiệp",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219129",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/52_cd-ttg_07082026-signed.pdf",
+        "tep": "219129_52_cd-ttg_07082026-signed.pdf",
+        "sha256": "43d48cdbffbdea62e5a3203a4def22816d22652bfe989983bd67b0cee8280ca5",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C39",
+      "nhom": "C",
+      "docid": 219171,
+      "soKyHieu": "53/CĐ-TTg",
+      "ngayBanHanh": "12-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về việc đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng đường bộ cao tốc tại khu vực Đông Nam Bộ và Tây Nam Bộ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219171",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/53_cd-ttg_12082026-signed.signed.pdf",
+        "tep": "219171_53_cd-ttg_12082026-signed.signed.pdf",
+        "sha256": "cab5957ba19e360ae962c78b97987c73e855d8eda1803fab0135cbc554767cf4",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C40",
+      "nhom": "C",
+      "docid": 219187,
+      "soKyHieu": "12489/BTC-PTHT",
+      "ngayBanHanh": "14-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 06/8/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219187",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/12489_btc-bc-giai-ngan-tuan-6.8.pdf",
+        "tep": "219187_12489_btc-bc-giai-ngan-tuan-6.8.pdf",
+        "sha256": "6043d6c433d4e671f6a737f8e1a419ea43e4f6f70edd4189e6c057deb939b355",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "C41",
+      "nhom": "C",
+      "docid": 219205,
+      "soKyHieu": "8240/VPCP-CN",
+      "ngayBanHanh": "16-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v báo cáo về dự thảo Nghị quyết và giải trình ý kiến của đại biểu Quốc hội tại Phiên họp Tổ đại biểu Quốc hội và Phiên họp toàn thể của Quốc hội, Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219205",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/8240_vpcp-cn_16082026-signed.signed.pdf",
+        "tep": "219205_8240_vpcp-cn_16082026-signed.signed.pdf",
+        "sha256": "a0faa21fd902a8f2066bb5031a027b778a36d8fe6f03fb7ffdb5754eaeb648a9",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C42",
+      "nhom": "C",
+      "docid": 219216,
+      "soKyHieu": "55/CĐ-TTg",
+      "ngayBanHanh": "19-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Bảo đảm trật tự, an toàn giao thông trong dịp nghỉ lễ Quốc khánh 02-9 và tháng cao điểm an toàn giao thông cho học sinh đến trường",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219216",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/55_cd-ttg_19082026-signed.signed.pdf",
+        "tep": "219216_55_cd-ttg_19082026-signed.signed.pdf",
+        "sha256": "c745b65306c27416a956a7409fbd1a2764e1921eebfbf15b58ec1d0276cbfcae",
+        "soTrang": 4
+      },
+      "soTrangDung": 4
+    },
+    {
+      "ma": "C43",
+      "nhom": "C",
+      "docid": 219228,
+      "soKyHieu": "12748/BTC-PTHT",
+      "ngayBanHanh": "18-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 13/8/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219228",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/12748_btc.signed.pdf",
+        "tep": "219228_12748_btc.signed.pdf",
+        "sha256": "8bbbd6a0f5c14409011c1e358a4bcfece979f0f12cd5425e81786cc35460d13e",
+        "soTrang": 14
+      },
+      "soTrangDung": 14
+    },
+    {
+      "ma": "C44",
+      "nhom": "C",
+      "docid": 219239,
+      "soKyHieu": "56/CĐ-TTg",
+      "ngayBanHanh": "21-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về bảo đảm trật tự, an toàn giao thông đối với hoạt động kinh doanh vận tải bằng xe ô tô",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219239",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/56_cd-ttg_21082026-signed.signed.pdf",
+        "tep": "219239_56_cd-ttg_21082026-signed.signed.pdf",
+        "sha256": "e987b2ec966b26a68967c6df97a235c7a8ef7c946749d0a54083638ffa640b23",
+        "soTrang": 4
+      },
+      "soTrangDung": 4
+    },
+    {
+      "ma": "C45",
+      "nhom": "C",
+      "docid": 219246,
+      "soKyHieu": "57/CĐ-TTg",
+      "ngayBanHanh": "21-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Hồ Quốc Dũng",
+      "trichYeu": "Về việc tiếp tục chủ động ứng phó thiên tai, tập trung khắc phục nhanh hậu quả mưa lũ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219246",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/57_cd-ttg_21082026-signed.signed.pdf",
+        "tep": "219246_57_cd-ttg_21082026-signed.signed.pdf",
+        "sha256": "0ff9807c2f7aeae9325b91fb51eff069879c36e6a296b710658f5f7309b89123",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C46",
+      "nhom": "C",
+      "docid": 219247,
+      "soKyHieu": "58/CĐ-TTg",
+      "ngayBanHanh": "22-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về việc khẩn trương cập nhật, rà soát, tổng hợp phân loại và đề xuất giải pháp tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219247",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/58_cd-ttg_22082026-signed.signed.pdf",
+        "tep": "219247_58_cd-ttg_22082026-signed.signed.pdf",
+        "sha256": "7ae1cbacb18be9ead72e1caa108a13f9fb4d3bcb26eb5a4d004de9ec98ccd71f",
+        "soTrang": 4
+      },
+      "soTrangDung": 4
+    },
+    {
+      "ma": "C47",
+      "nhom": "C",
+      "docid": 219341,
+      "soKyHieu": "62/CĐ-TTg",
+      "ngayBanHanh": "31-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Lê Minh Hưng",
+      "trichYeu": "Về việc thực hiện chế độ, chính sách đối với học sinh thuộc diện đối tượng chính sách, đối tượng yếu thế, có hoàn cảnh gia đình khó khăn; học sinh thuộc vùng đồng bào dân tộc thiểu số, khu vực có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219341",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/62_cd-ttg_31082026-signed.signed.pdf",
+        "tep": "219341_62_cd-ttg_31082026-signed.signed.pdf",
+        "sha256": "c33dd9e946d98bb5fae3a9db5165c544d72ff3a35a111fed07043f3eef01d478",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C48",
+      "nhom": "C",
+      "docid": 219350,
+      "soKyHieu": "8931/VPCP-PL",
+      "ngayBanHanh": "29-08-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Nguyễn Văn Thắng",
+      "trichYeu": "V/v Báo cáo tình hình triển khai tổng rà soát hệ thống VBQPPL",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219350",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/8931_vpcp-pl_29082026-signed.signed.pdf",
+        "tep": "219350_8931_vpcp-pl_29082026-signed.signed.pdf",
+        "sha256": "54231bd3d6a1e6707ac1380111efe64a064f40f0c2bef48ca1fe7cc6e4c2eb7c",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C49",
+      "nhom": "C",
+      "docid": 219352,
+      "soKyHieu": "8948/VPCP-CN",
+      "ngayBanHanh": "01-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Phạm Mạnh Cường",
+      "trichYeu": "V/v bảo đảm an toàn giao thông và quy định xử phạt vi phạm giao thông trong lĩnh vực đường bộ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219352",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/8948_vpcp-cn_01092026-signed.signed.pdf",
+        "tep": "219352_8948_vpcp-cn_01092026-signed.signed.pdf",
+        "sha256": "ce66841771da970c6f9037cfaf5107127b474f86da16104334ed390d6ce20f82",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C50",
+      "nhom": "C",
+      "docid": 219355,
+      "soKyHieu": "60/CĐ-TTg",
+      "ngayBanHanh": "29-08-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về việc đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng công trình đường bộ cao tốc tại khu vực phía Bắc",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219355",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/60_cd-ttg_29082026-signed.signed.pdf",
+        "tep": "219355_60_cd-ttg_29082026-signed.signed.pdf",
+        "sha256": "6dcc366e68106d9425045fcbdfbad8705ab8516268bab71c23e5ec0d5a848555",
+        "soTrang": 3
+      },
+      "soTrangDung": 3
+    },
+    {
+      "ma": "C51",
+      "nhom": "C",
+      "docid": 219425,
+      "soKyHieu": "63/CĐ-TTg",
+      "ngayBanHanh": "08-09-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "trichYeu": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219425",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/63_cd-ttg_08092026-signed.signed.pdf",
+        "tep": "219425_63_cd-ttg_08092026-signed.signed.pdf",
+        "sha256": "40dbddde36dd4a986a9d4be1a6eeb99af43b3a2072192789b93c588ae79bc49c",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C52",
+      "nhom": "C",
+      "docid": 219449,
+      "soKyHieu": "14071/BTC-PTHT",
+      "ngayBanHanh": "08-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Lê Tấn Cận",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 03/9/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219449",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/14071_btc.signed.pdf",
+        "tep": "219449_14071_btc.signed.pdf",
+        "sha256": "81860a12e70a703366a265ed4289eee021b24c7e48dd1294e7d9ae893d35c2f4",
+        "soTrang": 15
+      },
+      "soTrangDung": 15
+    },
+    {
+      "ma": "C53",
+      "nhom": "C",
+      "docid": 219504,
+      "soKyHieu": "14464/BTC-PTHT",
+      "ngayBanHanh": "15-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Lê Tấn Cận",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 10/9/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219504",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/14464_btc.signed.pdf",
+        "tep": "219504_14464_btc.signed.pdf",
+        "sha256": "581fa134a32f767aadcc25202b34e22e23a503e1945366ea98515f033124aebb",
+        "soTrang": 18
+      },
+      "soTrangDung": 18
+    },
+    {
+      "ma": "C54",
+      "nhom": "C",
+      "docid": 219523,
+      "soKyHieu": "1129/TTg-KGVX",
+      "ngayBanHanh": "16-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Phạm Thị Thanh Trà",
+      "trichYeu": "V/v triển khai Chỉ thị số 17/CT-TTg của Thủ tướng Chính phủ về khám sức khỏe cho người dân",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219523",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/1129_ttg-kgvx_16092026-signed.signed.pdf",
+        "tep": "219523_1129_ttg-kgvx_16092026-signed.signed.pdf",
+        "sha256": "20cf95790d6746016505ff02e2614716208d5e67eb1edf8b56b39f5ed8014696",
+        "soTrang": 5
+      },
+      "soTrangDung": 5
+    },
+    {
+      "ma": "C55",
+      "nhom": "C",
+      "docid": 219545,
+      "soKyHieu": "9561/VPCP-KGVX",
+      "ngayBanHanh": "19-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Văn phòng Chính phủ",
+      "nguoiKy": "Đặng Xuân Phong",
+      "trichYeu": "V/v cung ứng sách giáo khoa năm học 2026-2027",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219545",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/9561_vpcp-kgvx-kgvx_19092026-signed.signed.pdf",
+        "tep": "219545_9561_vpcp-kgvx-kgvx_19092026-signed.signed.pdf",
+        "sha256": "302472c41f493d21b1b6706aa3808680a442415d016bcc5f70bb6ff92658a2a3",
+        "soTrang": 1
+      },
+      "soTrangDung": 1
+    },
+    {
+      "ma": "C56",
+      "nhom": "C",
+      "docid": 219549,
+      "soKyHieu": "66/CĐ-TTg",
+      "ngayBanHanh": "21-09-2026",
+      "loaiVanBan": "Công điện",
+      "coQuanBanHanh": "Thủ tướng Chính phủ",
+      "nguoiKy": "Hồ Quốc Dũng",
+      "trichYeu": "V/v chủ động ứng phó, khắc phục hậu quả mưa lũ",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219549",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/66_cd-ttg_21092026-signed.signed.pdf",
+        "tep": "219549_66_cd-ttg_21092026-signed.signed.pdf",
+        "sha256": "c2307b0a5a3b3b5126b34a7e63cd15f42fdb573164fdd55168464e927091795e",
+        "soTrang": 2
+      },
+      "soTrangDung": 2
+    },
+    {
+      "ma": "C57",
+      "nhom": "C",
+      "docid": 219602,
+      "soKyHieu": "14950/BTC-PTHT",
+      "ngayBanHanh": "22-09-2026",
+      "loaiVanBan": "Công văn",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Tạ Anh Tuấn",
+      "trichYeu": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 17/9/2026",
+      "nguonMetadata": "https://vanban.chinhphu.vn/?pageid=27160&docid=219602",
+      "pdf": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/17.9_260925_090135-btc.pdf",
+        "tep": "219602_17.9_260925_090135-btc.pdf",
+        "sha256": "1202dc154257b7312af945fa2138d6e0f935728e854c22325697e6f37012f09f",
+        "soTrang": 16
+      },
+      "soTrangDung": 16
+    }
+  ]
+}

@@ -1,0 +1,2321 @@
+{
+ "trang": "soat_nhan",
+ "phienBanNhan": "b5d08e46f5b3",
+ "xuatLuc": "2026-09-28T11:31:15.891Z",
+ "nguoiSoatTen": "Meii",
+ "nguoiSoatId": null,
+ "soVanBanDaSoat": 77,
+ "tongVanBan": 77,
+ "ketQua": [
+  {
+   "ma": "A01",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:42:13.701Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "36/2026/TT-BCT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "30/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ CÔNG THƯƠNG"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp”"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A02",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:42:54.997Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "272/2026/NĐ-CP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "04/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Nghị quyết số 253/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội về các cơ chế, chính sách phát triển năng lượng quốc gia giai đoạn 2026 - 2030"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A03",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:43:18.702Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "315/2026/NĐ-CP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định về kiểm định và kiểm tra an ninh thiết bị kỹ thuật bảo vệ bí mật nhà nước"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A04",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:43:50.486Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "64/2026/TT-BGDĐT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ GIÁO DỤC VÀ ĐÀO TẠO"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định mã số, chuẩn nghề nghiệp, bổ nhiệm, xếp lương và chế độ làm việc đối với giáo viên trung học nghề"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A05",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:44:18.869Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "103/2026/TT-BTC"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Hướng dẫn về cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A06",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:44:37.951Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "98/2026/TT-BTC"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Ban hành Quy chế mẫu về kiểm toán nội bộ áp dụng cho cơ quan nhà nước, đơn vị sự nghiệp công lập"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A07",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:44:58.869Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "48/2026/TT-BKHCN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ KHOA HỌC VÀ CÔNG NGHỆ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định trình tự, thủ tục xét tài trợ, đặt hàng và ký hợp đồng thực hiện nhiệm vụ nghiên cứu và phát triển công nghệ chiến lược thuộc Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt về công nghệ chiến lược"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A08",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:45:29.275Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "65/2026/TT-BGDĐT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "11/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ GIÁO DỤC VÀ ĐÀO TẠO"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định về điều kiện, trình tự, thủ tục, thẩm quyền công nhận văn bằng do cơ sở giáo dục nước ngoài cấp để sử dụng tại Việt Nam"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A09",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:46:05.579Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "38/2026/TT-BKHCN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ KHOA HỌC VÀ CÔNG NGHỆ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định tiêu chí, điều kiện, thẩm quyền, trình tự, thủ tục cấp, thu hồi Giấy chứng nhận cơ sở ươm tạo công nghệ cao, công nghệ chiến lược, ươm tạo doanh nghiệp công nghệ cao, doanh nghiệp công nghệ chiến lược"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A10",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:47:08.580Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "37/2026/TT-BCT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "30/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ CÔNG THƯƠNG"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A11",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:47:25.433Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "76/2026/TT-BQP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "18/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ QUỐC PHÒNG"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định tổ chức bộ máy của Cơ quan quản lý thi hành án hình sự, Cơ quan thi hành án hình sự, Cơ quan quản lý tạm giữ, tạm giam và cấm đi khỏi nơi cư trú trong Quân đội nhân dân"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "A12",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:47:41.855Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "78/2026/TT-BQP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "18/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ QUỐC PHÒNG"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Quy định việc tổ chức thăm gặp, làm việc đối với người bị tạm giữ, người bị tạm giam; chế độ ăn, ở và quản lý giam giữ người bị kết án tử hình đang bị tạm giam"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B01",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:48:05.870Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "5655/VPCP-CĐS"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "16/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v triển khai hoạt động của Ban Chỉ đạo quốc gia về phát triển ngành công nghiệp bán dẫn"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B02",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:48:27.353Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8800/VPCP-PL"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "26/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v khẩn trương ban hành các văn bản quy định chi tiết luật, nghị quyết được Quốc hội khóa XVI thông qua tại Kỳ họp không thường lệ lần thứ nhất"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B03",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:48:46.371Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8730/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "24/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 18/6/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B04",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:49:04.462Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "11787/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "05/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Báo cáo tình hình giải ngân chi tiết vốn NSNN năm 2025 thực hiện các CTMTQG"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B05",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:49:22.935Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6696/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v áp dụng và xây dựng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật đường sắt đô thị"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B06",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:49:42.863Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "5973/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "24/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v triển khai đầu tư, xây dựng các trạm dừng nghỉ trên các tuyến đường bộ cao tốc"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B07",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:50:05.661Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6491/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "06/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v phương án tháo gỡ khó khăn vướng mắc về thời điểm tính tiền sử dụng đất, tiền thuê đất khi xác định giá trị quỹ đất thanh toán cho nhà đầu tư thực hiện dự án BT"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "B08",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:50:26.289Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6436/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "03/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v báo cáo tình hình thực hiện Quyết định số 693/QĐ-TTg ngày 17 tháng 7 năm 2024 của Thủ tướng Chính phủ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C01",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:50:45.852Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "304/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "15/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Thành phố Hồ Chí Minh"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C02",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:51:00.528Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "305/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "15/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Thành ủy Đồng Nai"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C03",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:51:17.749Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "309/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về tình hình triển khai tình hình triển khai thực hiện Dự án đường sắt Lào Cai - Hà Nội - Hải Phòng"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C04",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:51:32.861Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "308/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về đầu tư nâng cấp hoàn thiện các tuyến đường bộ cao tốc đã đầu tư theo quy mô phân kỳ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C05",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:51:52.287Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8267/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 11/6/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C06",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:52:08.003Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "314/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "19/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà tại Hội nghị Ban Chỉ đạo triển khai các hoạt động kỷ niệm 80 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2027)"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C07",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:52:25.706Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "325/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "24/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu về việc tiếp thu, hoàn thiện dự thảo Quyết định của Thủ tướng Chính phủ phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm (KPI) về công tác xây dựng pháp luật"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C08",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:52:40.027Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "43/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "25/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc quyết liệt triển khai các biện pháp cấp bách về phòng cháy, chữa cháy rừng"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C09",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:52:57.292Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "332/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "26/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp về kiến nghị của Bộ Xây dựng giao cho Ủy ban nhân dân thành phố Hà Nội làm cơ quan chủ quản một số dự án đường sắt quốc gia khu vực Thành phố Hà Nội"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C10",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:53:12.496Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "732/TTg-CĐS"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "26/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v cắt giảm, đơn giản hóa TTHC dựa trên dữ liệu, chuyển đổi số."
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C11",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:53:30.349Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "9091/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "30/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 25/6/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C12",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:53:45.155Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "343/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo các công trình, dự án trọng điểm (Chuyên đề về giao thông vận tải)"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C13",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:53:57.899Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "345/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng, Trưởng Ban chỉ đạo điều hành giá tại cuộc họp Ban Chỉ đạo điều hành giá về kết quả công tác quản lý, điều hành giá Quý II và 6 tháng đầu năm 2026; định hướng công tác điều hành giá 6 tháng còn lại của năm 2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C14",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:54:16.622Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "329/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "24/06/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận Phiên họp chuyên đề của Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và Đề án 06 về thúc đẩy phát triển khoa học, công nghệ, đổi mới sáng tạo"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C15",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:54:34.285Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "344/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp về dự án Luật Đấu giá tài sản (sửa đổi)"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C16",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:54:49.920Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "9584/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "07/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 02/7/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C17",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:55:06.744Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "357/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "08/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Chính phủ Hồ Quốc Dũng tại Hội nghị thúc đẩy triển khai Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026-2035 (giai đoạn I: từ năm 2026 đến năm 2030)"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C18",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:55:22.084Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "45/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "08/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C19",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:55:39.268Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6660/VPCP-KGVX"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "09/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v triển khai hỗ trợ xóa nhà tạm, nhà dột nát cho con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C20",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:55:55.016Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "364/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại Hội nghị trực tuyến toàn quốc sơ kết công tác 6 tháng đầu năm, phương hướng, nhiệm vụ 6 tháng cuối năm 2026 của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C21",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:56:06.735Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "365/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với lãnh đạo Thành phố Hồ Chí Minh"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C22",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:56:20.460Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "46/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về tiếp tục tăng cường công tác phòng, chống đuối nước đối với trẻ em"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C23",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:56:33.739Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "47/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "11/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về khắc phục hậu quả vụ tai nạn giao thông đường thủy đặc biệt nghiêm trọng trên địa bàn đặc khu Phú Quốc, tỉnh An Giang"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C24",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:56:48.104Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "367/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "10/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc tại buổi làm việc với Ban Thường vụ Tỉnh ủy Tây Ninh"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C25",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:57:00.311Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "368/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "11/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Phiên họp thứ nhất của Ban Chỉ đạo Trung ương thực hiện các Chương trình mục tiêu quốc gia"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C26",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:57:13.338Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6726/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "11/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v quy định về quản lý chi phí đầu tư xây dựng, định mức xây dựng và giá xây dựng đường sắt đô thị"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C27",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:57:27.292Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6789/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "13/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Dự án đầu tư xây dựng đường Vành đai 5 - Vùng thủ đô Hà Nội"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C28",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:57:39.268Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "371/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "14/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại phiên họp thứ hai của Hội đồng Thi đua - Khen thưởng Trung ương nhiệm kỳ 2026-2031"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C29",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:57:54.200Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "10079/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "14/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 09/7/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C30",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:58:06.539Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "48/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Hà Nội"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C31",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:58:19.018Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "6918/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "16/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v đầu tư tuyến đường bộ cao tốc Bảo Hà - Lai Châu"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C32",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:58:30.706Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "380/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Phú Thọ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C33",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:58:46.766Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "381/TB-VPCP"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Kết luận của Thủ tướng Chính phủ Lê Minh Hưng tại buổi làm việc với Ban Thường vụ Tỉnh ủy Lào Cai"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C34",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:58:56.877Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "49/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "17/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc chủ động ứng phó với mưa lớn khu vực miền núi Bắc Bộ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C35",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:59:07.755Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "50/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "20/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc đẩy nhanh tiến độ triển khai xây dựng, bảo đảm chất lượng các trường phổ thông nội trú liên cấp Tiểu học và Trung học cơ sở tại các xã biên giới đất liền"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C36",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T10:59:19.980Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "51/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "21/07/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C37",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:00:19.137Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "10836/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": null
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 16/7/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C38",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:00:32.940Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "52/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "07/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về triển khai công tác cơ cấu lại vốn nhà nước tại doanh nghiệp"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C39",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:00:47.157Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "53/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "12/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng đường bộ cao tốc tại khu vực Đông Nam Bộ và Tây Nam Bộ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C40",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:00:59.135Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "12489/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "14/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 06/8/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C41",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:01:12.361Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8240/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "16/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v báo cáo về dự thảo Nghị quyết và giải trình ý kiến của đại biểu Quốc hội tại Phiên họp Tổ đại biểu Quốc hội và Phiên họp toàn thể của Quốc hội, Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C42",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:01:26.154Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "55/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "19/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Bảo đảm trật tự, an toàn giao thông trong dịp nghỉ lễ Quốc khánh 02-9 và tháng cao điểm an toàn giao thông cho học sinh đến trường"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C43",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:01:40.584Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "12748/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "18/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 13/8/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C44",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:01:56.501Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "56/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "21/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về bảo đảm trật tự, an toàn giao thông đối với hoạt động kinh doanh vận tải bằng xe ô tô"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C45",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:02:08.164Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "57/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "21/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc tiếp tục chủ động ứng phó thiên tai, tập trung khắc phục nhanh hậu quả mưa lũ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C46",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:02:24.465Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "58/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "22/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc khẩn trương cập nhật, rà soát, tổng hợp phân loại và đề xuất giải pháp tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C47",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:02:36.818Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "62/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "31/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc thực hiện chế độ, chính sách đối với học sinh thuộc diện đối tượng chính sách, đối tượng yếu thế, có hoàn cảnh gia đình khó khăn; học sinh thuộc vùng đồng bào dân tộc thiểu số, khu vực có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": false,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C48",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:02:53.866Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8931/VPCP-PL"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "29/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v Báo cáo tình hình triển khai tổng rà soát hệ thống VBQPPL"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C49",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:03:07.470Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "8948/VPCP-CN"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "01/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v bảo đảm an toàn giao thông và quy định xử phạt vi phạm giao thông trong lĩnh vực đường bộ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C50",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:03:27.854Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "60/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "29/08/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về việc đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng công trình đường bộ cao tốc tại khu vực phía Bắc"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C51",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:03:39.726Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "63/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "08/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "Về khắc phục hậu quả vụ tai nạn giao thông đặc biệt nghiêm trọng trên địa bàn thành phố Đồng Nai"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": false
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C52",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:03:53.488Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "14071/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "08/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 03/9/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C53",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:04:05.505Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "14464/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "15/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 10/9/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C54",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:04:16.458Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "1129/TTg-KGVX"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "16/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v triển khai Chỉ thị số 17/CT-TTg của Thủ tướng Chính phủ về khám sức khỏe cho người dân"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C55",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:04:26.905Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "9561/VPCP-KGVX"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "19/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "VĂN PHÒNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v cung ứng sách giáo khoa năm học 2026-2027"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C56",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:04:41.357Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "66/CĐ-TTg"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "21/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "THỦ TƯỚNG CHÍNH PHỦ"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v chủ động ứng phó, khắc phục hậu quả mưa lũ"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  },
+  {
+   "ma": "C57",
+   "nguoiSoatId": null,
+   "nguoiSoatTen": "Meii",
+   "luc": "2026-09-28T11:04:56.950Z",
+   "truong": {
+    "soKyHieu": {
+     "ketLuan": "dung",
+     "giaTri": "14950/BTC-PTHT"
+    },
+    "ngayBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "22/09/2026"
+    },
+    "coQuanBanHanh": {
+     "ketLuan": "dung",
+     "giaTri": "BỘ TÀI CHÍNH"
+    },
+    "trichYeu": {
+     "ketLuan": "dung",
+     "giaTri": "V/v thực hiện chế độ báo cáo nhanh theo tuần tình hình phân bổ và giải ngân vốn đầu tư công nguồn ngân sách nhà nước năm 2026 - lũy kế đến hết ngày 17/9/2026"
+    }
+   },
+   "dieuKien": {
+    "soVietTay": true,
+    "ngayVietTay": true
+   },
+   "ghiChu": "",
+   "phienBanNhan": "b5d08e46f5b3"
+  }
+ ]
+}

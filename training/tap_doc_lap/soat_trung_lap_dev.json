@@ -1,0 +1,446 @@
+{
+  "tap": "training\\du_lieu\\kiem_dinh_that",
+  "n": 20,
+  "dongDaiTuKyTu": 40,
+  "nhanHuanLuyen": [
+    "C:\\Users\\nguoi-dung\\Desktop\\NCKH-PROJECT2-QLCV-OCR-CKS\\training\\du_lieu\\gop\\nhan_huanluyen.txt"
+  ],
+  "tatCa": {
+    "tatCa": {
+      "soDong": 2316,
+      "phuTrungBinh": 0.8382,
+      "phuTheoKyTu": 0.7309,
+      "tiLeDongPhuHet": 0.7427,
+      "tiLeDongPhuTu50": 0.8454,
+      "tiLeDongKhongTrung": 0.0704
+    },
+    "tongHop": {
+      "soDong": 2316,
+      "phuTrungBinh": 0.8275,
+      "phuTheoKyTu": 0.7106,
+      "tiLeDongPhuHet": 0.7336,
+      "tiLeDongPhuTu50": 0.8338,
+      "tiLeDongKhongTrung": 0.0769
+    },
+    "anhThat": {
+      "soDong": 2316,
+      "phuTrungBinh": 0.2334,
+      "phuTheoKyTu": 0.2104,
+      "tiLeDongPhuHet": 0.1684,
+      "tiLeDongPhuTu50": 0.2202,
+      "tiLeDongKhongTrung": 0.6399
+    },
+    "dongDai": {
+      "tatCa": {
+        "soDong": 578,
+        "phuTrungBinh": 0.6313,
+        "phuTheoKyTu": 0.6245,
+        "tiLeDongPhuHet": 0.2785,
+        "tiLeDongPhuTu50": 0.6609,
+        "tiLeDongKhongTrung": 0.0467
+      },
+      "tongHop": {
+        "soDong": 578,
+        "phuTrungBinh": 0.6006,
+        "phuTheoKyTu": 0.5942,
+        "tiLeDongPhuHet": 0.2578,
+        "tiLeDongPhuTu50": 0.6246,
+        "tiLeDongKhongTrung": 0.0588
+      },
+      "anhThat": {
+        "soDong": 578,
+        "phuTrungBinh": 0.2864,
+        "phuTheoKyTu": 0.2806,
+        "tiLeDongPhuHet": 0.0519,
+        "tiLeDongPhuTu50": 0.237,
+        "tiLeDongKhongTrung": 0.2509
+      }
+    },
+    "kyTuTrungBinh": 28.7,
+    "tiLeLapNoiBo": 0.6118
+  },
+  "thanBai": {
+    "tatCa": {
+      "soDong": 2300,
+      "phuTrungBinh": 0.8388,
+      "phuTheoKyTu": 0.7307,
+      "tiLeDongPhuHet": 0.7426,
+      "tiLeDongPhuTu50": 0.8461,
+      "tiLeDongKhongTrung": 0.0691
+    },
+    "tongHop": {
+      "soDong": 2300,
+      "phuTrungBinh": 0.828,
+      "phuTheoKyTu": 0.7103,
+      "tiLeDongPhuHet": 0.7335,
+      "tiLeDongPhuTu50": 0.8343,
+      "tiLeDongKhongTrung": 0.0757
+    },
+    "anhThat": {
+      "soDong": 2300,
+      "phuTrungBinh": 0.2298,
+      "phuTheoKyTu": 0.2074,
+      "tiLeDongPhuHet": 0.1643,
+      "tiLeDongPhuTu50": 0.2165,
+      "tiLeDongKhongTrung": 0.6426
+    },
+    "dongDai": {
+      "tatCa": {
+        "soDong": 578,
+        "phuTrungBinh": 0.6313,
+        "phuTheoKyTu": 0.6245,
+        "tiLeDongPhuHet": 0.2785,
+        "tiLeDongPhuTu50": 0.6609,
+        "tiLeDongKhongTrung": 0.0467
+      },
+      "tongHop": {
+        "soDong": 578,
+        "phuTrungBinh": 0.6006,
+        "phuTheoKyTu": 0.5942,
+        "tiLeDongPhuHet": 0.2578,
+        "tiLeDongPhuTu50": 0.6246,
+        "tiLeDongKhongTrung": 0.0588
+      },
+      "anhThat": {
+        "soDong": 578,
+        "phuTrungBinh": 0.2864,
+        "phuTheoKyTu": 0.2806,
+        "tiLeDongPhuHet": 0.0519,
+        "tiLeDongPhuTu50": 0.237,
+        "tiLeDongKhongTrung": 0.2509
+      }
+    },
+    "kyTuTrungBinh": 28.8,
+    "tiLeLapNoiBo": 0.6122
+  },
+  "cumTheThuc": {
+    "tatCa": {
+      "soDong": 16,
+      "phuTrungBinh": 0.75,
+      "phuTheoKyTu": 0.78,
+      "tiLeDongPhuHet": 0.75,
+      "tiLeDongPhuTu50": 0.75,
+      "tiLeDongKhongTrung": 0.25
+    },
+    "tongHop": {
+      "soDong": 16,
+      "phuTrungBinh": 0.75,
+      "phuTheoKyTu": 0.78,
+      "tiLeDongPhuHet": 0.75,
+      "tiLeDongPhuTu50": 0.75,
+      "tiLeDongKhongTrung": 0.25
+    },
+    "anhThat": {
+      "soDong": 16,
+      "phuTrungBinh": 0.75,
+      "phuTheoKyTu": 0.78,
+      "tiLeDongPhuHet": 0.75,
+      "tiLeDongPhuTu50": 0.75,
+      "tiLeDongKhongTrung": 0.25
+    },
+    "dongDai": {
+      "tatCa": {
+        "soDong": 0
+      },
+      "tongHop": {
+        "soDong": 0
+      },
+      "anhThat": {
+        "soDong": 0
+      }
+    },
+    "kyTuTrungBinh": 21.9,
+    "tiLeLapNoiBo": 0.5625
+  },
+  "theoVanBan": {
+    "22-2026-TTNHNN": {
+      "tatCa": {
+        "soDong": 181,
+        "phuTrungBinh": 0.7153,
+        "phuTheoKyTu": 0.7058,
+        "tiLeDongPhuHet": 0.3425,
+        "tiLeDongPhuTu50": 0.7514,
+        "tiLeDongKhongTrung": 0.0331
+      },
+      "tongHop": {
+        "soDong": 181,
+        "phuTrungBinh": 0.6752,
+        "phuTheoKyTu": 0.6708,
+        "tiLeDongPhuHet": 0.3039,
+        "tiLeDongPhuTu50": 0.7127,
+        "tiLeDongKhongTrung": 0.0552
+      },
+      "anhThat": {
+        "soDong": 181,
+        "phuTrungBinh": 0.4715,
+        "phuTheoKyTu": 0.4443,
+        "tiLeDongPhuHet": 0.1436,
+        "tiLeDongPhuTu50": 0.453,
+        "tiLeDongKhongTrung": 0.0773
+      },
+      "dongDai": {
+        "tatCa": {
+          "soDong": 145,
+          "phuTrungBinh": 0.7059,
+          "phuTheoKyTu": 0.7009,
+          "tiLeDongPhuHet": 0.2828,
+          "tiLeDongPhuTu50": 0.7448,
+          "tiLeDongKhongTrung": 0.0069
+        },
+        "tongHop": {
+          "soDong": 145,
+          "phuTrungBinh": 0.6725,
+          "phuTheoKyTu": 0.6681,
+          "tiLeDongPhuHet": 0.2552,
+          "tiLeDongPhuTu50": 0.7103,
+          "tiLeDongKhongTrung": 0.0207
+        },
+        "anhThat": {
+          "soDong": 145,
+          "phuTrungBinh": 0.4401,
+          "phuTheoKyTu": 0.4324,
+          "tiLeDongPhuHet": 0.0897,
+          "tiLeDongPhuTu50": 0.4138,
+          "tiLeDongKhongTrung": 0.0345
+        }
+      },
+      "kyTuTrungBinh": 62.3,
+      "tiLeLapNoiBo": 0.0442
+    },
+    "49-2026-TTBCA": {
+      "tatCa": {
+        "soDong": 251,
+        "phuTrungBinh": 0.53,
+        "phuTheoKyTu": 0.4891,
+        "tiLeDongPhuHet": 0.251,
+        "tiLeDongPhuTu50": 0.5378,
+        "tiLeDongKhongTrung": 0.1195
+      },
+      "tongHop": {
+        "soDong": 251,
+        "phuTrungBinh": 0.4853,
+        "phuTheoKyTu": 0.4471,
+        "tiLeDongPhuHet": 0.2271,
+        "tiLeDongPhuTu50": 0.49,
+        "tiLeDongKhongTrung": 0.1554
+      },
+      "anhThat": {
+        "soDong": 251,
+        "phuTrungBinh": 0.3565,
+        "phuTheoKyTu": 0.3017,
+        "tiLeDongPhuHet": 0.1594,
+        "tiLeDongPhuTu50": 0.2988,
+        "tiLeDongKhongTrung": 0.2271
+      },
+      "dongDai": {
+        "tatCa": {
+          "soDong": 180,
+          "phuTrungBinh": 0.4691,
+          "phuTheoKyTu": 0.4721,
+          "tiLeDongPhuHet": 0.1,
+          "tiLeDongPhuTu50": 0.4833,
+          "tiLeDongKhongTrung": 0.0667
+        },
+        "tongHop": {
+          "soDong": 180,
+          "phuTrungBinh": 0.4279,
+          "phuTheoKyTu": 0.431,
+          "tiLeDongPhuHet": 0.0889,
+          "tiLeDongPhuTu50": 0.4389,
+          "tiLeDongKhongTrung": 0.0944
+        },
+        "anhThat": {
+          "soDong": 180,
+          "phuTrungBinh": 0.2825,
+          "phuTheoKyTu": 0.2807,
+          "tiLeDongPhuHet": 0.0278,
+          "tiLeDongPhuTu50": 0.2056,
+          "tiLeDongKhongTrung": 0.1667
+        }
+      },
+      "kyTuTrungBinh": 55.3,
+      "tiLeLapNoiBo": 0.0199
+    },
+    "6-2023-TTBKHDT": {
+      "tatCa": {
+        "soDong": 55,
+        "phuTrungBinh": 0.601,
+        "phuTheoKyTu": 0.5724,
+        "tiLeDongPhuHet": 0.3636,
+        "tiLeDongPhuTu50": 0.5818,
+        "tiLeDongKhongTrung": 0.1455
+      },
+      "tongHop": {
+        "soDong": 55,
+        "phuTrungBinh": 0.5667,
+        "phuTheoKyTu": 0.5353,
+        "tiLeDongPhuHet": 0.3091,
+        "tiLeDongPhuTu50": 0.5455,
+        "tiLeDongKhongTrung": 0.1636
+      },
+      "anhThat": {
+        "soDong": 55,
+        "phuTrungBinh": 0.3906,
+        "phuTheoKyTu": 0.37,
+        "tiLeDongPhuHet": 0.2364,
+        "tiLeDongPhuTu50": 0.3455,
+        "tiLeDongKhongTrung": 0.2727
+      },
+      "dongDai": {
+        "tatCa": {
+          "soDong": 37,
+          "phuTrungBinh": 0.5793,
+          "phuTheoKyTu": 0.5661,
+          "tiLeDongPhuHet": 0.2432,
+          "tiLeDongPhuTu50": 0.5405,
+          "tiLeDongKhongTrung": 0.0811
+        },
+        "tongHop": {
+          "soDong": 37,
+          "phuTrungBinh": 0.5387,
+          "phuTheoKyTu": 0.526,
+          "tiLeDongPhuHet": 0.1892,
+          "tiLeDongPhuTu50": 0.4865,
+          "tiLeDongKhongTrung": 0.0811
+        },
+        "anhThat": {
+          "soDong": 37,
+          "phuTrungBinh": 0.3577,
+          "phuTheoKyTu": 0.3617,
+          "tiLeDongPhuHet": 0.1351,
+          "tiLeDongPhuTu50": 0.2973,
+          "tiLeDongKhongTrung": 0.1892
+        }
+      },
+      "kyTuTrungBinh": 54.3,
+      "tiLeLapNoiBo": 0.0
+    },
+    "9-2023-TTBKHDT": {
+      "tatCa": {
+        "soDong": 65,
+        "phuTrungBinh": 0.6443,
+        "phuTheoKyTu": 0.6088,
+        "tiLeDongPhuHet": 0.4,
+        "tiLeDongPhuTu50": 0.6308,
+        "tiLeDongKhongTrung": 0.0769
+      },
+      "tongHop": {
+        "soDong": 65,
+        "phuTrungBinh": 0.6012,
+        "phuTheoKyTu": 0.5597,
+        "tiLeDongPhuHet": 0.3538,
+        "tiLeDongPhuTu50": 0.5692,
+        "tiLeDongKhongTrung": 0.0923
+      },
+      "anhThat": {
+        "soDong": 65,
+        "phuTrungBinh": 0.3711,
+        "phuTheoKyTu": 0.3333,
+        "tiLeDongPhuHet": 0.2154,
+        "tiLeDongPhuTu50": 0.3077,
+        "tiLeDongKhongTrung": 0.2
+      },
+      "dongDai": {
+        "tatCa": {
+          "soDong": 46,
+          "phuTrungBinh": 0.6005,
+          "phuTheoKyTu": 0.588,
+          "tiLeDongPhuHet": 0.2609,
+          "tiLeDongPhuTu50": 0.587,
+          "tiLeDongKhongTrung": 0.0435
+        },
+        "tongHop": {
+          "soDong": 46,
+          "phuTrungBinh": 0.5478,
+          "phuTheoKyTu": 0.5346,
+          "tiLeDongPhuHet": 0.2174,
+          "tiLeDongPhuTu50": 0.5,
+          "tiLeDongKhongTrung": 0.0435
+        },
+        "anhThat": {
+          "soDong": 46,
+          "phuTrungBinh": 0.3362,
+          "phuTheoKyTu": 0.3229,
+          "tiLeDongPhuHet": 0.1304,
+          "tiLeDongPhuTu50": 0.2609,
+          "tiLeDongKhongTrung": 0.1304
+        }
+      },
+      "kyTuTrungBinh": 54.2,
+      "tiLeLapNoiBo": 0.0
+    },
+    "9-2023-TTBLDTBXH": {
+      "tatCa": {
+        "soDong": 1764,
+        "phuTrungBinh": 0.9092,
+        "phuTheoKyTu": 0.8614,
+        "tiLeDongPhuHet": 0.8781,
+        "tiLeDongPhuTu50": 0.915,
+        "tiLeDongKhongTrung": 0.0646
+      },
+      "tongHop": {
+        "soDong": 1764,
+        "phuTrungBinh": 0.9082,
+        "phuTheoKyTu": 0.8588,
+        "tiLeDongPhuHet": 0.877,
+        "tiLeDongPhuTu50": 0.9138,
+        "tiLeDongKhongTrung": 0.0646
+      },
+      "anhThat": {
+        "soDong": 1764,
+        "phuTrungBinh": 0.1815,
+        "phuTheoKyTu": 0.0722,
+        "tiLeDongPhuHet": 0.1684,
+        "tiLeDongPhuTu50": 0.178,
+        "tiLeDongKhongTrung": 0.784
+      },
+      "dongDai": {
+        "tatCa": {
+          "soDong": 170,
+          "phuTrungBinh": 0.7592,
+          "phuTheoKyTu": 0.743,
+          "tiLeDongPhuHet": 0.4765,
+          "tiLeDongPhuTu50": 0.8235,
+          "tiLeDongKhongTrung": 0.0529
+        },
+        "tongHop": {
+          "soDong": 170,
+          "phuTrungBinh": 0.7498,
+          "phuTheoKyTu": 0.7352,
+          "tiLeDongPhuHet": 0.4647,
+          "tiLeDongPhuTu50": 0.8118,
+          "tiLeDongKhongTrung": 0.0529
+        },
+        "anhThat": {
+          "soDong": 170,
+          "phuTrungBinh": 0.1306,
+          "phuTheoKyTu": 0.1105,
+          "tiLeDongPhuHet": 0.0059,
+          "tiLeDongPhuTu50": 0.1,
+          "tiLeDongKhongTrung": 0.5706
+        }
+      },
+      "kyTuTrungBinh": 19.8,
+      "tiLeLapNoiBo": 0.7778
+    }
+  },
+  "nguonRo": {
+    "soAnhTongHopDaHuanLuyen": 11616,
+    "soAnhTongHopLayChuTuVanBanKiemDinh_tho": {
+      "22-2026-TTNHNN": 171,
+      "49-2026-TTBCA": 135,
+      "6-2023-TTBKHDT": 111,
+      "9-2023-TTBKHDT": 111,
+      "9-2023-TTBLDTBXH": 411
+    },
+    "tong_tho": 939,
+    "soAnhTongHopChiCoTrongVanBanKiemDinh": {
+      "22-2026-TTNHNN": 39,
+      "49-2026-TTBCA": 41,
+      "6-2023-TTBKHDT": 11,
+      "9-2023-TTBKHDT": 7,
+      "9-2023-TTBLDTBXH": 273
+    },
+    "tong": 371
+  }
+}
