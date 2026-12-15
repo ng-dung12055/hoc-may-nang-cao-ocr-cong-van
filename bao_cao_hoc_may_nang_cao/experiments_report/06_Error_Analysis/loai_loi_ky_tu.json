@@ -1,0 +1,156 @@
+[
+ {
+  "tap": "doc_lap",
+  "loai": "thừa ký tự",
+  "nen": 153,
+  "lan1": 38,
+  "lan2": 13
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "dấu thanh",
+  "nen": 152,
+  "lan1": 22,
+  "lan2": 21
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "dấu câu/ký hiệu",
+  "nen": 83,
+  "lan1": 24,
+  "lan2": 30
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "thiếu ký tự",
+  "nen": 47,
+  "lan1": 0,
+  "lan2": 0
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "thừa khoảng trắng",
+  "nen": 40,
+  "lan1": 18,
+  "lan2": 10
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "hoa/thường",
+  "nen": 34,
+  "lan1": 5,
+  "lan2": 0
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "thiếu khoảng trắng",
+  "nen": 22,
+  "lan1": 1,
+  "lan2": 1
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "chữ số",
+  "nen": 5,
+  "lan1": 1,
+  "lan2": 1
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "nhầm chữ cái",
+  "nen": 3,
+  "lan1": 1,
+  "lan2": 2
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "dấu mũ + thanh",
+  "nen": 2,
+  "lan1": 0,
+  "lan2": 0
+ },
+ {
+  "tap": "doc_lap",
+  "loai": "dấu mũ/móc",
+  "nen": 0,
+  "lan1": 11,
+  "lan2": 5
+ },
+ {
+  "tap": "dev",
+  "loai": "nhầm chữ cái",
+  "nen": 190,
+  "lan1": 130,
+  "lan2": 150
+ },
+ {
+  "tap": "dev",
+  "loai": "dấu thanh",
+  "nen": 181,
+  "lan1": 174,
+  "lan2": 184
+ },
+ {
+  "tap": "dev",
+  "loai": "thừa ký tự",
+  "nen": 145,
+  "lan1": 110,
+  "lan2": 109
+ },
+ {
+  "tap": "dev",
+  "loai": "dấu câu/ký hiệu",
+  "nen": 58,
+  "lan1": 28,
+  "lan2": 28
+ },
+ {
+  "tap": "dev",
+  "loai": "thiếu ký tự",
+  "nen": 58,
+  "lan1": 28,
+  "lan2": 28
+ },
+ {
+  "tap": "dev",
+  "loai": "dấu mũ/móc",
+  "nen": 57,
+  "lan1": 36,
+  "lan2": 37
+ },
+ {
+  "tap": "dev",
+  "loai": "chữ số",
+  "nen": 44,
+  "lan1": 40,
+  "lan2": 44
+ },
+ {
+  "tap": "dev",
+  "loai": "hoa/thường",
+  "nen": 42,
+  "lan1": 6,
+  "lan2": 0
+ },
+ {
+  "tap": "dev",
+  "loai": "thừa khoảng trắng",
+  "nen": 38,
+  "lan1": 43,
+  "lan2": 39
+ },
+ {
+  "tap": "dev",
+  "loai": "thiếu khoảng trắng",
+  "nen": 26,
+  "lan1": 18,
+  "lan2": 18
+ },
+ {
+  "tap": "dev",
+  "loai": "dấu mũ + thanh",
+  "nen": 13,
+  "lan1": 14,
+  "lan2": 17
+ }
+]

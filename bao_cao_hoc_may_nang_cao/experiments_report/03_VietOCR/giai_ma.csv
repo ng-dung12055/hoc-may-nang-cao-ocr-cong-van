@@ -1,0 +1,5 @@
+﻿cau_hinh,so_dong,loi_ky_tu,CER,WER,EM,ms_moi_dong,mo_hinh,giai_ma,moc,CER_moc,dong_tot_hon,dong_xau_hon,van_ban_xau_hon,dCER,dCER_duoi,dCER_tren,dWER_duoi,dWER_tren
+tung_dong_greedy_nen,600,166,0.4482,1.6231,83.8333,656.2691,nen,greedy,,,,,,,,,,
+tung_dong_beam_nen,600,165,0.4455,1.6715,83.8333,675.1091,nen,beam 4,tung_dong_greedy_nen,0.4482,2,4,4,-0.0027,-0.0468,0.0348,-0.0125,0.1189
+tung_dong_greedy_lan2,600,36,0.0972,0.4482,96.0,688.5014,lan2,greedy,,,,,,,,,,
+tung_dong_beam_lan2,600,105,0.2835,0.642,95.8333,699.2009,lan2,beam 4,tung_dong_greedy_lan2,0.0972,0,1,1,0.1863,0.0,0.5603,0.0,0.5826

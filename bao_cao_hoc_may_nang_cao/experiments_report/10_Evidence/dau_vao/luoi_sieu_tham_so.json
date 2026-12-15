@@ -1,0 +1,2321 @@
+{
+  "sieuThamSo": {
+    "lambda": 0.95,
+    "gamma": 4,
+    "theta": 3,
+    "chiPhiThanh": 0.5,
+    "chiPhiMu": 0.5,
+    "chiPhiNet": 0.7
+  },
+  "danhGiaHuanLuyen": {
+    "soCau": {
+      "train": 124414,
+      "val": 19955,
+      "test": 26571
+    },
+    "perplexityVal": [
+      {
+        "lambda": 0,
+        "pp": 482.862
+      },
+      {
+        "lambda": 0.1,
+        "pp": 133.547
+      },
+      {
+        "lambda": 0.2,
+        "pp": 94.448
+      },
+      {
+        "lambda": 0.3,
+        "pp": 76.08
+      },
+      {
+        "lambda": 0.4,
+        "pp": 65.044
+      },
+      {
+        "lambda": 0.5,
+        "pp": 57.612
+      },
+      {
+        "lambda": 0.6,
+        "pp": 52.293
+      },
+      {
+        "lambda": 0.7,
+        "pp": 48.385
+      },
+      {
+        "lambda": 0.8,
+        "pp": 45.569
+      },
+      {
+        "lambda": 0.9,
+        "pp": 43.903
+      },
+      {
+        "lambda": 0.95,
+        "pp": 43.879
+      }
+    ],
+    "perplexityTest": {
+      "unigram": 545.667,
+      "bigram": 58.423
+    },
+    "tyLeNgoaiTuDienTest": 0.011198
+  },
+  "chonThamSoTrenVal": {
+    "gamma": 4,
+    "theta": 3,
+    "luoi": [
+      {
+        "gamma": 0.5,
+        "theta": 0,
+        "precision": 0.2116,
+        "recall": 0.7947,
+        "f1": 0.3342,
+        "soLoiThat": 419,
+        "soBao": 1574,
+        "baoNhamTren1000Tu": 38.01,
+        "goiYTop1": 0.9369,
+        "goiYTop3": 0.982,
+        "recallTheoLoai": {
+          "thanh+tuThat": "203/224 = 90.6%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "83/93 = 89.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "333/1574 = 21.2%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 1,
+        "precision": 0.3021,
+        "recall": 0.7852,
+        "f1": 0.4363,
+        "soLoiThat": 419,
+        "soBao": 1089,
+        "baoNhamTren1000Tu": 23.28,
+        "goiYTop1": 0.9422,
+        "goiYTop3": 0.9848,
+        "recallTheoLoai": {
+          "thanh+tuThat": "200/224 = 89.3%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "329/1089 = 30.2%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 2,
+        "precision": 0.4321,
+        "recall": 0.7828,
+        "f1": 0.5569,
+        "soLoiThat": 419,
+        "soBao": 759,
+        "baoNhamTren1000Tu": 13.2,
+        "goiYTop1": 0.9421,
+        "goiYTop3": 0.9848,
+        "recallTheoLoai": {
+          "thanh+tuThat": "199/224 = 88.8%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "328/759 = 43.2%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 3,
+        "precision": 0.5762,
+        "recall": 0.7757,
+        "f1": 0.6612,
+        "soLoiThat": 419,
+        "soBao": 564,
+        "baoNhamTren1000Tu": 7.32,
+        "goiYTop1": 0.9415,
+        "goiYTop3": 0.9846,
+        "recallTheoLoai": {
+          "thanh+tuThat": "197/224 = 87.9%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "325/564 = 57.6%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 4,
+        "precision": 0.6793,
+        "recall": 0.7685,
+        "f1": 0.7212,
+        "soLoiThat": 419,
+        "soBao": 474,
+        "baoNhamTren1000Tu": 4.66,
+        "goiYTop1": 0.9472,
+        "goiYTop3": 0.9876,
+        "recallTheoLoai": {
+          "thanh+tuThat": "195/224 = 87.1%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "80/93 = 86.0%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "322/474 = 67.9%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 5,
+        "precision": 0.7657,
+        "recall": 0.7566,
+        "f1": 0.7611,
+        "soLoiThat": 419,
+        "soBao": 414,
+        "baoNhamTren1000Tu": 2.97,
+        "goiYTop1": 0.9527,
+        "goiYTop3": 0.9905,
+        "recallTheoLoai": {
+          "thanh+tuThat": "193/224 = 86.2%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "317/414 = 76.6%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 6,
+        "precision": 0.8876,
+        "recall": 0.7351,
+        "f1": 0.8042,
+        "soLoiThat": 419,
+        "soBao": 347,
+        "baoNhamTren1000Tu": 1.19,
+        "goiYTop1": 0.9578,
+        "goiYTop3": 0.9903,
+        "recallTheoLoai": {
+          "thanh+tuThat": "187/224 = 83.5%",
+          "them_bot+tuThat": "30/70 = 42.9%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "308/347 = 88.8%"
+        }
+      },
+      {
+        "gamma": 0.5,
+        "theta": 8,
+        "precision": 0.9492,
+        "recall": 0.6683,
+        "f1": 0.7843,
+        "soLoiThat": 419,
+        "soBao": 295,
+        "baoNhamTren1000Tu": 0.46,
+        "goiYTop1": 0.9679,
+        "goiYTop3": 0.9893,
+        "recallTheoLoai": {
+          "thanh+tuThat": "167/224 = 74.6%",
+          "them_bot+tuThat": "28/70 = 40.0%",
+          "mu+tuThat": "73/93 = 78.5%",
+          "net+tuThat": "12/32 = 37.5%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "280/295 = 94.9%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 0,
+        "precision": 0.2633,
+        "recall": 0.7924,
+        "f1": 0.3952,
+        "soLoiThat": 419,
+        "soBao": 1261,
+        "baoNhamTren1000Tu": 28.46,
+        "goiYTop1": 0.9488,
+        "goiYTop3": 0.9849,
+        "recallTheoLoai": {
+          "thanh+tuThat": "202/224 = 90.2%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "83/93 = 89.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "332/1261 = 26.3%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 1,
+        "precision": 0.3821,
+        "recall": 0.7852,
+        "f1": 0.5141,
+        "soLoiThat": 419,
+        "soBao": 861,
+        "baoNhamTren1000Tu": 16.3,
+        "goiYTop1": 0.9514,
+        "goiYTop3": 0.9878,
+        "recallTheoLoai": {
+          "thanh+tuThat": "200/224 = 89.3%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "329/861 = 38.2%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 2,
+        "precision": 0.524,
+        "recall": 0.7804,
+        "f1": 0.627,
+        "soLoiThat": 419,
+        "soBao": 624,
+        "baoNhamTren1000Tu": 9.1,
+        "goiYTop1": 0.9511,
+        "goiYTop3": 0.9878,
+        "recallTheoLoai": {
+          "thanh+tuThat": "199/224 = 88.8%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "327/624 = 52.4%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 3,
+        "precision": 0.6532,
+        "recall": 0.7733,
+        "f1": 0.7082,
+        "soLoiThat": 419,
+        "soBao": 496,
+        "baoNhamTren1000Tu": 5.27,
+        "goiYTop1": 0.9537,
+        "goiYTop3": 0.9907,
+        "recallTheoLoai": {
+          "thanh+tuThat": "196/224 = 87.5%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "324/496 = 65.3%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 4,
+        "precision": 0.7367,
+        "recall": 0.7613,
+        "f1": 0.7488,
+        "soLoiThat": 419,
+        "soBao": 433,
+        "baoNhamTren1000Tu": 3.49,
+        "goiYTop1": 0.9592,
+        "goiYTop3": 0.9906,
+        "recallTheoLoai": {
+          "thanh+tuThat": "194/224 = 86.6%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "79/93 = 84.9%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "319/433 = 73.7%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 5,
+        "precision": 0.8514,
+        "recall": 0.7518,
+        "f1": 0.7985,
+        "soLoiThat": 419,
+        "soBao": 370,
+        "baoNhamTren1000Tu": 1.68,
+        "goiYTop1": 0.9619,
+        "goiYTop3": 0.9937,
+        "recallTheoLoai": {
+          "thanh+tuThat": "192/224 = 85.7%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "315/370 = 85.1%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 6,
+        "precision": 0.9212,
+        "recall": 0.7255,
+        "f1": 0.8117,
+        "soLoiThat": 419,
+        "soBao": 330,
+        "baoNhamTren1000Tu": 0.8,
+        "goiYTop1": 0.9638,
+        "goiYTop3": 0.9934,
+        "recallTheoLoai": {
+          "thanh+tuThat": "185/224 = 82.6%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "77/93 = 82.8%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "304/330 = 92.1%"
+        }
+      },
+      {
+        "gamma": 1,
+        "theta": 8,
+        "precision": 0.9715,
+        "recall": 0.6516,
+        "f1": 0.78,
+        "soLoiThat": 419,
+        "soBao": 281,
+        "baoNhamTren1000Tu": 0.25,
+        "goiYTop1": 0.9707,
+        "goiYTop3": 0.9927,
+        "recallTheoLoai": {
+          "thanh+tuThat": "162/224 = 72.3%",
+          "them_bot+tuThat": "26/70 = 37.1%",
+          "mu+tuThat": "73/93 = 78.5%",
+          "net+tuThat": "12/32 = 37.5%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "273/281 = 97.2%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 0,
+        "precision": 0.4017,
+        "recall": 0.7852,
+        "f1": 0.5315,
+        "soLoiThat": 419,
+        "soBao": 819,
+        "baoNhamTren1000Tu": 15.01,
+        "goiYTop1": 0.9574,
+        "goiYTop3": 0.9939,
+        "recallTheoLoai": {
+          "thanh+tuThat": "200/224 = 89.3%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "329/819 = 40.2%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 1,
+        "precision": 0.5402,
+        "recall": 0.7852,
+        "f1": 0.6401,
+        "soLoiThat": 419,
+        "soBao": 609,
+        "baoNhamTren1000Tu": 8.58,
+        "goiYTop1": 0.9574,
+        "goiYTop3": 0.9939,
+        "recallTheoLoai": {
+          "thanh+tuThat": "200/224 = 89.3%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "329/609 = 54.0%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 2,
+        "precision": 0.6828,
+        "recall": 0.7757,
+        "f1": 0.7263,
+        "soLoiThat": 419,
+        "soBao": 476,
+        "baoNhamTren1000Tu": 4.63,
+        "goiYTop1": 0.96,
+        "goiYTop3": 0.9938,
+        "recallTheoLoai": {
+          "thanh+tuThat": "197/224 = 87.9%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "325/476 = 68.3%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 3,
+        "precision": 0.7843,
+        "recall": 0.7637,
+        "f1": 0.7739,
+        "soLoiThat": 419,
+        "soBao": 408,
+        "baoNhamTren1000Tu": 2.7,
+        "goiYTop1": 0.9656,
+        "goiYTop3": 0.9938,
+        "recallTheoLoai": {
+          "thanh+tuThat": "194/224 = 86.6%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "80/93 = 86.0%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "320/408 = 78.4%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 4,
+        "precision": 0.8518,
+        "recall": 0.7542,
+        "f1": 0.8,
+        "soLoiThat": 419,
+        "soBao": 371,
+        "baoNhamTren1000Tu": 1.68,
+        "goiYTop1": 0.9715,
+        "goiYTop3": 0.9937,
+        "recallTheoLoai": {
+          "thanh+tuThat": "194/224 = 86.6%",
+          "them_bot+tuThat": "31/70 = 44.3%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "316/371 = 85.2%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 5,
+        "precision": 0.9307,
+        "recall": 0.7375,
+        "f1": 0.8229,
+        "soLoiThat": 419,
+        "soBao": 332,
+        "baoNhamTren1000Tu": 0.7,
+        "goiYTop1": 0.9741,
+        "goiYTop3": 0.9935,
+        "recallTheoLoai": {
+          "thanh+tuThat": "189/224 = 84.4%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "309/332 = 93.1%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 6,
+        "precision": 0.9551,
+        "recall": 0.7112,
+        "f1": 0.8153,
+        "soLoiThat": 419,
+        "soBao": 312,
+        "baoNhamTren1000Tu": 0.43,
+        "goiYTop1": 0.9765,
+        "goiYTop3": 0.9933,
+        "recallTheoLoai": {
+          "thanh+tuThat": "180/224 = 80.4%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "76/93 = 81.7%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "298/312 = 95.5%"
+        }
+      },
+      {
+        "gamma": 2,
+        "theta": 8,
+        "precision": 0.9806,
+        "recall": 0.6038,
+        "f1": 0.7474,
+        "soLoiThat": 419,
+        "soBao": 258,
+        "baoNhamTren1000Tu": 0.15,
+        "goiYTop1": 0.9881,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "149/224 = 66.5%",
+          "them_bot+tuThat": "23/70 = 32.9%",
+          "mu+tuThat": "72/93 = 77.4%",
+          "net+tuThat": "9/32 = 28.1%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "253/258 = 98.1%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 0,
+        "precision": 0.5586,
+        "recall": 0.7852,
+        "f1": 0.6528,
+        "soLoiThat": 419,
+        "soBao": 589,
+        "baoNhamTren1000Tu": 7.96,
+        "goiYTop1": 0.9635,
+        "goiYTop3": 0.997,
+        "recallTheoLoai": {
+          "thanh+tuThat": "200/224 = 89.3%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "329/589 = 55.9%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 1,
+        "precision": 0.6757,
+        "recall": 0.7757,
+        "f1": 0.7222,
+        "soLoiThat": 419,
+        "soBao": 481,
+        "baoNhamTren1000Tu": 4.78,
+        "goiYTop1": 0.9692,
+        "goiYTop3": 0.9969,
+        "recallTheoLoai": {
+          "thanh+tuThat": "197/224 = 87.9%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "325/481 = 67.6%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 2,
+        "precision": 0.8106,
+        "recall": 0.7661,
+        "f1": 0.7877,
+        "soLoiThat": 419,
+        "soBao": 396,
+        "baoNhamTren1000Tu": 2.3,
+        "goiYTop1": 0.972,
+        "goiYTop3": 0.9969,
+        "recallTheoLoai": {
+          "thanh+tuThat": "194/224 = 86.6%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "321/396 = 81.1%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 3,
+        "precision": 0.8638,
+        "recall": 0.7566,
+        "f1": 0.8066,
+        "soLoiThat": 419,
+        "soBao": 367,
+        "baoNhamTren1000Tu": 1.53,
+        "goiYTop1": 0.9748,
+        "goiYTop3": 0.9968,
+        "recallTheoLoai": {
+          "thanh+tuThat": "194/224 = 86.6%",
+          "them_bot+tuThat": "31/70 = 44.3%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "317/367 = 86.4%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 4,
+        "precision": 0.9367,
+        "recall": 0.7422,
+        "f1": 0.8282,
+        "soLoiThat": 419,
+        "soBao": 332,
+        "baoNhamTren1000Tu": 0.64,
+        "goiYTop1": 0.9775,
+        "goiYTop3": 0.9968,
+        "recallTheoLoai": {
+          "thanh+tuThat": "191/224 = 85.3%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "311/332 = 93.7%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 5,
+        "precision": 0.9557,
+        "recall": 0.7208,
+        "f1": 0.8218,
+        "soLoiThat": 419,
+        "soBao": 316,
+        "baoNhamTren1000Tu": 0.43,
+        "goiYTop1": 0.9768,
+        "goiYTop3": 0.9967,
+        "recallTheoLoai": {
+          "thanh+tuThat": "183/224 = 81.7%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "77/93 = 82.8%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "302/316 = 95.6%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 6,
+        "precision": 0.9727,
+        "recall": 0.6802,
+        "f1": 0.8006,
+        "soLoiThat": 419,
+        "soBao": 293,
+        "baoNhamTren1000Tu": 0.25,
+        "goiYTop1": 0.9825,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "172/224 = 76.8%",
+          "them_bot+tuThat": "25/70 = 35.7%",
+          "mu+tuThat": "75/93 = 80.6%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "285/293 = 97.3%"
+        }
+      },
+      {
+        "gamma": 3,
+        "theta": 8,
+        "precision": 0.9918,
+        "recall": 0.58,
+        "f1": 0.7319,
+        "soLoiThat": 419,
+        "soBao": 245,
+        "baoNhamTren1000Tu": 0.06,
+        "goiYTop1": 0.9877,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "142/224 = 63.4%",
+          "them_bot+tuThat": "20/70 = 28.6%",
+          "mu+tuThat": "72/93 = 77.4%",
+          "net+tuThat": "9/32 = 28.1%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "243/245 = 99.2%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 0,
+        "precision": 0.6841,
+        "recall": 0.7804,
+        "f1": 0.7291,
+        "soLoiThat": 419,
+        "soBao": 478,
+        "baoNhamTren1000Tu": 4.63,
+        "goiYTop1": 0.9725,
+        "goiYTop3": 0.9969,
+        "recallTheoLoai": {
+          "thanh+tuThat": "198/224 = 88.4%",
+          "them_bot+tuThat": "33/70 = 47.1%",
+          "mu+tuThat": "82/93 = 88.2%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "327/478 = 68.4%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 1,
+        "precision": 0.805,
+        "recall": 0.7685,
+        "f1": 0.7863,
+        "soLoiThat": 419,
+        "soBao": 400,
+        "baoNhamTren1000Tu": 2.39,
+        "goiYTop1": 0.972,
+        "goiYTop3": 0.9969,
+        "recallTheoLoai": {
+          "thanh+tuThat": "195/224 = 87.1%",
+          "them_bot+tuThat": "32/70 = 45.7%",
+          "mu+tuThat": "81/93 = 87.1%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "322/400 = 80.5%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 2,
+        "precision": 0.8661,
+        "recall": 0.7566,
+        "f1": 0.8076,
+        "soLoiThat": 419,
+        "soBao": 366,
+        "baoNhamTren1000Tu": 1.5,
+        "goiYTop1": 0.9779,
+        "goiYTop3": 0.9968,
+        "recallTheoLoai": {
+          "thanh+tuThat": "193/224 = 86.2%",
+          "them_bot+tuThat": "31/70 = 44.3%",
+          "mu+tuThat": "79/93 = 84.9%",
+          "net+tuThat": "14/32 = 43.8%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "317/366 = 86.6%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 3,
+        "precision": 0.9371,
+        "recall": 0.747,
+        "f1": 0.8313,
+        "soLoiThat": 419,
+        "soBao": 334,
+        "baoNhamTren1000Tu": 0.64,
+        "goiYTop1": 0.9776,
+        "goiYTop3": 0.9968,
+        "recallTheoLoai": {
+          "thanh+tuThat": "193/224 = 86.2%",
+          "them_bot+tuThat": "29/70 = 41.4%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "313/334 = 93.7%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 4,
+        "precision": 0.9534,
+        "recall": 0.7327,
+        "f1": 0.8286,
+        "soLoiThat": 419,
+        "soBao": 322,
+        "baoNhamTren1000Tu": 0.46,
+        "goiYTop1": 0.9805,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "188/224 = 83.9%",
+          "them_bot+tuThat": "28/70 = 40.0%",
+          "mu+tuThat": "78/93 = 83.9%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "307/322 = 95.3%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 5,
+        "precision": 0.9734,
+        "recall": 0.6993,
+        "f1": 0.8139,
+        "soLoiThat": 419,
+        "soBao": 301,
+        "baoNhamTren1000Tu": 0.25,
+        "goiYTop1": 0.9829,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "179/224 = 79.9%",
+          "them_bot+tuThat": "25/70 = 35.7%",
+          "mu+tuThat": "76/93 = 81.7%",
+          "net+tuThat": "13/32 = 40.6%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "293/301 = 97.3%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 6,
+        "precision": 0.9786,
+        "recall": 0.6563,
+        "f1": 0.7857,
+        "soLoiThat": 419,
+        "soBao": 281,
+        "baoNhamTren1000Tu": 0.18,
+        "goiYTop1": 0.9891,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "167/224 = 74.6%",
+          "them_bot+tuThat": "23/70 = 32.9%",
+          "mu+tuThat": "73/93 = 78.5%",
+          "net+tuThat": "12/32 = 37.5%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "275/281 = 97.9%"
+        }
+      },
+      {
+        "gamma": 4,
+        "theta": 8,
+        "precision": 0.9957,
+        "recall": 0.5513,
+        "f1": 0.7097,
+        "soLoiThat": 419,
+        "soBao": 232,
+        "baoNhamTren1000Tu": 0.03,
+        "goiYTop1": 0.987,
+        "goiYTop3": 1,
+        "recallTheoLoai": {
+          "thanh+tuThat": "135/224 = 60.3%",
+          "them_bot+tuThat": "20/70 = 28.6%",
+          "mu+tuThat": "67/93 = 72.0%",
+          "net+tuThat": "9/32 = 28.1%"
+        },
+        "precisionTheoMuc": {
+          "loi": "0/0 = –%",
+          "nghi": "231/232 = 99.6%"
+        }
+      }
+    ]
+  },
+  "test": {
+    "A. Chỉ từ điển + luật âm tiết": {
+      "precision": 0.9984,
+      "recall": 0.7651,
+      "f1": 0.8663,
+      "soLoiThat": 4062,
+      "soBao": 3113,
+      "baoNhamTren1000Tu": 0.07,
+      "goiYTop1": 0.9681,
+      "goiYTop3": 0.9923,
+      "recallTheoLoai": {
+        "mu": "695/696 = 99.9%",
+        "thanh": "1039/1039 = 100.0%",
+        "net": "882/886 = 99.5%",
+        "them_bot": "492/522 = 94.3%",
+        "them_bot+tuThat": "0/117 = 0.0%",
+        "thanh+tuThat": "0/505 = 0.0%",
+        "net+tuThat": "0/86 = 0.0%",
+        "mu+tuThat": "0/211 = 0.0%"
+      },
+      "precisionTheoMuc": {
+        "loi": "2990/2992 = 99.9%",
+        "nghi": "118/121 = 97.5%"
+      }
+    },
+    "B. A + ngữ cảnh bigram (đầy đủ)": {
+      "precision": 0.9392,
+      "recall": 0.9389,
+      "f1": 0.9391,
+      "soLoiThat": 4062,
+      "soBao": 4061,
+      "baoNhamTren1000Tu": 3.39,
+      "goiYTop1": 0.9709,
+      "goiYTop3": 0.9927,
+      "recallTheoLoai": {
+        "mu": "695/696 = 99.9%",
+        "thanh": "1039/1039 = 100.0%",
+        "net": "882/886 = 99.5%",
+        "them_bot": "492/522 = 94.3%",
+        "them_bot+tuThat": "51/117 = 43.6%",
+        "thanh+tuThat": "424/505 = 84.0%",
+        "net+tuThat": "47/86 = 54.7%",
+        "mu+tuThat": "184/211 = 87.2%"
+      },
+      "precisionTheoMuc": {
+        "loi": "2990/2992 = 99.9%",
+        "nghi": "824/1069 = 77.1%"
+      }
+    }
+  },
+  "testSach": {
+    "precision": 0,
+    "recall": 0,
+    "f1": 0,
+    "soLoiThat": 0,
+    "soBao": 257,
+    "baoNhamTren1000Tu": 3.53,
+    "goiYTop1": 0,
+    "goiYTop3": 0,
+    "recallTheoLoai": {},
+    "precisionTheoMuc": {
+      "loi": "0/2 = 0.0%",
+      "nghi": "0/255 = 0.0%"
+    }
+  },
+  "ocrThat": [
+    {
+      "tep": "2021_01_25_so_139_nop-bao-cao-kq-cong-tac.json",
+      "soDong": 32,
+      "loi": [
+        {
+          "tu": "HAi",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "Hội",
+            "Tại",
+            "Phải"
+          ]
+        },
+        {
+          "tu": "NÔI",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "NỘI",
+            "NƠI",
+            "VỚI"
+          ]
+        },
+        {
+          "tu": "ÔNG",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "NÔNG",
+            "CÔNG",
+            "ĐỘNG"
+          ]
+        },
+        {
+          "tu": "họcọcủa",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": []
+        },
+        {
+          "tu": "bản",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "bảo",
+            "án",
+            "bao"
+          ]
+        },
+        {
+          "tu": "ông",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "ương",
+            "đông",
+            "động"
+          ]
+        },
+        {
+          "tu": "banh",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "ban",
+            "danh",
+            "hành"
+          ]
+        },
+        {
+          "tu": "hoa",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "hóa",
+            "khoa",
+            "hoạt"
+          ]
+        },
+        {
+          "tu": "Nan",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Này",
+            "Nam",
+            "An"
+          ]
+        },
+        {
+          "tu": "đết",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "kết",
+            "đến",
+            "để"
+          ]
+        },
+        {
+          "tu": "ịnh",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "định",
+            "lệnh",
+            "in"
+          ]
+        },
+        {
+          "tu": "nôi",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "nội",
+            "nơi",
+            "nối"
+          ]
+        },
+        {
+          "tu": "ng",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "ngư",
+            "nông",
+            "công"
+          ]
+        },
+        {
+          "tu": "nay",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "này",
+            "bay",
+            "nam"
+          ]
+        }
+      ]
+    },
+    {
+      "tep": "21.8.2020-cong-van-cdt-gui-bqt.json",
+      "soDong": 40,
+      "loi": [
+        {
+          "tu": "HỌ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "CÓ",
+            "HỘI",
+            "HÀ"
+          ]
+        },
+        {
+          "tu": "NỘI",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "HỘI",
+            "NỘP",
+            "NƠI"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        },
+        {
+          "tu": "Plaza",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Place",
+            "Plain",
+            "Plia"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        },
+        {
+          "tu": "Plazan",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Plain",
+            "Plan"
+          ]
+        },
+        {
+          "tu": "Nộng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Động",
+            "Dụng",
+            "Hàng"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        },
+        {
+          "tu": "Plaz",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Plia",
+            "Plib",
+            "Plan"
+          ]
+        },
+        {
+          "tu": "Han",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Sản",
+            "Hạn",
+            "Ban"
+          ]
+        },
+        {
+          "tu": "corp",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "cp",
+            "con",
+            "cop"
+          ]
+        },
+        {
+          "tu": "Plaza",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Place",
+            "Plain",
+            "Plia"
+          ]
+        },
+        {
+          "tu": "chinh",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "chỉnh",
+            "chính",
+            "ninh"
+          ]
+        },
+        {
+          "tu": "riên",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "liên",
+            "viễn",
+            "tin"
+          ]
+        },
+        {
+          "tu": "ba",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "và",
+            "là",
+            "mà"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        },
+        {
+          "tu": "laza",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "lao",
+            "loa",
+            "azo"
+          ]
+        },
+        {
+          "tu": "và",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "ra",
+            "vào",
+            "về"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        },
+        {
+          "tu": "Plaza",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Place",
+            "Plain",
+            "Plia"
+          ]
+        },
+        {
+          "tu": "khôn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "khăn",
+            "khâu",
+            "không"
+          ]
+        },
+        {
+          "tu": "ản",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "xử",
+            "quản",
+            "ả"
+          ]
+        },
+        {
+          "tu": "dúng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "đúng",
+            "dung",
+            "dụng"
+          ]
+        },
+        {
+          "tu": "đư",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "đã",
+            "đủ",
+            "tử"
+          ]
+        },
+        {
+          "tu": "Hancorp",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": []
+        }
+      ]
+    },
+    {
+      "tep": "cong-van-yeu-cau-xu-.json",
+      "soDong": 51,
+      "loi": [
+        {
+          "tu": "HỦY",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "ỦY",
+            "QUỸ"
+          ]
+        },
+        {
+          "tu": "NỘI",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "HỘI",
+            "NỘP",
+            "ĐỐI"
+          ]
+        },
+        {
+          "tu": "ĐÒN",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "NỀN",
+            "ĐỔI",
+            "TẦN"
+          ]
+        },
+        {
+          "tu": "vài",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "và",
+            "vị",
+            "tài"
+          ]
+        },
+        {
+          "tu": "nheo",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "nhân",
+            "theo",
+            "nhu"
+          ]
+        },
+        {
+          "tu": "Rồng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Trong",
+            "Đồng",
+            "Rộng"
+          ]
+        },
+        {
+          "tu": "cg",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "cơ",
+            "có",
+            "cho"
+          ]
+        },
+        {
+          "tu": "Phả",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Phải",
+            "Phủ",
+            "Phá"
+          ]
+        },
+        {
+          "tu": "Lạn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Lập",
+            "Ban",
+            "Đại"
+          ]
+        },
+        {
+          "tu": "nhau",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "nhân",
+            "nhà",
+            "nha"
+          ]
+        },
+        {
+          "tu": "hoat",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "hoạt",
+            "hóa",
+            "hoàn"
+          ]
+        },
+        {
+          "tu": "dong",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "dung",
+            "công",
+            "đăng"
+          ]
+        },
+        {
+          "tu": "dừ",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "dự",
+            "dữ",
+            "từ"
+          ]
+        },
+        {
+          "tu": "chi",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "chỉ"
+          ]
+        },
+        {
+          "tu": "Phả",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Phải",
+            "Phủ",
+            "Phá"
+          ]
+        },
+        {
+          "tu": "trai",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "tại",
+            "tra",
+            "trái"
+          ]
+        },
+        {
+          "tu": "thế",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "thể",
+            "thuế",
+            "chế"
+          ]
+        },
+        {
+          "tu": "Phả",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Phải",
+            "Phủ",
+            "Phá"
+          ]
+        },
+        {
+          "tu": "Rồng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Trong",
+            "Đồng",
+            "Rộng"
+          ]
+        },
+        {
+          "tu": "vụng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "vụ",
+            "dụng",
+            "dựng"
+          ]
+        },
+        {
+          "tu": "Phả",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Phải",
+            "Phủ",
+            "Phá"
+          ]
+        },
+        {
+          "tu": "đồn",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "đồng",
+            "tồn",
+            "động"
+          ]
+        },
+        {
+          "tu": "viện",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "việc",
+            "biện",
+            "diện"
+          ]
+        },
+        {
+          "tu": "LỀ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "VỆ",
+            "ĐỂ"
+          ]
+        },
+        {
+          "tu": "cách",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "các",
+            "sách",
+            "hạch"
+          ]
+        },
+        {
+          "tu": "vàiện",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": []
+        },
+        {
+          "tu": "củanh",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "của",
+            "cảnh",
+            "quản"
+          ]
+        },
+        {
+          "tu": "Lạn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Lập",
+            "Ban",
+            "Đại"
+          ]
+        },
+        {
+          "tu": "vụngia",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": []
+        },
+        {
+          "tu": "kiếm",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "kiểm",
+            "tiêm",
+            "niêm"
+          ]
+        },
+        {
+          "tu": "nàn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "hạn",
+            "và",
+            "nhân"
+          ]
+        },
+        {
+          "tu": "tân",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "vấn",
+            "ăn",
+            "tin"
+          ]
+        },
+        {
+          "tu": "nha",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "như",
+            "nhân",
+            "nhau"
+          ]
+        },
+        {
+          "tu": "THỦ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "CHỦ"
+          ]
+        }
+      ]
+    },
+    {
+      "tep": "cong-van.json",
+      "soDong": 72,
+      "loi": [
+        {
+          "tu": "HỌ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "HỘI",
+            "HỌP",
+            "DO"
+          ]
+        },
+        {
+          "tu": "MAI",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "MÃ"
+          ]
+        },
+        {
+          "tu": "quật",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "luật",
+            "suất",
+            "xuất"
+          ]
+        },
+        {
+          "tu": "ấp",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "cấp",
+            "áp",
+            "lập"
+          ]
+        },
+        {
+          "tu": "dầu",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "dấu",
+            "đầu",
+            "đấu"
+          ]
+        },
+        {
+          "tu": "quận",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "quan",
+            "quản",
+            "tuân"
+          ]
+        },
+        {
+          "tu": "hoàng",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "hàng",
+            "hoàn",
+            "hỏng"
+          ]
+        },
+        {
+          "tu": "Tyên",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "Ty",
+            "Trên",
+            "Tên"
+          ]
+        },
+        {
+          "tu": "việt",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "việc",
+            "viên",
+            "viết"
+          ]
+        },
+        {
+          "tu": "Thịnh",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Chính",
+            "Trình",
+            "Thành"
+          ]
+        },
+        {
+          "tu": "ti",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "thì",
+            "tờ",
+            "vi"
+          ]
+        },
+        {
+          "tu": "bô",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "bổ",
+            "bộ",
+            "bố"
+          ]
+        },
+        {
+          "tu": "quận",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "quản"
+          ]
+        },
+        {
+          "tu": "Ng",
+          "loai": "sai_am_tiet",
+          "mucDo": "nghi",
+          "goiY": [
+            "Cp",
+            "Bng",
+            "Nđ"
+          ]
+        },
+        {
+          "tu": "Lài",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "Là",
+            "Tại",
+            "Lại"
+          ]
+        },
+        {
+          "tu": "quận",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "quản"
+          ]
+        },
+        {
+          "tu": "quận",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "quan",
+            "quản",
+            "quân"
+          ]
+        },
+        {
+          "tu": "ngia",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "gia",
+            "giá",
+            "giao"
+          ]
+        },
+        {
+          "tu": "CHỈ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "CHỦ",
+            "CÀI"
+          ]
+        },
+        {
+          "tu": "CÚC",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "CỤC",
+            "CỦA",
+            "CÁC"
+          ]
+        }
+      ]
+    },
+    {
+      "tep": "cv81-73-dubxd-pg1.json",
+      "soDong": 27,
+      "loi": [
+        {
+          "tu": "đải",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "đại",
+            "đổi",
+            "tài"
+          ]
+        },
+        {
+          "tu": "tối",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "thì",
+            "với",
+            "tôi"
+          ]
+        },
+        {
+          "tu": "bộngia",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": []
+        },
+        {
+          "tu": "liêu",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "liệu",
+            "liên",
+            "viên"
+          ]
+        },
+        {
+          "tu": "Mộc",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Mục",
+            "Mật",
+            "Môi"
+          ]
+        },
+        {
+          "tu": "GIẤP",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "GIÁO",
+            "GIAO",
+            "GIẤY"
+          ]
+        }
+      ]
+    },
+    {
+      "tep": "mau-cong-van-chi-dao-cap-nhat-nam-2022.json",
+      "soDong": 34,
+      "loi": [
+        {
+          "tu": "HÒI",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "HỘI",
+            "THÌ",
+            "NƠI"
+          ]
+        },
+        {
+          "tu": "núch",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "sách",
+            "tích",
+            "cách"
+          ]
+        },
+        {
+          "tu": "xãi",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "tại",
+            "hải",
+            "xã"
+          ]
+        },
+        {
+          "tu": "Nằng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Nẵng",
+            "Năng",
+            "Hàng"
+          ]
+        },
+        {
+          "tu": "Nẫng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Nẵng",
+            "Nâng",
+            "Năng"
+          ]
+        },
+        {
+          "tu": "Xuyễn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Xuyên",
+            "Quyền",
+            "Tuyến"
+          ]
+        },
+        {
+          "tu": "Uy",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "Ủy",
+            "Ký",
+            "Quỹ"
+          ]
+        },
+        {
+          "tu": "khố",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "phố",
+            "khó",
+            "hồ"
+          ]
+        },
+        {
+          "tu": "dong",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "đóng",
+            "dụng",
+            "dung"
+          ]
+        },
+        {
+          "tu": "hỗ",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "hà",
+            "đồ",
+            "bộ"
+          ]
+        },
+        {
+          "tu": "Nắ",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "Có",
+            "Số",
+            "Năm"
+          ]
+        },
+        {
+          "tu": "Nẳng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Năng",
+            "Nặng",
+            "Nẵng"
+          ]
+        },
+        {
+          "tu": "thạnh",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "mạnh",
+            "nhanh",
+            "thành"
+          ]
+        },
+        {
+          "tu": "kế",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "kể",
+            "kết",
+            "ký"
+          ]
+        },
+        {
+          "tu": "cả",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "của",
+            "và",
+            "cơ"
+          ]
+        },
+        {
+          "tu": "lị",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "lịch",
+            "vị",
+            "bị"
+          ]
+        },
+        {
+          "tu": "Thà",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Và",
+            "Nhà",
+            "Thì"
+          ]
+        },
+        {
+          "tu": "Đàng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Động",
+            "Đồng",
+            "Hàng"
+          ]
+        },
+        {
+          "tu": "létế",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": []
+        },
+        {
+          "tu": "vài",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "và",
+            "với",
+            "vào"
+          ]
+        },
+        {
+          "tu": "Dũng",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Dụng",
+            "Dung",
+            "Dựng"
+          ]
+        }
+      ]
+    },
+    {
+      "tep": "srf-cv-chap-thuan-ubcknn.json",
+      "soDong": 36,
+      "loi": [
+        {
+          "tu": "vôn",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "vốn",
+            "vấn",
+            "văn"
+          ]
+        },
+        {
+          "tu": "cố",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "cổ",
+            "số",
+            "có"
+          ]
+        },
+        {
+          "tu": "Đước",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "nghi",
+          "goiY": [
+            "Được",
+            "Nước",
+            "Dưới"
+          ]
+        },
+        {
+          "tu": "quyến",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "quyết",
+            "quyền",
+            "quý"
+          ]
+        },
+        {
+          "tu": "tinh",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "tin",
+            "minh",
+            "tính"
+          ]
+        },
+        {
+          "tu": "ng",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "nợ",
+            "nghe",
+            "nq"
+          ]
+        },
+        {
+          "tu": "mu",
+          "loai": "ngoai_tu_dien",
+          "mucDo": "loi",
+          "goiY": [
+            "mũ",
+            "mù",
+            "mủ"
+          ]
+        },
+        {
+          "tu": "lại",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "là",
+            "mại",
+            "tại"
+          ]
+        },
+        {
+          "tu": "ph",
+          "loai": "sai_am_tiet",
+          "mucDo": "loi",
+          "goiY": [
+            "phê",
+            "qh",
+            "phí"
+          ]
+        },
+        {
+          "tu": "QUẢNG",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "QUẢN",
+            "QUAN"
+          ]
+        },
+        {
+          "tu": "TAI",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "HAI"
+          ]
+        },
+        {
+          "tu": "CA",
+          "loai": "ngu_canh",
+          "mucDo": "nghi",
+          "goiY": [
+            "VÀ",
+            "LÀ"
+          ]
+        }
+      ]
+    }
+  ]
+}

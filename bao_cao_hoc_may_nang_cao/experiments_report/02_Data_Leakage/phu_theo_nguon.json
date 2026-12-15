@@ -1,0 +1,54 @@
+[
+ {
+  "tap": "doc_lap",
+  "nguon": "tatCa",
+  "phu_trung_binh": 27.541849100897924,
+  "khong_trung": 26.04625550660793,
+  "phu_het": 10.462555066079295
+ },
+ {
+  "tap": "doc_lap",
+  "nguon": "tongHop",
+  "phu_trung_binh": 25.226312655437194,
+  "khong_trung": 29.07488986784141,
+  "phu_het": 8.975770925110131
+ },
+ {
+  "tap": "doc_lap",
+  "nguon": "anhThat",
+  "phu_trung_binh": 19.17761996291592,
+  "khong_trung": 43.77753303964758,
+  "phu_het": 8.480176211453745
+ },
+ {
+  "tap": "doc_lap",
+  "nguon": "nhãn trùng nguyên văn với một nhãn huấn luyện",
+  "phu_het": 6.112334801762114
+ },
+ {
+  "tap": "dev",
+  "nguon": "tatCa",
+  "phu_trung_binh": 83.81570131499106,
+  "khong_trung": 7.037996545768567,
+  "phu_het": 74.26597582037996
+ },
+ {
+  "tap": "dev",
+  "nguon": "tongHop",
+  "phu_trung_binh": 82.74726394230763,
+  "khong_trung": 7.68566493955095,
+  "phu_het": 73.35924006908463
+ },
+ {
+  "tap": "dev",
+  "nguon": "anhThat",
+  "phu_trung_binh": 23.343666417525384,
+  "khong_trung": 63.98963730569948,
+  "phu_het": 16.83937823834197
+ },
+ {
+  "tap": "dev",
+  "nguon": "nhãn trùng nguyên văn với một nhãn huấn luyện",
+  "phu_het": 4.274611398963731
+ }
+]

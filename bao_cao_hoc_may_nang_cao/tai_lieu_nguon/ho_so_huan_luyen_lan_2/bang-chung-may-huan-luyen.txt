@@ -1,0 +1,29 @@
+﻿# Du lieu goc: may huan luyen lan 2. Thu thap ngay 07/12/2026 20:46 tren may cua nhom.
+
+## 1. Thoi diem TAO va GHI cuoi cua tep ket qua huan luyen (training/ket_qua)
+## Tep chep tu may khac sang se co thoi diem TAO muon hon thoi diem GHI cuoi.
+
+Tep                           Tao                 GhiCuoi                Length
+---                           ---                 -------                ------
+cau_hinh.txt                  11/08/2026 02:37:59 11/08/2026 14:59:07      1688
+nhat_ky.log                   11/08/2026 02:38:00 11/08/2026 15:32:59      5586
+vgg_transformer_hanhchinh.pth 11/08/2026 15:04:47 11/08/2026 15:27:14 151814923
+ban_truoc_hoa.pth             11/08/2026 03:10:16 11/08/2026 03:21:01 151814923
+nhan_huanluyen.txt            11/08/2026 14:59:07 11/08/2026 14:59:07   2247195
+
+## 2. He dieu hanh
+Microsoft Windows 11 Pro 10.0.22631, cai dat ngay 26/02/2026 18:22
+
+## 3. Moi card man hinh Windows tung nhan tren ban cai nay (ke ca card da thao)
+OrayIddDriver Device | lan dau nhan: 29/08/2026 12:49
+NVIDIA GeForce RTX 4070 SUPER | lan dau nhan: 27/02/2026 09:19
+
+## 4. nvidia-smi hien tai
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 595.59
+
+## 5. Python tren may
+Python 3.14.3, thu muc cai dat tao ngay 26/02/2026 22:45
+
+## 6. Ban ghi dinh dang ben trong tep trong so (vgg_transformer_hanhchinh.pth la tep zip cua PyTorch)
+Co cac ban ghi: data.pkl, version=3, byteorder=little, .format_version=1, .storage_alignment=64, .data/serialization_id

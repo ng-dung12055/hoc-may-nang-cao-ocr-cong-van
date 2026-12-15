@@ -1,0 +1,434 @@
+[
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": ".→∅",
+  "so_lan": 40
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→ ",
+  "so_lan": 40
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": ";→,",
+  "so_lan": 38
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→h",
+  "so_lan": 24
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→t",
+  "so_lan": 23
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "ỉ→i",
+  "so_lan": 22
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": " →∅",
+  "so_lan": 22
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "ể→ế",
+  "so_lan": 19
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→n",
+  "so_lan": 19
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "ổ→ố",
+  "so_lan": 15
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": ",→;",
+  "so_lan": 11
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "cap_nham": "ỉ→í",
+  "so_lan": 11
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→ ",
+  "so_lan": 18
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "“→\"",
+  "so_lan": 8
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "”→\"",
+  "so_lan": 7
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "ỉ→i",
+  "so_lan": 6
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→h",
+  "so_lan": 6
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→t",
+  "so_lan": 6
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "ơ→o",
+  "so_lan": 5
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→.",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": " →-",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→o",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→e",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "cap_nham": "Ọ→ọ",
+  "so_lan": 2
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→ ",
+  "so_lan": 10
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "“→\"",
+  "so_lan": 8
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "”→\"",
+  "so_lan": 7
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "ỉ→i",
+  "so_lan": 4
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "[→(",
+  "so_lan": 4
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "ơ→o",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": " →-",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "ổ→ố",
+  "so_lan": 3
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→.",
+  "so_lan": 2
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "í→i",
+  "so_lan": 2
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→)",
+  "so_lan": 2
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "cap_nham": "ố→ổ",
+  "so_lan": 2
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→ ",
+  "so_lan": 38
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "ờ→ở",
+  "so_lan": 36
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "d→đ",
+  "so_lan": 30
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": ";→,",
+  "so_lan": 28
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": " →∅",
+  "so_lan": 26
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "à→ả",
+  "so_lan": 25
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→h",
+  "so_lan": 20
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "∅→t",
+  "so_lan": 18
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "ỉ→i",
+  "so_lan": 18
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": ".→∅",
+  "so_lan": 14
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": ".→,",
+  "so_lan": 11
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "cap_nham": "o→c",
+  "so_lan": 9
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "ờ→ở",
+  "so_lan": 73
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→ ",
+  "so_lan": 43
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→-",
+  "so_lan": 18
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": " →∅",
+  "so_lan": 18
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "à→ả",
+  "so_lan": 15
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "d→đ",
+  "so_lan": 10
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "∅→.",
+  "so_lan": 10
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "ụ→ự",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "m→n",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "1→∅",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": "-→∅",
+  "so_lan": 7
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "cap_nham": ",→.",
+  "so_lan": 7
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "ờ→ở",
+  "so_lan": 84
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→ ",
+  "so_lan": 39
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": " →∅",
+  "so_lan": 18
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→-",
+  "so_lan": 17
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "à→ả",
+  "so_lan": 12
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→.",
+  "so_lan": 10
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "1→∅",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "d→đ",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": ",→.",
+  "so_lan": 8
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "-→∅",
+  "so_lan": 7
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "ụ→ự",
+  "so_lan": 7
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "cap_nham": "∅→t",
+  "so_lan": 6
+ }
+]

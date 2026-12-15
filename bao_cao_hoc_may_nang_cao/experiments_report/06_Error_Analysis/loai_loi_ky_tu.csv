@@ -1,0 +1,23 @@
+﻿tap,loai,nen,lan1,lan2
+doc_lap,thừa ký tự,153,38,13
+doc_lap,dấu thanh,152,22,21
+doc_lap,dấu câu/ký hiệu,83,24,30
+doc_lap,thiếu ký tự,47,0,0
+doc_lap,thừa khoảng trắng,40,18,10
+doc_lap,hoa/thường,34,5,0
+doc_lap,thiếu khoảng trắng,22,1,1
+doc_lap,chữ số,5,1,1
+doc_lap,nhầm chữ cái,3,1,2
+doc_lap,dấu mũ + thanh,2,0,0
+doc_lap,dấu mũ/móc,0,11,5
+dev,nhầm chữ cái,190,130,150
+dev,dấu thanh,181,174,184
+dev,thừa ký tự,145,110,109
+dev,dấu câu/ký hiệu,58,28,28
+dev,thiếu ký tự,58,28,28
+dev,dấu mũ/móc,57,36,37
+dev,chữ số,44,40,44
+dev,hoa/thường,42,6,0
+dev,thừa khoảng trắng,38,43,39
+dev,thiếu khoảng trắng,26,18,18
+dev,dấu mũ + thanh,13,14,17

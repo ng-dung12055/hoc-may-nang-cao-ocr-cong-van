@@ -6,6 +6,7 @@ Bài tập học phần Học máy nâng cao. Kho gồm hai phần học máy v�
 | --- | --- | --- |
 | Tinh chỉnh VietOCR | Học chuyển giao trên ảnh dòng công văn: sinh dữ liệu, huấn luyện, đánh giá CER/WER | [training/](training/), [kết quả tập độc lập](training/tap_doc_lap/README.md) |
 | Soát chính tả sau OCR | Mô hình kênh nhiễu kết hợp bigram âm tiết, chạy ngay trong trình duyệt | [training/chinh_ta/](training/chinh_ta/README.md), [mã suy diễn](src/app/services/kiemTraChinhTa.ts) |
+| Hồ sơ thực nghiệm | Giao thức, bảng số, biểu đồ, dự đoán từng dòng và mã tái lập | [experiments_report](bao_cao_hoc_may_nang_cao/experiments_report/README.md), [mục lục dữ liệu](bao_cao_hoc_may_nang_cao/DU_LIEU.md) |
 | Ứng dụng | Tiếp nhận công văn, OCR, soát chính tả, ký số | [src/](src/), [services/](services/) |
 
 Kết quả chính:

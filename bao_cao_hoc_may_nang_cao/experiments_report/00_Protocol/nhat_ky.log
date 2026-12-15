@@ -1,0 +1,66 @@
+iter: 000200 - train loss: 0.942 - lr: 3.13e-06 - load time: 10.05 - gpu time: 27.00
+iter: 000400 - train loss: 0.899 - lr: 8.41e-06 - load time: 8.49 - gpu time: 26.42
+iter: 000600 - train loss: 0.861 - lr: 1.56e-05 - load time: 10.70 - gpu time: 27.22
+iter: 000800 - train loss: 0.822 - lr: 2.28e-05 - load time: 6.97 - gpu time: 24.76
+iter: 001000 - train loss: 0.797 - lr: 2.81e-05 - load time: 5.93 - gpu time: 23.75
+iter: 001200 - train loss: 0.804 - lr: 3.00e-05 - load time: 6.05 - gpu time: 24.25
+iter: 001400 - train loss: 0.797 - lr: 3.00e-05 - load time: 5.47 - gpu time: 22.35
+iter: 001600 - train loss: 0.779 - lr: 2.99e-05 - load time: 5.71 - gpu time: 23.41
+iter: 001800 - train loss: 0.780 - lr: 2.98e-05 - load time: 5.51 - gpu time: 22.79
+iter: 002000 - train loss: 0.791 - lr: 2.96e-05 - load time: 5.90 - gpu time: 23.94
+iter: 002000 - valid loss: 0.821 - acc full seq: 0.8512 - acc per char: 0.9475
+iter: 002200 - train loss: 0.796 - lr: 2.94e-05 - load time: 5.63 - gpu time: 23.34
+iter: 002400 - train loss: 0.781 - lr: 2.91e-05 - load time: 5.97 - gpu time: 26.75
+iter: 002600 - train loss: 0.770 - lr: 2.88e-05 - load time: 5.52 - gpu time: 22.73
+iter: 002800 - train loss: 0.753 - lr: 2.84e-05 - load time: 5.57 - gpu time: 22.95
+iter: 003000 - train loss: 0.760 - lr: 2.80e-05 - load time: 5.64 - gpu time: 22.92
+iter: 003200 - train loss: 0.783 - lr: 2.75e-05 - load time: 5.86 - gpu time: 24.73
+iter: 003400 - train loss: 0.762 - lr: 2.70e-05 - load time: 5.57 - gpu time: 22.89
+iter: 003600 - train loss: 0.765 - lr: 2.65e-05 - load time: 6.94 - gpu time: 24.57
+iter: 003800 - train loss: 0.767 - lr: 2.59e-05 - load time: 6.28 - gpu time: 23.73
+iter: 004000 - train loss: 0.773 - lr: 2.53e-05 - load time: 5.63 - gpu time: 23.01
+iter: 004000 - valid loss: 0.816 - acc full seq: 0.9077 - acc per char: 0.9539
+iter: 004200 - train loss: 0.788 - lr: 2.46e-05 - load time: 7.79 - gpu time: 25.29
+iter: 004400 - train loss: 0.760 - lr: 2.40e-05 - load time: 10.02 - gpu time: 26.39
+iter: 004600 - train loss: 0.745 - lr: 2.32e-05 - load time: 9.23 - gpu time: 25.16
+iter: 004800 - train loss: 0.758 - lr: 2.25e-05 - load time: 8.44 - gpu time: 24.90
+iter: 005000 - train loss: 0.774 - lr: 2.17e-05 - load time: 9.91 - gpu time: 27.09
+iter: 005200 - train loss: 0.760 - lr: 2.09e-05 - load time: 9.77 - gpu time: 26.35
+iter: 005400 - train loss: 0.750 - lr: 2.01e-05 - load time: 9.63 - gpu time: 25.75
+iter: 005600 - train loss: 0.755 - lr: 1.93e-05 - load time: 9.75 - gpu time: 26.44
+iter: 005800 - train loss: 0.765 - lr: 1.85e-05 - load time: 10.11 - gpu time: 27.04
+iter: 006000 - train loss: 0.789 - lr: 1.76e-05 - load time: 10.32 - gpu time: 27.19
+iter: 006000 - valid loss: 0.817 - acc full seq: 0.9107 - acc per char: 0.9608
+iter: 006200 - train loss: 0.744 - lr: 1.67e-05 - load time: 6.56 - gpu time: 23.67
+iter: 006400 - train loss: 0.754 - lr: 1.59e-05 - load time: 5.36 - gpu time: 22.67
+iter: 006600 - train loss: 0.765 - lr: 1.50e-05 - load time: 5.67 - gpu time: 23.60
+iter: 006800 - train loss: 0.765 - lr: 1.41e-05 - load time: 5.79 - gpu time: 23.87
+iter: 007000 - train loss: 0.754 - lr: 1.33e-05 - load time: 5.81 - gpu time: 24.01
+iter: 007200 - train loss: 0.744 - lr: 1.24e-05 - load time: 5.61 - gpu time: 23.47
+iter: 007400 - train loss: 0.751 - lr: 1.15e-05 - load time: 5.70 - gpu time: 23.72
+iter: 007600 - train loss: 0.749 - lr: 1.07e-05 - load time: 5.60 - gpu time: 25.16
+iter: 007800 - train loss: 0.737 - lr: 9.87e-06 - load time: 5.47 - gpu time: 22.73
+iter: 008000 - train loss: 0.767 - lr: 9.05e-06 - load time: 5.55 - gpu time: 22.97
+iter: 008000 - valid loss: 0.815 - acc full seq: 0.9048 - acc per char: 0.9577
+iter: 008200 - train loss: 0.758 - lr: 8.26e-06 - load time: 9.81 - gpu time: 26.57
+iter: 008400 - train loss: 0.758 - lr: 7.50e-06 - load time: 8.05 - gpu time: 24.97
+iter: 008600 - train loss: 0.763 - lr: 6.75e-06 - load time: 8.95 - gpu time: 25.91
+iter: 008800 - train loss: 0.764 - lr: 6.04e-06 - load time: 7.79 - gpu time: 25.07
+iter: 009000 - train loss: 0.747 - lr: 5.35e-06 - load time: 7.53 - gpu time: 24.28
+iter: 009200 - train loss: 0.741 - lr: 4.70e-06 - load time: 9.75 - gpu time: 26.21
+iter: 009400 - train loss: 0.749 - lr: 4.09e-06 - load time: 9.69 - gpu time: 26.22
+iter: 009600 - train loss: 0.740 - lr: 3.51e-06 - load time: 9.44 - gpu time: 26.04
+iter: 009800 - train loss: 0.784 - lr: 2.97e-06 - load time: 10.49 - gpu time: 27.85
+iter: 010000 - train loss: 0.755 - lr: 2.47e-06 - load time: 9.68 - gpu time: 26.39
+iter: 010000 - valid loss: 0.814 - acc full seq: 0.9167 - acc per char: 0.9608
+iter: 010200 - train loss: 0.746 - lr: 2.01e-06 - load time: 9.72 - gpu time: 26.80
+iter: 010400 - train loss: 0.732 - lr: 1.59e-06 - load time: 9.57 - gpu time: 27.64
+iter: 010600 - train loss: 0.741 - lr: 1.23e-06 - load time: 8.30 - gpu time: 26.61
+iter: 010800 - train loss: 0.762 - lr: 9.03e-07 - load time: 6.26 - gpu time: 25.30
+iter: 011000 - train loss: 0.768 - lr: 6.29e-07 - load time: 6.85 - gpu time: 26.51
+iter: 011200 - train loss: 0.760 - lr: 4.03e-07 - load time: 5.97 - gpu time: 25.81
+iter: 011400 - train loss: 0.733 - lr: 2.27e-07 - load time: 5.64 - gpu time: 24.82
+iter: 011600 - train loss: 0.739 - lr: 1.01e-07 - load time: 5.69 - gpu time: 24.40
+iter: 011800 - train loss: 0.757 - lr: 2.52e-08 - load time: 6.80 - gpu time: 26.49
+iter: 012000 - train loss: 0.752 - lr: 1.21e-10 - load time: 9.84 - gpu time: 26.79
+iter: 012000 - valid loss: 0.810 - acc full seq: 0.9107 - acc per char: 0.9583

@@ -1,0 +1,73 @@
+﻿tap,mo_hinh,cap_nham,so_lan
+doc_lap,nen,.→∅,40
+doc_lap,nen,∅→ ,40
+doc_lap,nen,";→,",38
+doc_lap,nen,∅→h,24
+doc_lap,nen,∅→t,23
+doc_lap,nen,ỉ→i,22
+doc_lap,nen, →∅,22
+doc_lap,nen,ể→ế,19
+doc_lap,nen,∅→n,19
+doc_lap,nen,ổ→ố,15
+doc_lap,nen,",→;",11
+doc_lap,nen,ỉ→í,11
+doc_lap,lan1,∅→ ,18
+doc_lap,lan1,"“→""",8
+doc_lap,lan1,"”→""",7
+doc_lap,lan1,ỉ→i,6
+doc_lap,lan1,∅→h,6
+doc_lap,lan1,∅→t,6
+doc_lap,lan1,ơ→o,5
+doc_lap,lan1,∅→.,3
+doc_lap,lan1, →-,3
+doc_lap,lan1,∅→o,3
+doc_lap,lan1,∅→e,3
+doc_lap,lan1,Ọ→ọ,2
+doc_lap,lan2,∅→ ,10
+doc_lap,lan2,"“→""",8
+doc_lap,lan2,"”→""",7
+doc_lap,lan2,ỉ→i,4
+doc_lap,lan2,[→(,4
+doc_lap,lan2,ơ→o,3
+doc_lap,lan2, →-,3
+doc_lap,lan2,ổ→ố,3
+doc_lap,lan2,∅→.,2
+doc_lap,lan2,í→i,2
+doc_lap,lan2,∅→),2
+doc_lap,lan2,ố→ổ,2
+dev,nen,∅→ ,38
+dev,nen,ờ→ở,36
+dev,nen,d→đ,30
+dev,nen,";→,",28
+dev,nen, →∅,26
+dev,nen,à→ả,25
+dev,nen,∅→h,20
+dev,nen,∅→t,18
+dev,nen,ỉ→i,18
+dev,nen,.→∅,14
+dev,nen,".→,",11
+dev,nen,o→c,9
+dev,lan1,ờ→ở,73
+dev,lan1,∅→ ,43
+dev,lan1,∅→-,18
+dev,lan1, →∅,18
+dev,lan1,à→ả,15
+dev,lan1,d→đ,10
+dev,lan1,∅→.,10
+dev,lan1,ụ→ự,8
+dev,lan1,m→n,8
+dev,lan1,1→∅,8
+dev,lan1,-→∅,7
+dev,lan1,",→.",7
+dev,lan2,ờ→ở,84
+dev,lan2,∅→ ,39
+dev,lan2, →∅,18
+dev,lan2,∅→-,17
+dev,lan2,à→ả,12
+dev,lan2,∅→.,10
+dev,lan2,1→∅,8
+dev,lan2,d→đ,8
+dev,lan2,",→.",8
+dev,lan2,-→∅,7
+dev,lan2,ụ→ự,7
+dev,lan2,∅→t,6

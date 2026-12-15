@@ -1,0 +1,22 @@
+[
+ {
+  "mo_hinh": "nen",
+  "dong": 1814,
+  "giong_het": 1782,
+  "ti_le_giong": 98.23594266813672,
+  "loi_ky_tu_luu": 509,
+  "loi_ky_tu_chay_lai": 504,
+  "CER_luu": 0.4536218451447312,
+  "CER_chay_lai": 0.44916583487808354
+ },
+ {
+  "mo_hinh": "lan2",
+  "dong": 1814,
+  "giong_het": 1811,
+  "ti_le_giong": 99.83461962513782,
+  "loi_ky_tu_luu": 83,
+  "loi_ky_tu_chay_lai": 86,
+  "CER_luu": 0.07396977042635106,
+  "CER_chay_lai": 0.07664337658633966
+ }
+]

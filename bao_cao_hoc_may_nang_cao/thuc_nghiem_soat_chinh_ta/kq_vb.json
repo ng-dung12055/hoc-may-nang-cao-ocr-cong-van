@@ -1,0 +1,811 @@
+{
+ "doc_lap|nen|sach|3": {
+  "soTu": 24517,
+  "soDong": 1816,
+  "sai": 167,
+  "bat": 140,
+  "bao": 223,
+  "baoDung": 145,
+  "P": 0.6502242152466368,
+  "R": 0.8383233532934131,
+  "F1": 0.732389284747903,
+  "nham1000": 3.1814659216054166,
+  "top1": 0.9285714285714286,
+  "top3": 0.9857142857142858,
+  "muc": {
+   "loi": [
+    40,
+    33
+   ],
+   "nghi": [
+    183,
+    112
+   ]
+  },
+  "loai": {
+   "chinhTa": [
+    167,
+    140
+   ],
+   "hoaThuong": [
+    34,
+    0
+   ],
+   "ghepTachThua": [
+    36,
+    6
+   ]
+  },
+  "thatSai": 132,
+  "thatBat": 108,
+  "cer0": 0.4814795037468183,
+  "cerDo": 0.47346967836101167,
+  "cerHet": 0.4583400081878215,
+  "cerNguoi": 0.35866218116445064,
+  "kcNguoi": 403,
+  "kc0": 541,
+  "kcDo": 532,
+  "kcHet": 515,
+  "VB": {
+   "A01": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "A02": [
+    50,
+    46,
+    47,
+    46
+   ],
+   "A03": [
+    22,
+    21,
+    22,
+    21
+   ],
+   "A04": [
+    11,
+    6,
+    25,
+    6
+   ],
+   "A05": [
+    24,
+    21,
+    28,
+    23
+   ],
+   "A06": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "A07": [
+    6,
+    4,
+    12,
+    5
+   ],
+   "A08": [
+    18,
+    12,
+    12,
+    12
+   ],
+   "A09": [
+    14,
+    11,
+    14,
+    12
+   ],
+   "A10": [
+    5,
+    5,
+    28,
+    5
+   ],
+   "A11": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "A12": [
+    7,
+    4,
+    18,
+    5
+   ]
+  },
+  "vdBat": [
+   "nổ→nố (nổ/có/số)",
+   "nitrat→mitrat (nitrat/nitrit)",
+   "bổ→bồ (bổ)",
+   "triển→triên (triển/trên/tiền)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chính (chỉnh)",
+   "giải→giai (giải)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chính (chỉnh)",
+   "tỉnh→tinh (tỉnh/tính/định)",
+   "tỉnh→tinh (tỉnh/tính/kinh)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chinh (chính/chỉnh/chênh)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "tỉnh→tinh (tỉnh/tin/tính)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "tỉnh→tinh (tỉnh/tính/kinh)",
+   "hồ→hố (hồ/hóa/hội)",
+   "chỉnh→chính (chỉnh)",
+   "tỉnh→tinh (tỉnh/tính/minh)",
+   "thẩm→thầm (thẩm/thâm/hàm)",
+   "chỉnh→chính (chỉnh)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chủ→chú (chủ/chịu/chức)",
+   "đề→đê (đề/để/kê)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chinh (chính/chỉnh/chênh)",
+   "đầy→đây (đầy/xây/dạy)",
+   "kể→kế (kể/kê/kết)",
+   "bản→bàn (bản/bằng/hạn)",
+   "tải→tài (tải/mại/tàu)",
+   "đối→đổi (đối/nối/hội)",
+   "bản→bàn (bản/ban/hạn)"
+  ],
+  "vdSot": [
+   "thì→thi",
+   "Ủy→Uy",
+   "Ủy→Uy",
+   "chỉnh→chính",
+   "để→đề",
+   "Nắm→Năm",
+   "Nắm→Năm",
+   "Nắm→Năm",
+   "Nắm→Năm",
+   "Nắm→Năm",
+   "sổ→số",
+   "đ→đà",
+   "phần→phân",
+   "XXX→XXXX",
+   "chỉ→chi",
+   "quyết→tháng",
+   "quyết→tháng",
+   "nhận→thuận",
+   "Cổng→Cống",
+   "Ứng→Ung",
+   "VNeID→VNelD",
+   "chí→chi",
+   "chí→chi",
+   "ISO→ISQ",
+   "Ủy→Uy",
+   "dân→thuận",
+   "hiện→thiện"
+  ],
+  "vdNham": [
+   "đun:16",
+   "bào:9",
+   "Amôni*:6",
+   "mốc:5",
+   "Formaldehyt:5",
+   "Amin:5",
+   "Azo:5",
+   "chì:4",
+   "sơn:3",
+   "Hoài:2",
+   "tới:1",
+   "quality*:1",
+   "mực:1",
+   "tụy:1",
+   "sư:1",
+   "chờ:1",
+   "sót:1",
+   "mại:1",
+   "giảm:1",
+   "đòi:1",
+   "từ:1",
+   "gói:1",
+   "Portable:1",
+   "Document:1",
+   "là:1",
+   "chữa:1",
+   "vào:1",
+   "cùng:1"
+  ]
+ },
+ "doc_lap|lan2|sach|3": {
+  "soTu": 24486,
+  "soDong": 1816,
+  "sai": 28,
+  "bat": 27,
+  "bao": 106,
+  "baoDung": 28,
+  "P": 0.2641509433962264,
+  "R": 0.9642857142857143,
+  "F1": 0.4147010422380691,
+  "nham1000": 3.1854937515314874,
+  "top1": 0.9259259259259259,
+  "top3": 1,
+  "muc": {
+   "loi": [
+    21,
+    14
+   ],
+   "nghi": [
+    85,
+    14
+   ]
+  },
+  "loai": {
+   "chinhTa": [
+    28,
+    27
+   ],
+   "ghepTachThua": [
+    6,
+    1
+   ]
+  },
+  "thatSai": 14,
+  "thatBat": 14,
+  "cer0": 0.07386838966910521,
+  "cerDo": 0.07920827325964294,
+  "cerHet": 0.1406169345508268,
+  "cerNguoi": 0.04983891351168544,
+  "kcNguoi": 56,
+  "kc0": 83,
+  "kcDo": 89,
+  "kcHet": 158,
+  "VB": {
+   "A01": [
+    1,
+    1,
+    8,
+    1
+   ],
+   "A02": [
+    9,
+    9,
+    10,
+    9
+   ],
+   "A03": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "A04": [
+    0,
+    0,
+    19,
+    0
+   ],
+   "A05": [
+    7,
+    7,
+    13,
+    8
+   ],
+   "A06": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "A07": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "A08": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "A09": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "A10": [
+    1,
+    1,
+    24,
+    1
+   ],
+   "A11": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "A12": [
+    0,
+    0,
+    13,
+    0
+   ]
+  },
+  "vdBat": [
+   "chuẩn→chuân (chuẩn/chân/huân)",
+   "đảo→đào (đảo/vào/báo)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "khơi→khoi (khơi/khai/khi)",
+   "tỉnh→tinh (tỉnh/tính/kinh)",
+   "hồ→hố (hồ/hóa/hội)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chinh (chỉnh/chính/hình)",
+   "chỉnh→chình (chính/chỉnh/hình)",
+   "khơi→khoi (khơi/khai/khi)",
+   "bí→bi (bí/i/ii)",
+   "tra→trả (tra/trữ)",
+   "đối→đổi (đối/đốt/bồi)",
+   "đấu→đầu (đấu/đất)",
+   "chính→chinh (chính/chỉnh/hình)",
+   "tổn→tốn (tổn/tồn/tôn)",
+   "cổ→cố (cổ/có/bổ)",
+   "cổ→cố (có/cổ/số)",
+   "vẫn→vẩn (vẫn/và/vận)",
+   "kế→kể (kế/để/về)",
+   "định→dịnh (định/dịch/hình)",
+   "đây→dây (đây/dấu)",
+   "nếu→nêu (nếu/nên/đều)",
+   "mẫu→mấu (mẫu/bầu/cấu)",
+   "thơm→thom (thơm/tham/thăm)",
+   "giam→giem (giam/giám/giao)",
+   "tố→tổ (tố/tư/từ)"
+  ],
+  "vdSot": [
+   "ISO→ISQ"
+  ],
+  "vdNham": [
+   "đun:16",
+   "bào:9",
+   "Amôni*:6",
+   "mốc:5",
+   "Formaldehyt:5",
+   "Amin:5",
+   "Azo:5",
+   "chì:4",
+   "sơn:3",
+   "Hoài:2",
+   "tới:1",
+   "quality*:1",
+   "mực:1",
+   "tụy:1",
+   "sư:1",
+   "chờ:1",
+   "sót:1",
+   "mại:1",
+   "giảm:1",
+   "đòi:1",
+   "từ:1",
+   "gói:1",
+   "Portable:1",
+   "Document:1",
+   "là:1",
+   "chữa:1",
+   "vào:1",
+   "cùng:1"
+  ]
+ },
+ "dev|nen|sach|3": {
+  "soTu": 14198,
+  "soDong": 2316,
+  "sai": 411,
+  "bat": 290,
+  "bao": 452,
+  "baoDung": 295,
+  "P": 0.6526548672566371,
+  "R": 0.7055961070559611,
+  "F1": 0.678093728326563,
+  "nham1000": 11.05789547823637,
+  "top1": 0.803448275862069,
+  "top3": 0.903448275862069,
+  "muc": {
+   "loi": [
+    195,
+    123
+   ],
+   "nghi": [
+    257,
+    172
+   ]
+  },
+  "loai": {
+   "chinhTa": [
+    411,
+    290
+   ],
+   "hoaThuong": [
+    38,
+    0
+   ],
+   "ghepTachThua": [
+    42,
+    6
+   ]
+  },
+  "thatSai": 256,
+  "thatBat": 141,
+  "cer0": 1.280817799158148,
+  "cerDo": 1.2717979555021046,
+  "cerHet": 1.2372218881539387,
+  "cerNguoi": 0.8598917618761274,
+  "kcNguoi": 572,
+  "kc0": 852,
+  "kcDo": 846,
+  "kcHet": 823,
+  "VB": {
+   "22-2026-TTNHNN": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "49-2026-TTBCA": [
+    7,
+    4,
+    7,
+    4
+   ],
+   "6-2023-TTBKHDT": [
+    18,
+    12,
+    12,
+    12
+   ],
+   "9-2023-TTBKHDT": [
+    22,
+    10,
+    10,
+    10
+   ],
+   "9-2023-TTBLDTBXH": [
+    362,
+    263,
+    422,
+    268
+   ]
+  },
+  "vdBat": [
+   "tín→tin (tín/tận/in)",
+   "CẤP→CÁP (CẤP/CÁ/CÁO)",
+   "thẩm→thấm (thẩm/thầm/tham)",
+   "dẫn→dần (dẫn/cần/đầu)",
+   "tỉnh→tinh (ninh/tỉnh/sinh)",
+   "tiết→tiểt (tiết/tiêu/tiền)",
+   "Đối→Đổi (Đối)",
+   "quan→quahị (quạt/quai)",
+   "mục→mực (mục/vực/tục)",
+   "bố→bế (bố/về/để)",
+   "đơn→đơịs (địa/đối/đại)",
+   "cáo→cảo (cáo/cho/của)",
+   "chỉ→ckí (các/chỉ/có)",
+   "dõi→dội (dõi/nội/đối)",
+   "hướng→hưởng (hướng/đường)",
+   "đơn→áơn (đơn/án/vấn)",
+   "tư→tự (tư/từ/sự)",
+   "tư→tự (tư/từ/tổ)",
+   "cứ→cử (cứ/của/c)",
+   "tỉnh→tinh (tỉnh/kinh/mình)",
+   "cứ→cử (cứ/của/có)",
+   "tình→tỉnh (tình/định/tin)",
+   "chỉ→chi (chỉ/chế/khi)",
+   "chỉ→chi (chỉ/chủ)",
+   "Ban→Bani (Ban/Bàn/Bản)",
+   "tỉnh→tinh (tỉnh/tình/tính)",
+   "tỉnh→tinh (tỉnh/tình/tính)",
+   "do→đữ (do/dữ/từ)",
+   "nước→mước (nước/mức/bước)",
+   "Xã→Xẽ (Xã/Xe/Xử)",
+   "chế→ckế (chế/cấu/ký)",
+   "cứ→cức (cứ/cước/các)",
+   "Bộ→kộ (bộ/cơ/tổ)",
+   "binh→bình (binh/hình/định)",
+   "ban→bơn (ban/đơn/bản)",
+   "hành→kành (hành/danh/dành)",
+   "mức→mắc (mức/tác/các)",
+   "ngữ→ngứt (ngữ/nhất/ngừa)",
+   "vi→ví (vi/và/về)",
+   "chỉnh→chính (chỉnh)"
+  ],
+  "vdSot": [
+   "ứng→Những",
+   "QH→OH",
+   "sát→nhà",
+   "sát→thác",
+   "Kế→Kể",
+   "chỉ→chi",
+   "chỉ→chi",
+   "trưởng→trường",
+   "Thủ→Thú",
+   "Đầu→Đều",
+   "chỉ→chi",
+   "chỉ→chi",
+   "chỉ→chi",
+   "tỉnh→tinh",
+   "tỉnh→tinh",
+   "chỉ→chi",
+   "chỉ→chi",
+   "chỉ→chi",
+   "chỉ→chi",
+   "Thông→Thống",
+   "chỉ→chi",
+   "TANDTC→TANDIC",
+   "đi→để",
+   "Điều→Đều",
+   "Mục→Mạc",
+   "làm→liên",
+   "lao→iso",
+   "Thủ→Thể",
+   "HĐND→HDND",
+   "MỨC→THỨC",
+   "kiểm→kiến",
+   "vật→vệt",
+   "tính→tỉnh",
+   "lao→iso",
+   "suất→xuất",
+   "thông→thống",
+   "Ống→Ông",
+   "VI→VL",
+   "tường→Thời",
+   "thông→thống",
+   "bài→tài",
+   "thông→thống",
+   "Thẻ→Thế",
+   "tạo→tạc",
+   "mức→nước",
+   "tính→tỉnh",
+   "phấn→phần",
+   "cầm→cần",
+   "Bàn→Bản",
+   "Thế→Thể",
+   "Giắc→Giác",
+   "Quyển→Quyền",
+   "Giáo→Giác",
+   "Chứng→Chủng",
+   "hành→hình",
+   "bảo→bào",
+   "chi→chỉ",
+   "phí→phi",
+   "gián→giáo",
+   "Bàn→Bản"
+  ],
+  "vdNham": [
+   "Chiếc*:59",
+   "Gram:30",
+   "canon*:11",
+   "Giắc:9",
+   "treo:7",
+   "Projector:6",
+   "bảng:6",
+   "Slide:5",
+   "ly:5",
+   "Đầu:4",
+   "loa:4",
+   "hại:2",
+   "LAN:2",
+   "choàng*:2",
+   "cũng:1",
+   "sư:1",
+   "ngỗng:1",
+   "mức:1",
+   "Bản:1"
+  ]
+ },
+ "dev|lan2|sach|3": {
+  "soTu": 14184,
+  "soDong": 2316,
+  "sai": 380,
+  "bat": 290,
+  "bao": 442,
+  "baoDung": 292,
+  "P": 0.6606334841628959,
+  "R": 0.7631578947368421,
+  "F1": 0.7082043990967634,
+  "nham1000": 10.575296108291033,
+  "top1": 0.7862068965517242,
+  "top3": 0.8758620689655172,
+  "muc": {
+   "loi": [
+    198,
+    128
+   ],
+   "nghi": [
+    244,
+    164
+   ]
+  },
+  "loai": {
+   "chinhTa": [
+    380,
+    290
+   ],
+   "ghepTachThua": [
+    25,
+    2
+   ]
+  },
+  "thatSai": 222,
+  "thatBat": 137,
+  "cer0": 0.9831629585087192,
+  "cerDo": 0.9846662657847264,
+  "cerHet": 0.9530968129885748,
+  "cerNguoi": 0.5832832230907997,
+  "kcNguoi": 388,
+  "kc0": 654,
+  "kcDo": 655,
+  "kcHet": 634,
+  "VB": {
+   "22-2026-TTNHNN": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "49-2026-TTBCA": [
+    0,
+    0,
+    3,
+    0
+   ],
+   "6-2023-TTBKHDT": [
+    14,
+    10,
+    10,
+    10
+   ],
+   "9-2023-TTBKHDT": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "9-2023-TTBLDTBXH": [
+    362,
+    278,
+    427,
+    280
+   ]
+  },
+  "vdBat": [
+   "ứng→thứng (thưởng/thừng/tháng)",
+   "tiết→tiểt (tiết/tiêu/tiền)",
+   "Đối→Đổi (Đối)",
+   "quan→quah (quan/quản/quá)",
+   "bố→bế (bố/về/để)",
+   "lục→tục (lục/mục/cục)",
+   "đơn→đơp (đơn/cơ/hợp)",
+   "dõi→dội (dõi/nội/đối)",
+   "hình→hành (hình/hàng/thành)",
+   "tư→tự (tư/từ/sự)",
+   "để→đế (để)",
+   "cứ→cử (cứ/của/c)",
+   "binh→bình (binh/hình/định)",
+   "chế→ckế (chế/cấu/ký)",
+   "dụng→dựng (dụng/động/ứng)",
+   "mức→mắc (mức/tác/các)",
+   "Anh→Anết (Án/Kết/Nếu)",
+   "Nhật→Nhậi (Nhật/Nhận/Nhập)",
+   "trong→tsong (trong/thông/tổng)",
+   "kinh→kich (kinh/kích/dịch)",
+   "kèm→kẻm (kèm/kiểm/kể)",
+   "định→đình (định/hình/mình)",
+   "lục→bục (lục/dục/lực)",
+   "ban→ben (ban/bên/bàn)",
+   "nước→rước (nước/trước/bước)",
+   "đào→đảo (đào/bảo/đảm)",
+   "lao→leo (lao)",
+   "cá→cả (cá/cử/các)",
+   "cầu→cầa (cầu/của/cấp)",
+   "hội→bội (hội/bị/bộ)",
+   "Tòa→Tôa (Tòa/Toa/Tra)",
+   "dân→dên (dân/viên/để)",
+   "báo→béo (bố/báo/bảo)",
+   "KỸ→KÝ (KỸ/MỸ)",
+   "hoàn→hoốn (hoàn/hóa/toán)",
+   "mức→mác (mức/tác/các)",
+   "tạo→tạc (tạo)",
+   "lớp→kóp (cấp/góp/lớp)",
+   "mức→unức (chức/mức/nước)",
+   "giờ→giở (giờ/giá/giảm)"
+  ],
+  "vdSot": [
+   "Kế→Kể",
+   "Thủ→Thú",
+   "để→đề",
+   "Đầu→Đều",
+   "chỉ→chi",
+   "Thông→Thống",
+   "do→dữ",
+   "đi→để",
+   "Thủ→Thể",
+   "hội→hệ",
+   "MỨC→CHỨC",
+   "để→đề",
+   "tính→tỉnh",
+   "lao→Iso",
+   "IV→EV",
+   "Ống→Ông",
+   "VI→VỊ",
+   "BTU→STU",
+   "dụng→dựng",
+   "Đôi→Đối",
+   "dụng→dung",
+   "Thẻ→Thể",
+   "mức→nước",
+   "Anh→Ảnh",
+   "từ→tử",
+   "Bàn→Bản",
+   "dụng→dựng",
+   "nói→nối",
+   "Giắc→Giác",
+   "dụng→dựng",
+   "VI→VỊ",
+   "Bàn→Bản",
+   "Bút→Bát",
+   "màu→mâu",
+   "dụng→dựng",
+   "BẢN→CHÍNH",
+   "kỳ→kỷ",
+   "Tên→Tân",
+   "chiếu→chiểu",
+   "Bàn→Bản",
+   "hòa→hóa",
+   "tường→tưởng",
+   "Bàn→Bản",
+   "bảng→dáng",
+   "dụng→dựng",
+   "Định→Địch",
+   "II→H",
+   "ĐỊNH→DỊNH",
+   "bị→vị",
+   "Bàn→Bản",
+   "bảng→bằng",
+   "bổ→tổ",
+   "Bàn→Bản",
+   "Tủ→Tử",
+   "mức→nước",
+   "KW→W",
+   "giờ→giữ",
+   "chiều→chiếu",
+   "tường→tưởng",
+   "Thế→Thể"
+  ],
+  "vdNham": [
+   "Chiếc*:57",
+   "Gram:28",
+   "canon*:11",
+   "Giắc:10",
+   "Projector:6",
+   "bảng:6",
+   "treo:6",
+   "Đầu:4",
+   "loa:4",
+   "Slide:4",
+   "ly:3",
+   "hại:2",
+   "LAN:2",
+   "choàng*:2",
+   "cũng:1",
+   "Mực:1",
+   "gián:1",
+   "mức:1",
+   "vệ:1"
+  ]
+ }
+}

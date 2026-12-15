@@ -1,0 +1,56 @@
+[
+ {
+  "tap": "huấn luyện – ảnh thật",
+  "van_ban": 25,
+  "dong": 11598,
+  "ky_tu": 568215,
+  "tu": 128138,
+  "am_tiet": 123758,
+  "ky_tu_moi_dong": 48.992498706673565
+ },
+ {
+  "tap": "huấn luyện – tổng hợp",
+  "van_ban": 0,
+  "dong": 11616,
+  "ky_tu": 708929,
+  "tu": 156784,
+  "am_tiet": 149587,
+  "ky_tu_moi_dong": 61.0303891184573
+ },
+ {
+  "tap": "theo dõi – ảnh thật",
+  "van_ban": 22,
+  "dong": 375,
+  "ky_tu": 18212,
+  "tu": 4103,
+  "am_tiet": 3951,
+  "ky_tu_moi_dong": 48.565333333333335
+ },
+ {
+  "tap": "theo dõi – tổng hợp",
+  "van_ban": 0,
+  "dong": 343,
+  "ky_tu": 20717,
+  "tu": 4583,
+  "am_tiet": 4376,
+  "ky_tu_moi_dong": 60.39941690962099
+ },
+ {
+  "tap": "Tập độc lập A",
+  "van_ban": 12,
+  "dong": 1816,
+  "ky_tu": 112362,
+  "tu": 25118,
+  "am_tiet": 24482,
+  "ky_tu_moi_dong": 61.87334801762115
+ },
+ {
+  "tap": "Tập phát triển",
+  "van_ban": 5,
+  "dong": 2316,
+  "ky_tu": 66520,
+  "tu": 15134,
+  "am_tiet": 14163,
+  "ky_tu_moi_dong": 28.721934369602764
+ }
+]

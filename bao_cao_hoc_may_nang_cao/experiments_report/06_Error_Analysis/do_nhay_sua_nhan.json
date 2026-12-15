@@ -1,0 +1,20 @@
+[
+ {
+  "mo_hinh": "nen",
+  "loi_goc": 541,
+  "loi_sau_sua_4_nhan": 531,
+  "CER_sau_sua": 0.47254184798569027
+ },
+ {
+  "mo_hinh": "lan1",
+  "loi_goc": 121,
+  "loi_sau_sua_4_nhan": 111,
+  "CER_sau_sua": 0.09877993432469231
+ },
+ {
+  "mo_hinh": "lan2",
+  "loi_goc": 83,
+  "loi_sau_sua_4_nhan": 73,
+  "CER_sau_sua": 0.0649633802315544
+ }
+]

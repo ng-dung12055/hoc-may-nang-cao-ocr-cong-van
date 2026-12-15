@@ -1,0 +1,17 @@
+﻿tap,ocr,bien_the,tu_sai,bat_duoc,canh_bao,precision,recall,f1,canh_bao_sai_tren_1000_tu
+Tập độc lập A,VietOCR nền,A: luật + từ điển,167,33,60,0.5667,0.1976,0.293,1.06
+Tập độc lập A,Tinh chỉnh lần 2,A: luật + từ điển,28,13,40,0.35,0.4643,0.3991,1.06
+Tập phát triển,VietOCR nền,A: luật + từ điển,411,151,278,0.5576,0.3674,0.4429,8.66
+Tập phát triển,Tinh chỉnh lần 2,A: luật + từ điển,380,153,273,0.5678,0.4026,0.4711,8.32
+Tập độc lập A,VietOCR nền,B: + bigram,167,140,223,0.6502,0.8383,0.7324,3.18
+Tập độc lập A,Tinh chỉnh lần 2,B: + bigram,28,27,106,0.2642,0.9643,0.4147,3.19
+Tập phát triển,VietOCR nền,B: + bigram,411,290,452,0.6527,0.7056,0.6781,11.06
+Tập phát triển,Tinh chỉnh lần 2,B: + bigram,380,290,442,0.6606,0.7632,0.7082,10.58
+Tập độc lập A,VietOCR nền,B1: + unigram,167,67,150,0.4667,0.4012,0.4315,3.26
+Tập độc lập A,Tinh chỉnh lần 2,B1: + unigram,28,16,96,0.1771,0.5714,0.2704,3.23
+Tập phát triển,VietOCR nền,B1: + unigram,411,179,349,0.5244,0.4355,0.4758,11.69
+Tập phát triển,Tinh chỉnh lần 2,B1: + unigram,380,178,339,0.531,0.4684,0.4977,11.21
+Tập độc lập A,VietOCR nền,"B2: bigram, chi phí đều",167,131,199,0.6734,0.7844,0.7247,2.65
+Tập độc lập A,Tinh chỉnh lần 2,"B2: bigram, chi phí đều",28,27,92,0.3043,0.9643,0.4627,2.61
+Tập phát triển,VietOCR nền,"B2: bigram, chi phí đều",411,283,438,0.6553,0.6886,0.6715,10.64
+Tập phát triển,Tinh chỉnh lần 2,"B2: bigram, chi phí đều",380,289,435,0.669,0.7605,0.7118,10.15

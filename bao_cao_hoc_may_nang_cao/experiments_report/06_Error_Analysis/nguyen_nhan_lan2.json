@@ -1,0 +1,50 @@
+[
+ {
+  "nguyen_nhan": "sai dấu thanh, dấu mũ/móc, đ–d",
+  "dong": 24,
+  "loi_ky_tu": 26,
+  "ti_le": 31.325301204819276
+ },
+ {
+  "nguyen_nhan": "ngoài bảng ký tự (“ ” –)",
+  "dong": 12,
+  "loi_ky_tu": 17,
+  "ti_le": 20.481927710843372
+ },
+ {
+  "nguyen_nhan": "nhãn sai so với bản in",
+  "dong": 4,
+  "loi_ky_tu": 10,
+  "ti_le": 12.048192771084338
+ },
+ {
+  "nguyen_nhan": "mã hiệu lạ có ngoặc vuông",
+  "dong": 1,
+  "loi_ky_tu": 8,
+  "ti_le": 9.63855421686747
+ },
+ {
+  "nguyen_nhan": "sinh thừa ở cuối dòng",
+  "dong": 3,
+  "loi_ky_tu": 7,
+  "ti_le": 8.433734939759036
+ },
+ {
+  "nguyen_nhan": "nhầm chữ cái, chữ số, dấu câu",
+  "dong": 5,
+  "loi_ky_tu": 6,
+  "ti_le": 7.228915662650603
+ },
+ {
+  "nguyen_nhan": "vết bẩn trên bản quét đọc thành dấu",
+  "dong": 3,
+  "loi_ky_tu": 6,
+  "ti_le": 7.228915662650603
+ },
+ {
+  "nguyen_nhan": "khoảng cách quanh số viết tay/đóng số",
+  "dong": 2,
+  "loi_ky_tu": 3,
+  "ti_le": 3.6144578313253013
+ }
+]

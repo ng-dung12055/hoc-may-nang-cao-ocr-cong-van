@@ -1,0 +1,38 @@
+[
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "nen",
+  "CER_chu_thuong": 0.45122016340043786,
+  "CER_bo_dau_cau": 0.34047538417887774
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan1",
+  "CER_chu_thuong": 0.10323774941706271,
+  "CER_bo_dau_cau": 0.0796273075902214
+ },
+ {
+  "tap": "doc_lap",
+  "mo_hinh": "lan2",
+  "CER_chu_thuong": 0.07386838966910521,
+  "CER_bo_dau_cau": 0.04576282045415023
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "nen",
+  "CER_chu_thuong": 1.2161755862898376,
+  "CER_bo_dau_cau": 1.0752854295734393
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan1",
+  "CER_chu_thuong": 0.933553818400481,
+  "CER_bo_dau_cau": 0.8188236748188545
+ },
+ {
+  "tap": "dev",
+  "mo_hinh": "lan2",
+  "CER_chu_thuong": 0.9816596512327119,
+  "CER_bo_dau_cau": 0.8651721847142614
+ }
+]
